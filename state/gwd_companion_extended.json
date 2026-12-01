@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "script",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -33,6 +34,7 @@
     ]
   },
   "catalog_checked": "71c0ffcde12a2db9e235c040ad9f18f497553873:a63073ba",
+  "history": "history/gwd_companion_extended.830a5c80.json",
   "id": "gwd_companion_extended",
   "repo": "Global-War-Addons/gwd_companion_extended",
   "repo_id": 1478547965,
@@ -69,12 +71,13 @@
       "merge_files": 0,
       "notes": "",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-01T11:56:01Z",
       "release_id": 464659077,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 547577
     }

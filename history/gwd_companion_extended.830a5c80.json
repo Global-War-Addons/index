@@ -1,0 +1,30 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_companion_extended-1.0.0.zip",
+        "sha256": "72ac0d85f821ce1806f594efc68ef79f11e6b77c4337341fbb104171c7179776",
+        "size": 166618
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-01",
+    "depends": "",
+    "game": "",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 547577,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
