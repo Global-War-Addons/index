@@ -1,0 +1,41 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_companion_extended"
+    },
+    "maintainers": [
+      "ChugunovRoman"
+    ],
+    "name": {
+      "": "Extended companions",
+      "ru": "Расширенные компаньоны"
+    },
+    "rev": "087f167d4eb8ae4f8c46fc5803d8822bb012c104",
+    "screenshots": [],
+    "summary": {
+      "": "Companion improvements: send your companion squad to a trader of your (or an allied) faction to sell the loot they found",
+      "ru": "Улучшения напарников: отряд-напарник сам продаёт найденное торговцу своей или союзной группировки"
+    },
+    "tags": [
+      "gameplay"
+    ]
+  },
+  "catalog_checked": "087f167d4eb8ae4f8c46fc5803d8822bb012c104:a63073ba",
+  "id": "gwd_companion_extended",
+  "repo": "Global-War-Addons/gwd_companion_extended",
+  "repo_id": 1478547965,
+  "schema": 1,
+  "versions": {}
+}
