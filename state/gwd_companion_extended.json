@@ -22,7 +22,7 @@
       "": "Extended companions",
       "ru": "Расширенные компаньоны"
     },
-    "rev": "087f167d4eb8ae4f8c46fc5803d8822bb012c104",
+    "rev": "71c0ffcde12a2db9e235c040ad9f18f497553873",
     "screenshots": [],
     "summary": {
       "": "Companion improvements: send your companion squad to a trader of your (or an allied) faction to sell the loot they found",
@@ -32,10 +32,51 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "087f167d4eb8ae4f8c46fc5803d8822bb012c104:a63073ba",
+  "catalog_checked": "71c0ffcde12a2db9e235c040ad9f18f497553873:a63073ba",
   "id": "gwd_companion_extended",
   "repo": "Global-War-Addons/gwd_companion_extended",
   "repo_id": 1478547965,
   "schema": 1,
-  "versions": {}
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 817074087,
+          "name": "gwd_companion_extended-1.0.0.zip",
+          "sha256": "72ac0d85f821ce1806f594efc68ef79f11e6b77c4337341fbb104171c7179776",
+          "size": 166618,
+          "updated_at": "2026-12-01T11:15:04Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-01T11:49:49Z",
+      "date": "2026-12-01",
+      "files": "files/gwd_companion_extended/1.0.0.json",
+      "game": "",
+      "issue": 3,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "script"
+      },
+      "merge_files": 0,
+      "notes": "",
+      "pre": false,
+      "release_id": 464659077,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 547577
+    }
+  }
 }
