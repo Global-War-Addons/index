@@ -23,7 +23,7 @@
       "": "Extended companions",
       "ru": "Расширенные компаньоны"
     },
-    "rev": "a616f34d4ec5b9c2b4894711678f1a38caca5264",
+    "rev": "242ec376146368469e1ce0fe4fa30de7772379ea",
     "screenshots": [
       "screenshots/01_command_tiles.webp",
       "screenshots/02_dialog.webp",
@@ -40,7 +40,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "a616f34d4ec5b9c2b4894711678f1a38caca5264:a63073ba",
+  "catalog_checked": "242ec376146368469e1ce0fe4fa30de7772379ea:a63073ba",
   "history": "history/gwd_companion_extended.830a5c80.json",
   "id": "gwd_companion_extended",
   "repo": "Global-War-Addons/gwd_companion_extended",

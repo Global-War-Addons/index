@@ -1,0 +1,57 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "Lucy",
+      "Blackgrowl",
+      "Dead Air Team",
+      "Briggs",
+      "Cr3pis",
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_glowsticks"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Glowsticks",
+      "ru": "Химсветы"
+    },
+    "rev": "74acd82a952de89ed968b4e8ea378051efadad7d",
+    "screenshots": [
+      "screenshots/01_cyan_dark_room.webp",
+      "screenshots/02_cyan_yard.webp",
+      "screenshots/03_cyan_boxes.webp",
+      "screenshots/04_cyan_room.webp",
+      "screenshots/05_orange.webp",
+      "screenshots/06_red.webp",
+      "screenshots/07_green.webp",
+      "screenshots/08_inventory.webp",
+      "screenshots/09_spawner.webp"
+    ],
+    "summary": {
+      "": "Chemical light sticks of four colors: light in the left hand, throw them, pick them up (a port of Glowsticks for Anomaly)",
+      "ru": "Химсветы четырёх цветов: свет в левой руке, бросок, подбор (порт Glowsticks для Anomaly)"
+    },
+    "tags": [
+      "gameplay",
+      "traders"
+    ]
+  },
+  "catalog_checked": "74acd82a952de89ed968b4e8ea378051efadad7d:a63073ba",
+  "id": "gwd_glowsticks",
+  "repo": "Global-War-Addons/gwd_glowsticks",
+  "repo_id": 1483599989,
+  "schema": 1,
+  "versions": {}
+}
