@@ -171,9 +171,22 @@ def check_manifest(data, report, path="addon.ltx", expect_id=None, expect_versio
         m["api"] = ""
     else:
         m["api"] = api
-    if ini.get("addon", "game") is not None:
-        report.note("manifest_game_reserved", "[addon] game is reserved and not used for compatibility (11 section 6)",
-                    path)
+    # [addon] game (plans/addon_game_compat/plan.md): the game releases the addon is made for. Not the same as
+    # game_version (the one tag the replaced files of the base were made on). Not an error when it is absent: the
+    # versions published before the field must stay in the index
+    m["games"] = ""
+    raw_game = ini.get("addon", "game")
+    if raw_game is None:
+        if ini.has_key("addon", "game"):
+            report.warning("manifest_empty_game", "[addon] game is empty: not set", path)
+        report.warning("manifest_no_game", "[addon] game is not set: the launcher does not install an addon without "
+                                           "[addon] game, write the game releases it is made for "
+                                           "(game = Global-War-Dev)", path)
+    else:
+        try:
+            m["games"] = ltx.parse_games(raw_game)[0]
+        except ltx.LtxError as e:
+            report.error("manifest_bad_game", "invalid [addon] game: %s" % e, path)
     for key in ini.keys("addon"):
         if key.lower() not in KNOWN_ADDON_KEYS:
             report.warning("manifest_unknown_key", "[addon] %s is not a key the engine reads" % key, path)

@@ -214,6 +214,114 @@ class ManifestTest(unittest.TestCase):
             self.assertEqual("manifest_game_version_form" in r.codes("warning"), warned, gv)
             self.assertEqual(m["game_version"], gv)
 
+    def test_game_parse(self):
+        """[addon] game (plans/addon_game_compat/plan.md section 3): the same cases as the launcher parse_games"""
+        good = {
+            "0.4-Alpha": "0.4-Alpha",
+            "0.5*-Beta, Global-War-Dev": "0.5*-Beta, Global-War-Dev",
+            "Global-War-Dev >= 0.5.5-patch3": "Global-War-Dev >= 0.5.5-patch3",
+            "Global-War-Dev>=0.5.5-patch3": "Global-War-Dev >= 0.5.5-patch3",
+            "  Global-War-Dev \t>=\t 0.5.5-patch3  ,  0.4-Alpha ": "Global-War-Dev >= 0.5.5-patch3, 0.4-Alpha",
+            "Call-of-Pripyat-1.6.02-(OpenXRay)": "Call-of-Pripyat-1.6.02-(OpenXRay)",
+            "a_b+c.d": "a_b+c.d",
+            "*": "*",
+            "0.4-Alpha, 0.4-ALPHA, 0.4-alpha >= P1, 0.4-Alpha >= p1": "0.4-Alpha, 0.4-alpha >= P1",  # duplicates
+            ", ".join("v%d" % i for i in range(32)): ", ".join("v%d" % i for i in range(32)),
+            "x" * 100: "x" * 100,
+        }
+        for text, norm in good.items():
+            self.assertEqual(ltx.parse_games(text)[0], norm, text)
+        self.assertEqual(ltx.parse_games("a*, b >= p1")[1], [("a*", None), ("b", "p1")])
+        bad = {
+            "0.5 Beta": "space inside a mask",
+            "a b >= p": "space inside a mask",
+            "Global-War-Dev >=": "'>=' without a patch tag",
+            "Global-War-Dev >=  ": "'>=' without a patch tag",
+            ">= p1": "no mask",
+            "a >= p*": "* in a patch tag",
+            "a >= p 1": "space inside a patch tag",
+            "a >= p1 >= p2": "two '>='",
+            "a >= p1 > p2": "a '>' in a patch tag",
+            "a > p1": "a '>' in a mask",
+            "a,,b": "an empty item",
+            "a,": "a trailing comma",
+            ",a": "a leading comma",
+            ",": "only a comma",
+            ", ".join("v%d" % i for i in range(33)): "33 items",
+            "x" * 101: "an item of 101 characters",
+            "a >= " + "p" * 96: "an item of 101 characters",
+            "Релиз": "Cyrillic",
+            "a >= пatch": "Cyrillic in a patch tag",
+            "a/b": "a slash",
+            "a=b": "a '='",
+            "a\u00e9": "a non-ASCII letter",
+            "\u0663": "an Arabic digit",
+        }
+        for text, why in bad.items():
+            with self.assertRaises(ltx.LtxError, msg="%s: %s" % (why, text)):
+                ltx.parse_games(text)
+        ltx.parse_games("a >= " + "p" * 95)  # exactly 100 characters
+
+    def test_game_field(self):
+        head = "[addon]\nid = a\nversion = 1.0.0\ntype = content\n"
+        r, m = check(head + "game = 0.5*-Beta,Global-War-Dev>=0.5.5-patch3\n")
+        self.assertTrue(r.ok, r.to_text())
+        self.assertEqual(m["games"], "0.5*-Beta, Global-War-Dev >= 0.5.5-patch3")
+        for code in ("manifest_no_game", "manifest_empty_game", "manifest_bad_game", "manifest_unknown_key"):
+            self.assertNotIn(code, r.codes("warning") + r.codes("error"), code)
+        self.assertNotIn("manifest_game_reserved", r.to_text())
+        # game_version is another field: both together
+        r, m = check(head + "game = Global-War-Dev\ngame_version = v1.0.0\n")
+        self.assertEqual((m["games"], m["game_version"]), ("Global-War-Dev", "v1.0.0"))
+        # no field: a warning, not an error (the versions published before the field stay in the index)
+        r, m = check(head)
+        self.assertTrue(r.ok, r.to_text())
+        self.assertIn("manifest_no_game", r.codes("warning"))
+        self.assertNotIn("manifest_empty_game", r.codes("warning"))
+        self.assertEqual(m["games"], "")
+        self.assertIn("game = Global-War-Dev", r.to_text())
+        # an empty value: not set, both warnings
+        for empty in ("game =\n", "game = ; a comment\n", "game\n"):
+            r, m = check(head + empty)
+            self.assertTrue(r.ok, r.to_text())
+            self.assertIn("manifest_empty_game", r.codes("warning"), empty)
+            self.assertIn("manifest_no_game", r.codes("warning"), empty)
+            self.assertEqual(m["games"], "", empty)
+        # a bad value: an error naming the item and the reason; no "not set" warning on top
+        for bad in ("a b", "Global-War-Dev >=", "a >= p*", "a,,b", "Релиз", "x" * 101,
+                    ", ".join("v%d" % i for i in range(33))):
+            r, m = check(head + "game = %s\n" % bad)
+            self.assertIn("manifest_bad_game", r.codes("error"), bad)
+            self.assertNotIn("manifest_no_game", r.codes("warning"), bad)
+            self.assertEqual(m["games"], "", bad)
+        r, _ = check(head + "game = Global-War-Dev >=\n")
+        self.assertIn("'>=' without a patch tag", r.to_text())
+        self.assertIn("Global-War-Dev >=", r.to_text())
+
+    def test_latest_per_api_and_games(self):
+        """index_build._latest: a version per (API major, games), not per API major only"""
+        from gwcat import index_build
+
+        def e(v, games, api="0.1.0", pre=False, yanked=False):
+            return {"v": v, "api": api, "pre": pre, "yanked": yanked, "games": games}
+
+        entries = [e("1.0.0", "0.4-Alpha"), e("1.1.0", "0.4-Alpha"), e("1.2.0", "Global-War-Dev"),
+                   e("1.3.0", "Global-War-Dev", yanked=True), e("1.4.0", "0.4-Alpha", pre=True),
+                   e("2.0.0", "Global-War-Dev", api="0.2.0"), e("2.1.0", "Global-War-Dev", api="0.2.0", pre=True)]
+        got = [(x["v"], x["games"]) for x in index_build._latest(entries)]
+        self.assertEqual(got, [("2.1.0", "Global-War-Dev"), ("2.0.0", "Global-War-Dev"), ("1.4.0", "0.4-Alpha"),
+                               ("1.2.0", "Global-War-Dev"), ("1.1.0", "0.4-Alpha")])
+        # an entry without "games" (an old caller) is the group of "not set"
+        old = [{"v": "1.0.0", "api": "", "pre": False, "yanked": False}, e("1.1.0", "", api="")]
+        self.assertEqual([x["v"] for x in index_build._latest(old)], ["1.1.0"])
+        # the group key is the set of items: another order or case is the same group; the spelling stays in the entry
+        same = [e("1.0.0", "Global-War-Dev, 0.4-Alpha"), e("1.1.0", "0.4-Alpha, Global-War-Dev"),
+                e("1.2.0", "global-war-dev, 0.4-ALPHA"), e("1.3.0", "0.4-Alpha"),
+                e("1.4.0", "Global-War-Dev >= P1"), e("1.5.0", "global-war-dev >= p1")]
+        got = [(x["v"], x["games"]) for x in index_build._latest(same)]
+        self.assertEqual(got, [("1.5.0", "global-war-dev >= p1"), ("1.3.0", "0.4-Alpha"),
+                               ("1.2.0", "global-war-dev, 0.4-ALPHA")])
+
 
 class CatalogTest(unittest.TestCase):
     TAGS = {"weapons", "traders"}

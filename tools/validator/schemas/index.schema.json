@@ -374,6 +374,10 @@
         "game": {
           "type": "string"
         },
+        "games": {
+          "type": "string",
+          "description": "[addon] game of the manifest, normalized: the game releases the version is made for (items through comma and space); empty - not set. Optional: an index written before it has no key"
+        },
         "merge_files": {
           "type": "integer",
           "minimum": 0
@@ -467,6 +471,10 @@
         },
         "game": {
           "type": "string"
+        },
+        "games": {
+          "type": "string",
+          "description": "[addon] game of the manifest, normalized: the game releases the version is made for (items through comma and space); empty - not set. Optional: an index written before it has no key"
         },
         "merge_files": {
           "type": "integer",

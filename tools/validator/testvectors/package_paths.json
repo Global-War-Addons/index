@@ -10,14 +10,18 @@
    ".git",
    ".github",
    "catalog",
-   ".gw_merge"
+   ".gw_merge",
+   ".vscode",
+   ".idea"
   ],
   "files": [
    ".gitignore",
    ".gitattributes",
    ".gitmodules",
    ".gw_addon.json",
-   ".git"
+   ".git",
+   "desktop.ini",
+   "thumbs.db"
   ]
  },
  "root": [
@@ -149,6 +153,41 @@
   {
    "path": "gamedata/.gw_addon.json",
    "dir": false,
+   "excluded": false
+  },
+  {
+   "path": ".vscode",
+   "dir": true,
+   "excluded": true
+  },
+  {
+   "path": ".idea",
+   "dir": true,
+   "excluded": true
+  },
+  {
+   "path": ".VSCode",
+   "dir": true,
+   "excluded": true
+  },
+  {
+   "path": "desktop.ini",
+   "dir": false,
+   "excluded": true
+  },
+  {
+   "path": "Thumbs.db",
+   "dir": false,
+   "excluded": true
+  },
+  {
+   "path": ".vscode",
+   "dir": false,
+   "excluded": false
+  },
+  {
+   "path": "desktop.ini",
+   "dir": true,
    "excluded": false
   }
  ],

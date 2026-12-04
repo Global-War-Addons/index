@@ -38,9 +38,10 @@ LAUNCHER_MARKER = ".gw_addon.json"
 # A working folder = the package + the things of a repo checkout and of the launcher at its root: the same lists as the
 # author mode of the launcher (launcher-new/src-tauri/src/service/addon_author.rs EXCLUDED_DIRS, EXCLUDED_FILES), in
 # lower case. Folder only: a zip of a release is the package itself.
-EXCLUDED_DIRS = (".git", ".github", "catalog", ".gw_merge")
+# .vscode, .idea: an editor opened on the folder (the workshop of the launcher); desktop.ini, thumbs.db: Windows Explorer
+EXCLUDED_DIRS = (".git", ".github", "catalog", ".gw_merge", ".vscode", ".idea")
 # ".git" as a FILE: the gitdir pointer of a git worktree or a submodule checkout
-EXCLUDED_FILES = (".gitignore", ".gitattributes", ".gitmodules", LAUNCHER_MARKER, ".git")
+EXCLUDED_FILES = (".gitignore", ".gitattributes", ".gitmodules", LAUNCHER_MARKER, ".git", "desktop.ini", "thumbs.db")
 
 
 def is_launcher_file(name):

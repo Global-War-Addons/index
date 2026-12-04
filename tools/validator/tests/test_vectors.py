@@ -8,19 +8,20 @@ the validator drifted from the engine: fix the code, not the vector (unless the 
 
 import json
 import os
+import re
 import shutil
 import tempfile
 import unittest
 
 import util  # noqa: F401  (sys.path)
-from gwcat import ltx, package
+from gwcat import ltx, manifest, package
 from gwcat.report import Report
 
 VECTORS = os.path.join(util.VALIDATOR, "testvectors")
 # The copy of the launcher in the GW workspace (catalog/validator -> launcher-new/src-tauri/testdata/vectors)
 LAUNCHER_COPY = os.path.normpath(os.path.join(util.VALIDATOR, "..", "..", "launcher-new", "src-tauri", "testdata",
                                               "vectors"))
-FILES = ("api_version.json", "game_tags.json", "addons_ltx.json", "package_paths.json")
+FILES = ("api_version.json", "game_tags.json", "addons_ltx.json", "package_paths.json", "addon_game.json")
 
 
 def load(name):
@@ -99,6 +100,59 @@ class AddonsLtxVectors(unittest.TestCase):
                 continue
             ini = ltx.parse(text)
             self.assertEqual(ini.names() == [], readable == "no_section", msg=c["name"])
+
+
+class AddonGameVectors(unittest.TestCase):
+    """[addon] game (addon_game.json). Only the grammar (parse) is code of the validator; match and patch belong to the
+    launcher (games_match), here they are checked against a small reference of this test, so a mistyped vector is found
+    on this side too"""
+
+    def test_parse(self):
+        head = "[addon]\nid = a\nversion = 1.0.0\ntype = content\n"
+        for c in load("addon_game.json")["parse"]:
+            e = c["expect"]
+            if e["kind"] == "unset":
+                # an empty value is no key for the ini reader: the manifest says so, not the item parser
+                r = Report("t")
+                m = manifest.check_manifest((head + "game =\n").encode("utf-8"), r)
+                self.assertEqual(m["games"], "", msg=repr(c["in"]))
+                self.assertIn("manifest_empty_game", r.codes("warning"), msg=repr(c["in"]))
+            elif e["kind"] == "ok":
+                self.assertEqual(ltx.parse_games(c["in"])[0], e["value"], msg=repr(c["in"]))
+                # idempotent: the normalized string parses to itself
+                self.assertEqual(ltx.parse_games(e["value"])[0], e["value"], msg=repr(c["in"]))
+            else:
+                with self.assertRaises(ltx.LtxError, msg=repr(c["in"])):
+                    ltx.parse_games(c["in"])
+
+    @staticmethod
+    def ref_match(mask, tag):
+        parts = [re.escape(p) for p in mask.split("*")]
+        return re.fullmatch(".*".join(parts), tag, re.IGNORECASE | re.DOTALL) is not None
+
+    @staticmethod
+    def ref_patch(chain, installed, cond):
+        chain = [t.lower() for t in chain]
+        have = {t.lower() for t in installed}
+        if cond.lower() not in chain:
+            return False
+        return any(t in have for t in chain[chain.index(cond.lower()):])
+
+    def test_match_reference(self):
+        for c in load("addon_game.json")["match"]:
+            self.assertEqual(self.ref_match(c["mask"], c["tag"]), c["expect"], msg=str(c))
+
+    def test_patch_reference(self):
+        for c in load("addon_game.json")["patch"]:
+            self.assertEqual(self.ref_patch(c["chain"], c["installed"], c["cond"]), c["expect"], msg=str(c))
+
+    def test_masks_of_the_vectors_are_valid(self):
+        # the match / patch inputs are what the grammar lets through
+        d = load("addon_game.json")
+        for c in d["match"]:
+            self.assertEqual(ltx.parse_games(c["mask"])[0], c["mask"], msg=str(c))
+        for c in d["patch"]:
+            ltx.parse_games("a >= " + c["cond"])
 
 
 class PackagePathVectors(unittest.TestCase):

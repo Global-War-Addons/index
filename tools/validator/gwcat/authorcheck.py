@@ -58,6 +58,12 @@ HINTS = {
     "manifest_unknown_capability": "[capabilities] knows fs_write, ffi, os_exec",
     "manifest_bom": "save addon.ltx as UTF-8 without BOM",
     "manifest_game_version_form": "game_version is a release tag of the game: v1.4.0, 0.5.5-patch4, 0.5.6-Beta",
+    "manifest_bad_game": "game is a comma list of release tags of the game, each with an optional lower bound of the "
+                         "patch: 0.5*-Beta, Global-War-Dev >= 0.5.5-patch3 (letters, digits . _ ( ) + - and * in a "
+                         "mask only; up to 32 items of 100 characters)",
+    "manifest_empty_game": "game is empty: write the game releases the addon is made for, game = Global-War-Dev",
+    "manifest_no_game": "the launcher does not install an addon without [addon] game: write the game releases it is "
+                        "made for, game = Global-War-Dev (a mask * is allowed: 0.5*-Beta)",
     "manifest_no_save_compat": "a location pack: write [location] save_compat = 1 (raise it when saves break)",
     "game_version_missing": "write [addon] game_version = <the game tag you made the replaced files on>, or move "
                             "the edits to DLTX mod_*.ltx / hooks so nothing is replaced",
