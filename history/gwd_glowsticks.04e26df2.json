@@ -1,0 +1,30 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_glowsticks-1.0.0.zip",
+        "sha256": "878a03676f74b035ee6df20053e00da5e753dc6b6a3cd25dcba632eadb2187a6",
+        "size": 858296
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-04",
+    "depends": "",
+    "game": "",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Release 1.0.0\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 5312254,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]

@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "script",
   "catalog": {
     "authors": [
       "Lucy",
@@ -49,6 +50,7 @@
     ]
   },
   "catalog_checked": "59bde5f74519d18345c63d8491b89dd182758a40:a63073ba",
+  "history": "history/gwd_glowsticks.04e26df2.json",
   "id": "gwd_glowsticks",
   "repo": "Global-War-Addons/gwd_glowsticks",
   "repo_id": 1483599989,
@@ -85,12 +87,13 @@
       "merge_files": 0,
       "notes": "Release 1.0.0\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-04T16:48:55Z",
       "release_id": 469361821,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 5312254
     }
