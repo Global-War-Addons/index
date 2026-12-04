@@ -9,7 +9,7 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "",
+    "icon": "icon.png",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,8 +23,15 @@
       "": "Extended companions",
       "ru": "Расширенные компаньоны"
     },
-    "rev": "2fcdbb762cd6c26eefd598f85f354b85cc41265d",
-    "screenshots": [],
+    "rev": "a616f34d4ec5b9c2b4894711678f1a38caca5264",
+    "screenshots": [
+      "screenshots/01_command_tiles.webp",
+      "screenshots/02_dialog.webp",
+      "screenshots/03_equipment.webp",
+      "screenshots/04_before_equipment.webp",
+      "screenshots/05_after_equipment.webp",
+      "screenshots/06_squad.webp"
+    ],
     "summary": {
       "": "Companion improvements: send your companion squad to a trader of your (or an allied) faction to sell the loot they found",
       "ru": "Улучшения напарников: отряд-напарник сам продаёт найденное торговцу своей или союзной группировки"
@@ -33,7 +40,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "2fcdbb762cd6c26eefd598f85f354b85cc41265d:a63073ba",
+  "catalog_checked": "a616f34d4ec5b9c2b4894711678f1a38caca5264:a63073ba",
   "history": "history/gwd_companion_extended.830a5c80.json",
   "id": "gwd_companion_extended",
   "repo": "Global-War-Addons/gwd_companion_extended",
