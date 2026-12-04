@@ -1,0 +1,168 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 3173
+    },
+    {
+      "path": "README.md",
+      "size": 6783
+    },
+    {
+      "path": "addon.ltx",
+      "size": 2471
+    },
+    {
+      "path": "gamedata/configs/misc/trade/mod_supplies_addons_gwd_glowsticks.ltx",
+      "size": 386
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_base_modded_gwd_glowsticks.ltx",
+      "size": 276
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_misc_modded_gwd_glowsticks.ltx",
+      "size": 827
+    },
+    {
+      "path": "gamedata/configs/mod_system_gwd_glowsticks.ltx",
+      "size": 12523
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_glowsticks.xml",
+      "size": 5564
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_glowsticks.xml",
+      "size": 9706
+    },
+    {
+      "path": "gamedata/meshes/dynamics/devices/dev_detector_1/dev_detector_1_hud_animation.omf",
+      "size": 10971
+    },
+    {
+      "path": "gamedata/meshes/dynamics/devices/dev_glowstick/dev_glowstick_glow.ogf",
+      "size": 45824
+    },
+    {
+      "path": "gamedata/meshes/dynamics/devices/dev_glowstick/dev_glowstick_glow_blue.ogf",
+      "size": 45832
+    },
+    {
+      "path": "gamedata/meshes/dynamics/devices/dev_glowstick/dev_glowstick_glow_orange.ogf",
+      "size": 45836
+    },
+    {
+      "path": "gamedata/meshes/dynamics/devices/dev_glowstick/dev_glowstick_glow_red.ogf",
+      "size": 45830
+    },
+    {
+      "path": "gamedata/meshes/dynamics/devices/dev_glowstick/dev_glowstick_hud.ogf",
+      "size": 114519
+    },
+    {
+      "path": "gamedata/meshes/dynamics/devices/dev_glowstick/dev_glowstick_hud_blue.ogf",
+      "size": 114527
+    },
+    {
+      "path": "gamedata/meshes/dynamics/devices/dev_glowstick/dev_glowstick_hud_orange.ogf",
+      "size": 114531
+    },
+    {
+      "path": "gamedata/meshes/dynamics/devices/dev_glowstick/dev_glowstick_hud_red.ogf",
+      "size": 114525
+    },
+    {
+      "path": "gamedata/meshes/globalwar_weapons/wpn_hand_animations/dev_hand_glowstick_hud_animation.omf",
+      "size": 102255
+    },
+    {
+      "path": "gamedata/scripts/gwd_glowsticks_common.script",
+      "size": 3362
+    },
+    {
+      "path": "gamedata/scripts/gwd_glowsticks_lamp.script",
+      "size": 1338
+    },
+    {
+      "path": "gamedata/scripts/gwd_glowsticks_main.script",
+      "size": 25134
+    },
+    {
+      "path": "gamedata/shaders/gl/models_selflight_glowstick.s",
+      "size": 539
+    },
+    {
+      "path": "gamedata/shaders/r1/models_selflight_glowstick.s",
+      "size": 380
+    },
+    {
+      "path": "gamedata/shaders/r2/models_selflight_glowstick.s",
+      "size": 383
+    },
+    {
+      "path": "gamedata/shaders/r3/models_selflight_glowstick.s",
+      "size": 612
+    },
+    {
+      "path": "gamedata/shaders/r4/lua/models_selflight_glowstick.s",
+      "size": 612
+    },
+    {
+      "path": "gamedata/shaders/r5/models_selflight_glowstick.s",
+      "size": 864
+    },
+    {
+      "path": "gamedata/sounds/device/glowstick_draw.ogg",
+      "size": 33889
+    },
+    {
+      "path": "gamedata/sounds/device/glowstick_holster.ogg",
+      "size": 45654
+    },
+    {
+      "path": "gamedata/textures/glow/empty.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/item/item_glowstick.dds",
+      "size": 174904
+    },
+    {
+      "path": "gamedata/textures/item/item_glowstick_light.dds",
+      "size": 1048704
+    },
+    {
+      "path": "gamedata/textures/item/item_glowstick_lightcyan.dds",
+      "size": 1048704
+    },
+    {
+      "path": "gamedata/textures/item/item_glowstick_lightorange.dds",
+      "size": 1048704
+    },
+    {
+      "path": "gamedata/textures/item/item_glowstick_lightred.dds",
+      "size": 1048704
+    },
+    {
+      "path": "gamedata/textures/ui/ui_icon_equipment/items/device_glowstick.dds",
+      "size": 4224
+    },
+    {
+      "path": "gamedata/textures/ui/ui_icon_equipment/items/device_glowstick_blue.dds",
+      "size": 4224
+    },
+    {
+      "path": "gamedata/textures/ui/ui_icon_equipment/items/device_glowstick_orange.dds",
+      "size": 4224
+    },
+    {
+      "path": "gamedata/textures/ui/ui_icon_equipment/items/device_glowstick_red.dds",
+      "size": 4224
+    }
+  ],
+  "id": "gwd_glowsticks",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

@@ -27,7 +27,7 @@
       "": "Glowsticks",
       "ru": "Химсветы"
     },
-    "rev": "74acd82a952de89ed968b4e8ea378051efadad7d",
+    "rev": "59bde5f74519d18345c63d8491b89dd182758a40",
     "screenshots": [
       "screenshots/01_cyan_dark_room.webp",
       "screenshots/02_cyan_yard.webp",
@@ -48,10 +48,51 @@
       "traders"
     ]
   },
-  "catalog_checked": "74acd82a952de89ed968b4e8ea378051efadad7d:a63073ba",
+  "catalog_checked": "59bde5f74519d18345c63d8491b89dd182758a40:a63073ba",
   "id": "gwd_glowsticks",
   "repo": "Global-War-Addons/gwd_glowsticks",
   "repo_id": 1483599989,
   "schema": 1,
-  "versions": {}
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 832786806,
+          "name": "gwd_glowsticks-1.0.0.zip",
+          "sha256": "878a03676f74b035ee6df20053e00da5e753dc6b6a3cd25dcba632eadb2187a6",
+          "size": 858296,
+          "updated_at": "2026-12-04T15:39:25Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-04T16:47:59Z",
+      "date": "2026-12-04",
+      "files": "files/gwd_glowsticks/1.0.0.json",
+      "game": "",
+      "issue": 4,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "script"
+      },
+      "merge_files": 0,
+      "notes": "Release 1.0.0\n\n",
+      "pre": false,
+      "release_id": 469361821,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 5312254
+    }
+  }
 }
