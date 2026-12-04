@@ -50,8 +50,14 @@
     ]
   },
   "catalog_checked": "59bde5f74519d18345c63d8491b89dd182758a40:a63073ba",
-  "history": "history/gwd_glowsticks.04e26df2.json",
+  "history": "history/gwd_glowsticks.1bd61566.json",
   "id": "gwd_glowsticks",
+  "old_history": [
+    {
+      "file": "history/gwd_glowsticks.04e26df2.json",
+      "replaced_at": "2026-12-04T21:57:05Z"
+    }
+  ],
   "repo": "Global-War-Addons/gwd_glowsticks",
   "repo_id": 1483599989,
   "schema": 1,
@@ -78,6 +84,7 @@
         "conflicts": "",
         "depends": "",
         "game_version": "",
+        "games": "Global-War-Dev",
         "load_after": [],
         "patches": [],
         "plugin_api": "",

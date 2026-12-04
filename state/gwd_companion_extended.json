@@ -41,8 +41,14 @@
     ]
   },
   "catalog_checked": "242ec376146368469e1ce0fe4fa30de7772379ea:a63073ba",
-  "history": "history/gwd_companion_extended.830a5c80.json",
+  "history": "history/gwd_companion_extended.a98227a3.json",
   "id": "gwd_companion_extended",
+  "old_history": [
+    {
+      "file": "history/gwd_companion_extended.830a5c80.json",
+      "replaced_at": "2026-12-04T21:57:05Z"
+    }
+  ],
   "repo": "Global-War-Addons/gwd_companion_extended",
   "repo_id": 1478547965,
   "schema": 1,
@@ -69,6 +75,7 @@
         "conflicts": "",
         "depends": "",
         "game_version": "",
+        "games": "",
         "load_after": [],
         "patches": [],
         "plugin_api": "",
