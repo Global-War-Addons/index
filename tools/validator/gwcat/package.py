@@ -41,7 +41,9 @@ LAUNCHER_MARKER = ".gw_addon.json"
 # .vscode, .idea: an editor opened on the folder (the workshop of the launcher); desktop.ini, thumbs.db: Windows Explorer
 EXCLUDED_DIRS = (".git", ".github", "catalog", ".gw_merge", ".vscode", ".idea")
 # ".git" as a FILE: the gitdir pointer of a git worktree or a submodule checkout
-EXCLUDED_FILES = (".gitignore", ".gitattributes", ".gitmodules", LAUNCHER_MARKER, ".git", "desktop.ini", "thumbs.db")
+# bump.sh: the release helper of the author (catalog/template/bump.sh) - an OS script, never a part of the package
+EXCLUDED_FILES = (".gitignore", ".gitattributes", ".gitmodules", LAUNCHER_MARKER, ".git", "desktop.ini", "thumbs.db",
+                  "bump.sh")
 
 
 def is_launcher_file(name):
