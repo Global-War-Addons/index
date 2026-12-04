@@ -13,6 +13,7 @@ changes leaves git clean and the players' ETag of index.json stays (11 section 4
 import datetime
 import json
 import os
+import zipfile
 import re
 import shutil
 import tempfile
@@ -199,7 +200,7 @@ def ingest(idx, provider, cfg, snapshots, log, gw_merge=None, only=None, now=Non
     now = now or utc_now()
     issues = issues or DirectIssues(provider)
     summary = {"new": [], "pending": [], "invalid": [], "yanked": [], "gone": [], "retry": [], "retry_later": [],
-               "paused": [], "replaced": [], "catalog_errors": [], "failed": [], "issues": 0}
+               "paused": [], "replaced": [], "catalog_errors": [], "failed": [], "backfilled": [], "issues": 0}
     merge_key = strictjson.sha256_file(gw_merge)[:8] if gw_merge and os.path.isfile(gw_merge) else ""
     work_root = work_root or tempfile.mkdtemp(prefix="gwcat_ingest_")
     try:
@@ -354,6 +355,8 @@ def _ingest_releases(idx, provider, cfg, snapshots, st, name, now, summary, log,
                 {"id": name, "path": ["versions", version, "issue"]})
             summary["yanked"].append("%s@%s" % (name, version))
             summary["issues"] += 1
+        elif "manifest" in sv and "games" not in sv["manifest"]:
+            _backfill_games(provider, sv, name, version, rel, work, summary, log)
     for version in list(st.get("retry", {})):
         if version not in seen or st["versions"].get(version, {}).get("status") not in (None, "invalid"):
             st["retry"].pop(version)  # the release is gone or the version got its result
@@ -364,6 +367,54 @@ def _ingest_releases(idx, provider, cfg, snapshots, st, name, now, summary, log,
             sv["status"] = "gone"
             sv["reason"] = "the release is deleted or made a draft"
             summary["gone"].append("%s@%s" % (name, version))
+
+
+def _read_zip_member(path, member, limit):
+    """One file of a zip as bytes, None when it is not there or is larger than `limit`"""
+    with zipfile.ZipFile(path) as zf:
+        try:
+            info = zf.getinfo(member)
+        except KeyError:
+            return None
+        if info.file_size > limit:
+            return None
+        return zf.read(info)
+
+
+def _backfill_games(provider, sv, name, version, rel, work, summary, log):
+    """[addon] game of a version checked before the index knew the field (plans/addon_game_compat): its manifest in
+    state/ has no "games", so the launcher would take it for an addon without a game release. addon.ltx is read once
+    from part1 of the checked package (its sha256 must be the checked one) and only "games" is added; nothing else of
+    the version is checked again. A download error leaves it for the next run; a changed package is not read (a listed
+    or pending version with changed assets is yanked above)"""
+    label = "%s@%s" % (name, version)
+    first = (sv.get("assets") or [None])[0]
+    asset = first and next((a for a in rel["assets"] if a["name"] == first["name"]), None)
+    if not asset:
+        sv["manifest"]["games"] = ""
+        log("%s: no package asset to read [addon] game from: games = \"\"" % label)
+        summary["backfilled"].append(label)
+        return
+    vwork = os.path.join(work, "backfill-" + version)
+    os.makedirs(vwork, exist_ok=True)
+    try:
+        dest = provider.download_asset(name, rel, asset, os.path.join(vwork, asset["name"]))
+        if first.get("sha256") and strictjson.sha256_file(dest) != first["sha256"]:
+            log("::warning::%s: the package differs from the checked one: [addon] game is not read" % label)
+            return
+        data = _read_zip_member(dest, "addon.ltx", limits.MANIFEST_MAX_BYTES)
+    except Exception as e:  # noqa: BLE001 - the network or a broken zip: the next run tries again
+        log("%s: [addon] game not read (%s: %s), the next run tries again" % (label, type(e).__name__, e))
+        return
+    finally:
+        shutil.rmtree(vwork, ignore_errors=True)
+    games = ""
+    if data is not None:
+        man = manifest_mod.check_manifest(data, Report(label), "addon.ltx", expect_id=name)
+        games = (man or {}).get("games", "")
+    sv["manifest"]["games"] = games
+    log("%s: [addon] game backfilled from the package: %s" % (label, games or "(not set)"))
+    summary["backfilled"].append(label)
 
 
 def _package_names(rel, addon_id, version):
@@ -517,7 +568,7 @@ def _check_new_version(idx, provider, cfg, snapshots, st, name, version, rel, no
         strictjson.write_file(vf_path, vf)
     man = result["manifest"]
     sv.update({"manifest": {k: man[k] for k in ("type", "api", "plugin_api", "depends", "conflicts", "load_after",
-                                                 "patches", "caps", "save_compat", "game_version")},
+                                                 "patches", "caps", "save_compat", "game_version", "games")},
                "caps_found": result["caps_found"], "scanner": result["scanner"],
                "files": "files/%s/%s.json" % (name, version), "unpacked_size": result["unpacked_size"],
                "merge_files": _merge_files(files_dir, result.get("merge")), "game": result.get("game_tag", "")})
@@ -612,24 +663,37 @@ def _entry(addon_id, version, sv, cfg, prev_save_compat):
             "save_compat": man["save_compat"], "breaks_saves": breaks, "size": sv.get("unpacked_size", 0),
             "assets": [{"name": a["name"], "kind": "content", "size": a["size"], "sha256": a["sha256"]}
                        for a in sv["assets"]],
-            "game": sv.get("game", ""), "merge_files": sv.get("merge_files", 0),
+            "game": sv.get("game", ""), "merge_files": sv.get("merge_files", 0), "games": man.get("games", ""),
             "notes": sv.get("notes", ""), "yanked": yanked}
 
 
+def _games_key(games):
+    """The group key of a games string: the same set of items written in another order or case is one group
+    (items lower-cased, sorted). The index keeps the spelling of the author; only the grouping is normalized"""
+    if not games:
+        return ()
+    try:
+        items = ltx.parse_games(games)[1]
+    except ltx.LtxError:  # a state is checked by the validator, but a hand-edited one must not stop the render
+        items = [(games, None)]
+    return tuple(sorted((m.lower(), (p or "").lower()) for m, p in items))
+
+
 def _latest(entries):
-    """11 section 4.3: the last stable version of every API major + the last pre-release of that major when it is newer
-    than its stable one (review F18: a beta under API 0.1 was hidden by a stable version under 0.2, which a player on
-    the engine 0.1 cannot install)"""
+    """11 section 4.3: the last stable version of every group (API major, games) + the last pre-release of that group
+    when it is newer than its stable one (review F18: a beta under API 0.1 was hidden by a stable version under 0.2,
+    which a player on the engine 0.1 cannot install). games (plans/addon_game_compat/plan.md 4.1) is a group key too:
+    a new version for Global-War-Dev must not push out the last version for 0.4-Alpha"""
     live = [e for e in entries if not e["yanked"]]
     best, best_pre = {}, {}
     for e in live:
-        major = _api_major(e["api"])
+        key = (_api_major(e["api"]), _games_key(e.get("games", "")))
         group = best_pre if e["pre"] else best
-        if major not in group or vkey(e["v"]) > vkey(group[major]["v"]):
-            group[major] = e
+        if key not in group or vkey(e["v"]) > vkey(group[key]["v"]):
+            group[key] = e
     out = list(best.values())
-    for major, e in best_pre.items():
-        if major not in best or vkey(e["v"]) > vkey(best[major]["v"]):
+    for key, e in best_pre.items():
+        if key not in best or vkey(e["v"]) > vkey(best[key]["v"]):
             out.append(e)
     out.sort(key=lambda e: vkey(e["v"]), reverse=True)
     return [{k: v for k, v in e.items() if k not in ("notes", "yanked")} for e in out]

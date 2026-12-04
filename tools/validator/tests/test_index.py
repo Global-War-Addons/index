@@ -232,6 +232,81 @@ class IndexFlowTest(unittest.TestCase):
         self.assertEqual(st["stats"], {"my_addon": [0, 5]})
         self.assertFalse(index_build.stats(self.idx, self.provider, quiet, now="2026-11-06T00:00:00Z"))
 
+    def test_games_in_the_index_and_latest(self):
+        """[addon] game -> state manifest -> "games" of every entry; latest keeps a version per (API major, games)"""
+        self.org.release("my_addon", "v1.0.0", self.addon("1.0.0", extra="game = 0.4-Alpha"))
+        self.ingest()
+        index_build.review(self.idx, "my_addon", "1.0.0", "approve", now=T0)
+        self.assertEqual(self.state()["versions"]["1.0.0"]["manifest"]["games"], "0.4-Alpha")
+        self.org.release("my_addon", "v1.1.0", self.addon("1.1.0", extra="game =  Global-War-Dev>=0.5.5-patch3 ,"
+                                                                         "global-war-dev>=0.5.5-PATCH3"),
+                         date="2026-11-02T00:00:00Z")
+        self.org.release("my_addon", "v1.2.0", self.addon("1.2.0", extra="game = 0.4-Alpha"),
+                         date="2026-11-03T00:00:00Z")
+        self.org.release("my_addon", "v1.3.0", self.addon("1.3.0", extra="game = 0.4-Alpha"), pre=True,
+                         date="2026-11-04T00:00:00Z")
+        self.org.release("my_addon", "v1.4.0", self.addon("1.4.0"), date="2026-11-05T00:00:00Z")  # no game
+        self.org.release("my_addon", "v1.5.0", self.addon("1.5.0", extra="game = a b"), date="2026-11-06T00:00:00Z")
+        s = self.ingest()
+        self.assertEqual(s["invalid"], ["my_addon@1.5.0"])  # manifest_bad_game is an error
+        self.assertIn("manifest_bad_game", self.state()["versions"]["1.5.0"]["errors"][0])
+        self.assertEqual(sorted(s["new"]), ["my_addon@1.1.0", "my_addon@1.2.0", "my_addon@1.3.0", "my_addon@1.4.0"])
+        self.render()
+        a = self.index_json()["addons"][0]
+        # not game-less 1.4.0 only: one per (api 0.1, games); the pre-release 1.3.0 is newer than 1.2.0 of its group
+        self.assertEqual([(e["v"], e["pre"], e["games"]) for e in a["latest"]],
+                         [("1.4.0", False, ""), ("1.3.0", True, "0.4-Alpha"),
+                          ("1.2.0", False, "0.4-Alpha"), ("1.1.0", False, "Global-War-Dev >= 0.5.5-patch3")])
+        hist = strictjson.load_file(os.path.join(self.index, *a["history"].split("/")))
+        self.assertEqual({e["v"]: e["games"] for e in hist},
+                         {"1.4.0": "", "1.3.0": "0.4-Alpha", "1.2.0": "0.4-Alpha", "1.1.0":
+                          "Global-War-Dev >= 0.5.5-patch3", "1.0.0": "0.4-Alpha"})
+        # a state written before the field: no "games" in its manifest reads as ""
+        st = self.state()
+        del st["versions"]["1.4.0"]["manifest"]["games"]
+        self.idx.save_state(st)
+        self.render()
+        a = self.index_json()["addons"][0]
+        self.assertEqual(next(e["games"] for e in a["latest"] if e["v"] == "1.4.0"), "")
+        self.assert_consistent()
+
+    def test_games_backfilled_from_the_package(self):
+        """A version checked before the index knew [addon] game: its state manifest has no "games" - the next run reads
+        addon.ltx of its checked package once and adds the field; nothing else of the version changes"""
+        self.org.release("my_addon", "v1.0.0", self.addon("1.0.0", extra="game = Global-War-Dev"))
+        self.org.release("my_addon", "v1.1.0", self.addon("1.1.0"), date="2026-11-02T00:00:00Z")  # no game
+        self.ingest()
+        index_build.review(self.idx, "my_addon", "1.0.0", "approve", now=T0)
+        st = self.state()
+        before = json.loads(json.dumps(st["versions"]["1.0.0"]))
+        for v in ("1.0.0", "1.1.0"):
+            del st["versions"][v]["manifest"]["games"]  # as the state of the old validator wrote it
+        self.idx.save_state(st)
+        s = self.ingest()
+        self.assertEqual(sorted(s["backfilled"]), ["my_addon@1.0.0", "my_addon@1.1.0"])
+        self.assertEqual(s["new"], [])
+        st = self.state()
+        self.assertEqual(st["versions"]["1.0.0"], before)  # only "games" came back, the rest is as it was
+        self.assertEqual(st["versions"]["1.1.0"]["manifest"]["games"], "")
+        self.assertEqual(self.ingest()["backfilled"], [])  # once
+        self.render()
+        a = self.index_json()["addons"][0]
+        self.assertEqual({e["v"]: e["games"] for e in a["latest"]}, {"1.0.0": "Global-War-Dev"})  # 1.1.0: pending
+        self.assert_consistent()
+
+    def test_games_not_backfilled_from_another_package(self):
+        """The package on the release is not the checked one (its sha256 differs): addon.ltx of it is not read"""
+        self.org.release("my_addon", "v1.0.0", self.addon("1.0.0", extra="game = Global-War-Dev"))
+        self.ingest()
+        index_build.review(self.idx, "my_addon", "1.0.0", "approve", now=T0)
+        st = self.state()
+        del st["versions"]["1.0.0"]["manifest"]["games"]
+        st["versions"]["1.0.0"]["assets"][0]["sha256"] = "0" * 64
+        self.idx.save_state(st)
+        s = self.ingest()
+        self.assertEqual(s["backfilled"], [])
+        self.assertNotIn("games", self.state()["versions"]["1.0.0"]["manifest"])
+
     def test_bad_catalog_keeps_the_old_card(self):
         self.org.release("my_addon", "v1.0.0", self.addon("1.0.0"))
         self.ingest()

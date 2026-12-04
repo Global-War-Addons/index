@@ -1,0 +1,766 @@
+{
+ "about": [
+  "[addon] game of addon.ltx: the game releases an addon is made for (plans/addon_game_compat/plan.md section 3). game = item { , item }, item = mask [ >= patch_tag ].",
+  "parse: 'in' is the text of the value fed to the parser (the ini reader has trimmed ' ', TAB, CR, LF around the whole value and an empty value 'game =' is no key: it is the vector kind 'unset', never reaches the item parser). kind 'ok': 'value' is the normalized string (items through ', ', 'mask >= patch' with one space around '>=', the spelling of the author kept, duplicates dropped case-insensitively - the first one stays). kind 'error': the value is refused (validator manifest_bad_game); 'why' is for the reader, not compared. A string of spaces only is an empty item: an error. Limits: at most 32 items (counted as written, before the duplicates are dropped), an item (trimmed) at most 100 characters. Mask: A-Z a-z 0-9 . _ ( ) + - and *; patch tag: the same without *; ASCII only.",
+  "match: a mask against the 'tag' of the release of the installation: the whole tag, case-insensitive, '*' is any number (also none) of any characters, every other character is literal (no regex, no '?').",
+  "patch: 'chain' - the patches of the release in the order of the chain (base_patch), 'installed' - the tags of the installed patches (any order, may hold tags outside the chain), 'cond' - the patch tag after '>='. True when an installed patch of the chain stands at the position of cond or later; a cond that is not in the chain, no installed patch of the chain, an empty chain - false. Tags are compared case-insensitively.",
+  "Who runs what: parse - validator (tests/test_vectors.py, gwcat/ltx.py parse_games) and launcher (addon_catalog.rs parse_games). match and patch - the launcher only (games_match); the validator has no matching, its test only checks the vectors with a small reference matcher of its own (not production code)."
+ ],
+ "parse": [
+  {
+   "in": "",
+   "expect": {
+    "kind": "unset"
+   }
+  },
+  {
+   "in": "0.4-Alpha",
+   "expect": {
+    "kind": "ok",
+    "value": "0.4-Alpha"
+   }
+  },
+  {
+   "in": "0.5*-Beta, Global-War-Dev",
+   "expect": {
+    "kind": "ok",
+    "value": "0.5*-Beta, Global-War-Dev"
+   }
+  },
+  {
+   "in": "Global-War-Dev >= 0.5.5-patch3",
+   "expect": {
+    "kind": "ok",
+    "value": "Global-War-Dev >= 0.5.5-patch3"
+   }
+  },
+  {
+   "in": "Global-War-Dev>=0.5.5-patch3",
+   "expect": {
+    "kind": "ok",
+    "value": "Global-War-Dev >= 0.5.5-patch3"
+   }
+  },
+  {
+   "in": "Global-War-Dev  >=  0.5.5-patch3",
+   "expect": {
+    "kind": "ok",
+    "value": "Global-War-Dev >= 0.5.5-patch3"
+   }
+  },
+  {
+   "in": "  Global-War-Dev \t>=\t 0.5.5-patch3  ,  0.4-Alpha ",
+   "expect": {
+    "kind": "ok",
+    "value": "Global-War-Dev >= 0.5.5-patch3, 0.4-Alpha"
+   }
+  },
+  {
+   "in": "Call-of-Pripyat-1.6.02-(OpenXRay)",
+   "expect": {
+    "kind": "ok",
+    "value": "Call-of-Pripyat-1.6.02-(OpenXRay)"
+   }
+  },
+  {
+   "in": "a_b+c.d",
+   "expect": {
+    "kind": "ok",
+    "value": "a_b+c.d"
+   }
+  },
+  {
+   "in": "*",
+   "expect": {
+    "kind": "ok",
+    "value": "*"
+   }
+  },
+  {
+   "in": "a*b*c",
+   "expect": {
+    "kind": "ok",
+    "value": "a*b*c"
+   }
+  },
+  {
+   "in": "Global-War-*",
+   "expect": {
+    "kind": "ok",
+    "value": "Global-War-*"
+   }
+  },
+  {
+   "in": "0.4-Alpha,0.5*-Beta",
+   "expect": {
+    "kind": "ok",
+    "value": "0.4-Alpha, 0.5*-Beta"
+   }
+  },
+  {
+   "in": "0.4-Alpha, 0.4-ALPHA, 0.4-alpha >= P1, 0.4-Alpha >= p1",
+   "expect": {
+    "kind": "ok",
+    "value": "0.4-Alpha, 0.4-alpha >= P1"
+   }
+  },
+  {
+   "in": "A, a",
+   "expect": {
+    "kind": "ok",
+    "value": "A"
+   }
+  },
+  {
+   "in": "a, a >= p1",
+   "expect": {
+    "kind": "ok",
+    "value": "a, a >= p1"
+   }
+  },
+  {
+   "in": "v0, v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31",
+   "expect": {
+    "kind": "ok",
+    "value": "v0, v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31"
+   }
+  },
+  {
+   "in": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "expect": {
+    "kind": "ok",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  {
+   "in": "  xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  ",
+   "expect": {
+    "kind": "ok",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  {
+   "in": "a >= ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+   "expect": {
+    "kind": "ok",
+    "value": "a >= ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp"
+   }
+  },
+  {
+   "in": " ",
+   "expect": {
+    "kind": "error",
+    "why": "an item of spaces only: empty item"
+   }
+  },
+  {
+   "in": "\t",
+   "expect": {
+    "kind": "error",
+    "why": "an item of a tab only: empty item"
+   }
+  },
+  {
+   "in": "a,,b",
+   "expect": {
+    "kind": "error",
+    "why": "empty item"
+   }
+  },
+  {
+   "in": "a,",
+   "expect": {
+    "kind": "error",
+    "why": "empty item (a trailing comma)"
+   }
+  },
+  {
+   "in": ",a",
+   "expect": {
+    "kind": "error",
+    "why": "empty item (a leading comma)"
+   }
+  },
+  {
+   "in": ",",
+   "expect": {
+    "kind": "error",
+    "why": "empty items"
+   }
+  },
+  {
+   "in": "a, ",
+   "expect": {
+    "kind": "error",
+    "why": "empty item (a trailing comma and a space)"
+   }
+  },
+  {
+   "in": "0.5 Beta",
+   "expect": {
+    "kind": "error",
+    "why": "a space inside a mask"
+   }
+  },
+  {
+   "in": "a b >= p",
+   "expect": {
+    "kind": "error",
+    "why": "a space inside a mask"
+   }
+  },
+  {
+   "in": "a ≥ p1",
+   "expect": {
+    "kind": "error",
+    "why": "a character that is not allowed (and a space inside a mask)"
+   }
+  },
+  {
+   "in": ">= p1",
+   "expect": {
+    "kind": "error",
+    "why": "no mask before >="
+   }
+  },
+  {
+   "in": "Global-War-Dev >=",
+   "expect": {
+    "kind": "error",
+    "why": ">= without a patch tag"
+   }
+  },
+  {
+   "in": "Global-War-Dev >=  ",
+   "expect": {
+    "kind": "error",
+    "why": ">= without a patch tag"
+   }
+  },
+  {
+   "in": "a >= p*",
+   "expect": {
+    "kind": "error",
+    "why": "* in a patch tag"
+   }
+  },
+  {
+   "in": "a >= p 1",
+   "expect": {
+    "kind": "error",
+    "why": "a space inside a patch tag"
+   }
+  },
+  {
+   "in": "a >= p1 >= p2",
+   "expect": {
+    "kind": "error",
+    "why": "more than one >="
+   }
+  },
+  {
+   "in": "a > p1",
+   "expect": {
+    "kind": "error",
+    "why": "a '>' is not allowed in a mask"
+   }
+  },
+  {
+   "in": "a >= p1 > p2",
+   "expect": {
+    "kind": "error",
+    "why": "a '>' is not allowed in a patch tag"
+   }
+  },
+  {
+   "in": "a=b",
+   "expect": {
+    "kind": "error",
+    "why": "a '=' is not allowed"
+   }
+  },
+  {
+   "in": "a/b",
+   "expect": {
+    "kind": "error",
+    "why": "a '/' is not allowed"
+   }
+  },
+  {
+   "in": "aé",
+   "expect": {
+    "kind": "error",
+    "why": "a non-ASCII letter"
+   }
+  },
+  {
+   "in": "Релиз",
+   "expect": {
+    "kind": "error",
+    "why": "Cyrillic in a mask"
+   }
+  },
+  {
+   "in": "a >= пatch",
+   "expect": {
+    "kind": "error",
+    "why": "Cyrillic in a patch tag"
+   }
+  },
+  {
+   "in": "v0, v1, v2, v3, v4, v5, v6, v7, v8, v9, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32",
+   "expect": {
+    "kind": "error",
+    "why": "33 items, at most 32"
+   }
+  },
+  {
+   "in": "a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a",
+   "expect": {
+    "kind": "error",
+    "why": "33 items: the limit counts the items as written, before the duplicates are dropped"
+   }
+  },
+  {
+   "in": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "expect": {
+    "kind": "error",
+    "why": "an item of 101 characters, at most 100"
+   }
+  },
+  {
+   "in": "a >= pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+   "expect": {
+    "kind": "error",
+    "why": "an item of 101 characters (the spaces and >= count)"
+   }
+  }
+ ],
+ "match": [
+  {
+   "mask": "0.5*-Beta",
+   "tag": "0.5.2-Beta",
+   "expect": true
+  },
+  {
+   "mask": "0.5*-Beta",
+   "tag": "0.5-Beta",
+   "expect": true
+  },
+  {
+   "mask": "0.5*-Beta",
+   "tag": "0.5.2-beta",
+   "expect": true
+  },
+  {
+   "mask": "0.5*-Beta",
+   "tag": "0.5.10.3-BETA",
+   "expect": true
+  },
+  {
+   "mask": "0.5*-Beta",
+   "tag": "0.4-Alpha",
+   "expect": false
+  },
+  {
+   "mask": "0.5*-Beta",
+   "tag": "0.5.2-Beta2",
+   "expect": false
+  },
+  {
+   "mask": "0.5*-Beta",
+   "tag": "0.5.2-Beta-patch1",
+   "expect": false
+  },
+  {
+   "mask": "0.5*-Beta",
+   "tag": "x0.5.2-Beta",
+   "expect": false
+  },
+  {
+   "mask": "0.4-Alpha",
+   "tag": "0.4-Alpha",
+   "expect": true
+  },
+  {
+   "mask": "0.4-Alpha",
+   "tag": "0.4-ALPHA",
+   "expect": true
+  },
+  {
+   "mask": "0.4-Alpha",
+   "tag": "0.4-Alphabet",
+   "expect": false
+  },
+  {
+   "mask": "0.4-Alpha",
+   "tag": "0.4-Alph",
+   "expect": false
+  },
+  {
+   "mask": "0.4.Alpha",
+   "tag": "0.4xAlpha",
+   "expect": false
+  },
+  {
+   "mask": "*",
+   "tag": "Global-War-Dev",
+   "expect": true
+  },
+  {
+   "mask": "*",
+   "tag": "0.4-Alpha",
+   "expect": true
+  },
+  {
+   "mask": "*",
+   "tag": "Call-of-Pripyat-1.6.02-(OpenXRay)",
+   "expect": true
+  },
+  {
+   "mask": "Global-War-*",
+   "tag": "Global-War-Dev",
+   "expect": true
+  },
+  {
+   "mask": "Global-War-*",
+   "tag": "global-war-dev",
+   "expect": true
+  },
+  {
+   "mask": "Global-War-*",
+   "tag": "Global-War-",
+   "expect": true
+  },
+  {
+   "mask": "Global-War-*",
+   "tag": "Global-War",
+   "expect": false
+  },
+  {
+   "mask": "Global-War-*",
+   "tag": "XGlobal-War-Dev",
+   "expect": false
+  },
+  {
+   "mask": "Global-War-Dev",
+   "tag": "Global-War-Dev",
+   "expect": true
+  },
+  {
+   "mask": "Global-War-Dev",
+   "tag": "global-war-dev",
+   "expect": true
+  },
+  {
+   "mask": "Global-War-Dev",
+   "tag": "Global-War-Dev2",
+   "expect": false
+  },
+  {
+   "mask": "Global-War-Dev",
+   "tag": "Global-War-De",
+   "expect": false
+  },
+  {
+   "mask": "*-Alpha",
+   "tag": "0.4-Alpha",
+   "expect": true
+  },
+  {
+   "mask": "*-Alpha",
+   "tag": "0.4-Alpha-2",
+   "expect": false
+  },
+  {
+   "mask": "*Dev*",
+   "tag": "Global-War-Dev",
+   "expect": true
+  },
+  {
+   "mask": "*Dev*",
+   "tag": "Global-War-Dev-2",
+   "expect": true
+  },
+  {
+   "mask": "*Dev*",
+   "tag": "Global-War",
+   "expect": false
+  },
+  {
+   "mask": "a*b*c",
+   "tag": "aXbYc",
+   "expect": true
+  },
+  {
+   "mask": "a*b*c",
+   "tag": "abc",
+   "expect": true
+  },
+  {
+   "mask": "a*b*c",
+   "tag": "acb",
+   "expect": false
+  },
+  {
+   "mask": "a**b",
+   "tag": "ab",
+   "expect": true
+  },
+  {
+   "mask": "a**b",
+   "tag": "aXXb",
+   "expect": true
+  },
+  {
+   "mask": "Call-of-Pripyat-1.6.02-(OpenXRay)",
+   "tag": "Call-of-Pripyat-1.6.02-(OpenXRay)",
+   "expect": true
+  },
+  {
+   "mask": "Call-of-Pripyat-1.6.02-(OpenXRay)",
+   "tag": "call-of-pripyat-1.6.02-(openxray)",
+   "expect": true
+  },
+  {
+   "mask": "Call-of-Pripyat-1.6.02-(OpenXRay)",
+   "tag": "Call-of-Pripyat-1.6.02-OpenXRay",
+   "expect": false
+  },
+  {
+   "mask": "Call-of-Pripyat-*",
+   "tag": "Call-of-Pripyat-1.6.02-(OpenXRay)",
+   "expect": true
+  },
+  {
+   "mask": "(*)",
+   "tag": "(x)",
+   "expect": true
+  },
+  {
+   "mask": "(*)",
+   "tag": "x",
+   "expect": false
+  },
+  {
+   "mask": "a+b",
+   "tag": "a+b",
+   "expect": true
+  },
+  {
+   "mask": "a+b",
+   "tag": "aab",
+   "expect": false
+  },
+  {
+   "mask": "a+b",
+   "tag": "ab",
+   "expect": false
+  },
+  {
+   "mask": "0.5.2",
+   "tag": "0x5x2",
+   "expect": false
+  }
+ ],
+ "patch": [
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "0.5.5-patch2"
+   ],
+   "cond": "0.5.5-patch1",
+   "expect": true
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "0.5.5-patch2"
+   ],
+   "cond": "0.5.5-patch2",
+   "expect": true
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "0.5.5-patch2"
+   ],
+   "cond": "0.5.5-patch3",
+   "expect": false
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "0.5.5-patch1",
+    "0.5.5-patch2"
+   ],
+   "cond": "0.5.5-patch2",
+   "expect": true
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "0.5.5-patch1",
+    "0.5.5-patch2"
+   ],
+   "cond": "0.5.5-patch3",
+   "expect": false
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "cond": "0.5.5-patch3",
+   "expect": true
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "0.5.5-patch3"
+   ],
+   "cond": "0.5.5-patch1",
+   "expect": true
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "0.5.5-patch3",
+    "0.5.5-patch1"
+   ],
+   "cond": "0.5.5-patch2",
+   "expect": true
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "0.5.5-patch2"
+   ],
+   "cond": "0.5.5-patch9",
+   "expect": false
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "0.5.5-patch2"
+   ],
+   "cond": "0.5.5-PATCH1",
+   "expect": true
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "0.5.5-PATCH2"
+   ],
+   "cond": "0.5.5-patch2",
+   "expect": true
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [],
+   "cond": "0.5.5-patch1",
+   "expect": false
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "other-patch"
+   ],
+   "cond": "0.5.5-patch1",
+   "expect": false
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "other-patch",
+    "0.5.5-patch1"
+   ],
+   "cond": "0.5.5-patch1",
+   "expect": true
+  },
+  {
+   "chain": [
+    "0.5.5-patch1",
+    "0.5.5-patch2",
+    "0.5.5-patch3"
+   ],
+   "installed": [
+    "other-patch"
+   ],
+   "cond": "other-patch",
+   "expect": false
+  },
+  {
+   "chain": [],
+   "installed": [
+    "0.5.5-patch1"
+   ],
+   "cond": "0.5.5-patch1",
+   "expect": false
+  },
+  {
+   "chain": [],
+   "installed": [],
+   "cond": "0.5.5-patch1",
+   "expect": false
+  }
+ ]
+}

@@ -293,3 +293,49 @@ def game_tag_sort_key(tag):
 def same_game_tag(a, b):
     """The same release of the game: equal strings or equal tags (v1.4 and 1.4.0, -Beta and -beta)"""
     return game_tags().same(a, b)
+
+
+# [addon] game: the game releases an addon is made for (plans/addon_game_compat/plan.md section 3). The grammar is the
+# same as in the launcher (L/service/addon_catalog.rs parse_games): keep them in step.
+#     game = item { , item }        item = mask [ >= patch_tag ]
+GAMES_MAX_ITEMS = 32
+GAMES_MAX_ITEM_CHARS = 100
+GAME_MASK_RE = re.compile(r"^[A-Za-z0-9._()+*-]+\Z")
+GAME_PATCH_RE = re.compile(r"^[A-Za-z0-9._()+-]+\Z")
+
+
+def parse_games(value):
+    """[addon] game -> (normalized string, [(mask, patch tag or None)]); LtxError on a bad value. Items through ', ',
+    'mask >= patch' with one space around '>='; duplicates (case-insensitive) dropped, the spelling of the author is
+    kept. The masks are matched with the release tags case-insensitively (the launcher does it, not the validator)"""
+    raw_items = (value or "").split(",")
+    if len(raw_items) > GAMES_MAX_ITEMS:
+        raise LtxError("%d items, at most %d" % (len(raw_items), GAMES_MAX_ITEMS))
+    items, seen = [], set()
+    for raw in raw_items:
+        item = _trim(raw)
+        if not item:
+            raise LtxError("empty item (a stray comma)")
+        if len(item) > GAMES_MAX_ITEM_CHARS:
+            raise LtxError("item '%s...' is %d characters, at most %d" % (item[:20], len(item), GAMES_MAX_ITEM_CHARS))
+        parts = item.split(">=")
+        if len(parts) > 2:
+            raise LtxError("item '%s': more than one '>='" % item)
+        mask = _trim(parts[0])
+        patch = _trim(parts[1]) if len(parts) == 2 else None
+        if not mask:
+            raise LtxError("item '%s': no release mask before '>='" % item)
+        if not GAME_MASK_RE.match(mask):
+            raise LtxError("item '%s': the mask '%s' has a character that is not allowed (A-Z a-z 0-9 . _ ( ) + - *, "
+                           "no spaces)" % (item, mask))
+        if patch is not None:
+            if not patch:
+                raise LtxError("item '%s': '>=' without a patch tag" % item)
+            if not GAME_PATCH_RE.match(patch):
+                raise LtxError("item '%s': the patch tag '%s' has a character that is not allowed (A-Z a-z 0-9 . _ "
+                               "( ) + -, no * and no spaces)" % (item, patch))
+        key = (mask.lower(), None if patch is None else patch.lower())
+        if key not in seen:
+            seen.add(key)
+            items.append((mask, patch))
+    return ", ".join(m if p is None else "%s >= %s" % (m, p) for m, p in items), items
