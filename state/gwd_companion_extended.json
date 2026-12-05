@@ -23,7 +23,7 @@
       "": "Extended companions",
       "ru": "Расширенные компаньоны"
     },
-    "rev": "242ec376146368469e1ce0fe4fa30de7772379ea",
+    "rev": "08d905516be1e90ac48e10c5759c2d5721ae2fb4",
     "screenshots": [
       "screenshots/01_command_tiles.webp",
       "screenshots/02_dialog.webp",
@@ -40,13 +40,17 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "242ec376146368469e1ce0fe4fa30de7772379ea:a63073ba",
-  "history": "history/gwd_companion_extended.a98227a3.json",
+  "catalog_checked": "08d905516be1e90ac48e10c5759c2d5721ae2fb4:a63073ba",
+  "history": "history/gwd_companion_extended.8e118e53.json",
   "id": "gwd_companion_extended",
   "old_history": [
     {
       "file": "history/gwd_companion_extended.830a5c80.json",
       "replaced_at": "2026-12-04T21:57:05Z"
+    },
+    {
+      "file": "history/gwd_companion_extended.a98227a3.json",
+      "replaced_at": "2026-12-05T09:39:49Z"
     }
   ],
   "repo": "Global-War-Addons/gwd_companion_extended",
@@ -94,6 +98,43 @@
       "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 547577
+    },
+    "1.0.1": {
+      "assets": [
+        {
+          "id": 835983613,
+          "name": "gwd_companion_extended-1.0.1.zip",
+          "sha256": "d3c3f7c2706272a48705bb03b8ff57446e567901a81a5cd931e8959f4e62cb66",
+          "size": 166687,
+          "updated_at": "2026-12-05T09:00:20Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-05T09:39:45Z",
+      "date": "2026-12-05",
+      "files": "files/gwd_companion_extended/1.0.1.json",
+      "game": "",
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "script"
+      },
+      "merge_files": 0,
+      "notes": "Publish release 1.0.1\n\n",
+      "pre": false,
+      "release_id": 470171048,
+      "scanner": [],
+      "status": "listed",
+      "tag": "v1.0.1",
+      "unpacked_size": 547719
     }
   }
 }

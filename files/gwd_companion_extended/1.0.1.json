@@ -1,0 +1,120 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 35903
+    },
+    {
+      "path": "README.md",
+      "size": 54445
+    },
+    {
+      "path": "addon.ltx",
+      "size": 2986
+    },
+    {
+      "path": "gamedata/configs/gameplay/gwd_companion_extended_dialogs.xml",
+      "size": 10515
+    },
+    {
+      "path": "gamedata/configs/gameplay/mod_info_portions_gwd_companion_extended.xml",
+      "size": 886
+    },
+    {
+      "path": "gamedata/configs/gwd_companion_extended/settings.ltx",
+      "size": 19463
+    },
+    {
+      "path": "gamedata/configs/mod_system_gwd_companion_extended.ltx",
+      "size": 523
+    },
+    {
+      "path": "gamedata/configs/scripts/mod_beh_companion_gwd_companion_extended.ltx",
+      "size": 1199
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_companion_extended.xml",
+      "size": 24361
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_companion_extended.xml",
+      "size": 29834
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_awol.script",
+      "size": 10611
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_common.script",
+      "size": 23234
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_dialogs.script",
+      "size": 28366
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_equipment.script",
+      "size": 20422
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_errand.script",
+      "size": 56195
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_loot.script",
+      "size": 24640
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_main.script",
+      "size": 19138
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_menu.script",
+      "size": 3932
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_orders.script",
+      "size": 27374
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_painkillers.script",
+      "size": 5176
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_previews.script",
+      "size": 26313
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_price.script",
+      "size": 13107
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_reminders.script",
+      "size": 21208
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_route.script",
+      "size": 30444
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_scheme.script",
+      "size": 13182
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_squad_size.script",
+      "size": 4532
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_survival.script",
+      "size": 9922
+    },
+    {
+      "path": "gamedata/scripts/gwd_companion_extended_tiles.script",
+      "size": 29808
+    }
+  ],
+  "id": "gwd_companion_extended",
+  "schema": 1,
+  "tag": "v1.0.1",
+  "version": "1.0.1"
+}
