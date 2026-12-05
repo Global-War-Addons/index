@@ -1,0 +1,36 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": ""
+    },
+    "maintainers": [
+      "gwdpublisher"
+    ],
+    "name": {
+      "": "Тактический компас"
+    },
+    "rev": "b5296eec8dee927bb4ca40e918fbabe5a82c3993",
+    "screenshots": [],
+    "summary": {
+      "": "лента-компас вверху экрана. Стороны света (С, СВ, В, ЮВ, Ю, ЮЗ, З, СЗ) и метки двигаются при повороте камеры."
+    },
+    "tags": []
+  },
+  "catalog_checked": "b5296eec8dee927bb4ca40e918fbabe5a82c3993:a63073ba",
+  "id": "gwd_compass",
+  "repo": "Global-War-Addons/gwd_compass",
+  "repo_id": 1484538632,
+  "schema": 1,
+  "versions": {}
+}
