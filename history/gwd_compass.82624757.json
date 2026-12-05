@@ -1,0 +1,31 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_compass-1.0.0.zip",
+        "sha256": "2597ff89756fac5a00d6caae379d3f8e9ad6167032e8ea3a2b1fec82f4e8aa5b",
+        "size": 29668
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-05",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Publish release 1.0.0\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 139516,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]

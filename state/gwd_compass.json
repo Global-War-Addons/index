@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "script",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -34,6 +35,7 @@
     ]
   },
   "catalog_checked": "e601046a356fdc8f05265b5ea4000992c794fea8:a63073ba",
+  "history": "history/gwd_compass.82624757.json",
   "id": "gwd_compass",
   "repo": "Global-War-Addons/gwd_compass",
   "repo_id": 1484538632,
@@ -71,12 +73,13 @@
       "merge_files": 0,
       "notes": "Publish release 1.0.0\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-05T11:46:02Z",
       "release_id": 470273670,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 139516
     }
