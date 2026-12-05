@@ -5,32 +5,80 @@
       "GlobalWar team"
     ],
     "description": {
-      "": "description.md"
+      "": "description.md",
+      "en": "description.en.md"
     },
     "icon": "",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
       "homepage": "",
-      "source": ""
+      "source": "https://github.com/Global-War-Addons/gwd_compass"
     },
     "maintainers": [
-      "gwdpublisher"
+      "gwd-publisher"
     ],
     "name": {
-      "": "Тактический компас"
+      "": "Tactical Compass",
+      "ru": "Тактический компас"
     },
-    "rev": "b5296eec8dee927bb4ca40e918fbabe5a82c3993",
+    "rev": "e601046a356fdc8f05265b5ea4000992c794fea8",
     "screenshots": [],
     "summary": {
-      "": "лента-компас вверху экрана. Стороны света (С, СВ, В, ЮВ, Ю, ЮЗ, З, СЗ) и метки двигаются при повороте камеры."
+      "": "A compass tape at the top of the HUD: directions, tasks, stashes and your own marks, the distance of the mark in the middle",
+      "ru": "Лента-компас вверху экрана: стороны света, задания, тайники и свои метки, расстояние до метки в центре"
     },
-    "tags": []
+    "tags": [
+      "ui",
+      "gameplay"
+    ]
   },
-  "catalog_checked": "b5296eec8dee927bb4ca40e918fbabe5a82c3993:a63073ba",
+  "catalog_checked": "e601046a356fdc8f05265b5ea4000992c794fea8:a63073ba",
   "id": "gwd_compass",
   "repo": "Global-War-Addons/gwd_compass",
   "repo_id": 1484538632,
   "schema": 1,
-  "versions": {}
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 836469031,
+          "name": "gwd_compass-1.0.0.zip",
+          "sha256": "2597ff89756fac5a00d6caae379d3f8e9ad6167032e8ea3a2b1fec82f4e8aa5b",
+          "size": 29668,
+          "updated_at": "2026-12-05T11:44:13Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-05T11:45:01Z",
+      "date": "2026-12-05",
+      "files": "files/gwd_compass/1.0.0.json",
+      "game": "",
+      "issue": 7,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "script"
+      },
+      "merge_files": 0,
+      "notes": "Publish release 1.0.0\n\n",
+      "pre": false,
+      "release_id": 470273670,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 139516
+    }
+  }
 }

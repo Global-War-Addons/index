@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 5266
+    },
+    {
+      "path": "README.md",
+      "size": 9624
+    },
+    {
+      "path": "addon.ltx",
+      "size": 2335
+    },
+    {
+      "path": "gamedata/configs/gwd_compass/spots.ltx",
+      "size": 5028
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_compass.xml",
+      "size": 4805
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_compass.xml",
+      "size": 5906
+    },
+    {
+      "path": "gamedata/configs/ui/gwd_compass.xml",
+      "size": 1429
+    },
+    {
+      "path": "gamedata/configs/ui/gwd_compass_16.xml",
+      "size": 1382
+    },
+    {
+      "path": "gamedata/scripts/gwd_compass_main.script",
+      "size": 15166
+    },
+    {
+      "path": "gamedata/scripts/gwd_compass_sources.script",
+      "size": 12543
+    },
+    {
+      "path": "gamedata/textures/ui/ui_gwd_compass_arrow_l.dds",
+      "size": 1152
+    },
+    {
+      "path": "gamedata/textures/ui/ui_gwd_compass_arrow_r.dds",
+      "size": 1152
+    },
+    {
+      "path": "gamedata/textures/ui/ui_gwd_compass_bar.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/ui_gwd_compass_center.dds",
+      "size": 384
+    },
+    {
+      "path": "gamedata/textures/ui/ui_gwd_compass_mark_diamond.dds",
+      "size": 1152
+    },
+    {
+      "path": "gamedata/textures/ui/ui_gwd_compass_mark_flag.dds",
+      "size": 1152
+    },
+    {
+      "path": "gamedata/textures/ui/ui_gwd_compass_mark_ring.dds",
+      "size": 1152
+    },
+    {
+      "path": "gamedata/textures/ui/ui_gwd_compass_mark_triangle.dds",
+      "size": 4224
+    }
+  ],
+  "id": "gwd_compass",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}
