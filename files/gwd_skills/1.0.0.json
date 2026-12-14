@@ -1,0 +1,208 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 7533
+    },
+    {
+      "path": "README.md",
+      "size": 11306
+    },
+    {
+      "path": "addon.ltx",
+      "size": 1823
+    },
+    {
+      "path": "gamedata/configs/gameplay/gwd_skills_dialogs.xml",
+      "size": 2238
+    },
+    {
+      "path": "gamedata/configs/gameplay/mod_info_portions_gwd_skills.xml",
+      "size": 663
+    },
+    {
+      "path": "gamedata/configs/gwd_skills/gwd_skills.ltx",
+      "size": 29442
+    },
+    {
+      "path": "gamedata/configs/mod_system_gwd_skills.ltx",
+      "size": 299
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_skills.xml",
+      "size": 19454
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_skills.xml",
+      "size": 23637
+    },
+    {
+      "path": "gamedata/configs/ui/ui_gwd_skills.xml",
+      "size": 3125
+    },
+    {
+      "path": "gamedata/configs/ui/ui_gwd_skills_16.xml",
+      "size": 3125
+    },
+    {
+      "path": "gamedata/scripts/gwd_skills_dialog.script",
+      "size": 3041
+    },
+    {
+      "path": "gamedata/scripts/gwd_skills_effects.script",
+      "size": 30957
+    },
+    {
+      "path": "gamedata/scripts/gwd_skills_engine.script",
+      "size": 6789
+    },
+    {
+      "path": "gamedata/scripts/gwd_skills_integr.script",
+      "size": 16076
+    },
+    {
+      "path": "gamedata/scripts/gwd_skills_main.script",
+      "size": 10231
+    },
+    {
+      "path": "gamedata/scripts/gwd_skills_ui.script",
+      "size": 27306
+    },
+    {
+      "path": "gamedata/scripts/gwd_skills_xp.script",
+      "size": 27089
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/glow.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_athletics.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_commander.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_demolitions.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_diplomacy.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_endurance.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_ghost.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_gunsmith.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_jack.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_leadership.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_marksman.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_mechanic.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_medic.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_melee.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_sense.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_stealth.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_strength.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_surgeon.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_survival.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_toughness.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_trade.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/icon_veteran.dds",
+      "size": 65664
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/minus_d.dds",
+      "size": 4224
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/minus_e.dds",
+      "size": 4224
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/minus_h.dds",
+      "size": 4224
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/minus_t.dds",
+      "size": 4224
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/plus_d.dds",
+      "size": 4224
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/plus_e.dds",
+      "size": 4224
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/plus_h.dds",
+      "size": 4224
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/plus_t.dds",
+      "size": 4224
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/px.dds",
+      "size": 384
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_skills/tile.dds",
+      "size": 65664
+    }
+  ],
+  "id": "gwd_skills",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

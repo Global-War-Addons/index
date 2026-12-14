@@ -1,0 +1,91 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_skills"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Level and Skills",
+      "ru": "Уровень и навыки"
+    },
+    "rev": "8e54b37923ec298b5c8bd2dd15a2f3bccc5720ef",
+    "screenshots": [
+      "screenshots/Screenshot_1819.webp",
+      "screenshots/Screenshot_1820.webp",
+      "screenshots/Screenshot_1825.webp"
+    ],
+    "summary": {
+      "": "Experience for kills, finds, repairs and tasks, a player level and a tree of 16 skills and 5 masteries",
+      "ru": "Опыт за убийства, находки, ремонт и задания, уровень игрока и дерево из 16 навыков и 5 мастерств"
+    },
+    "tags": [
+      "gameplay"
+    ]
+  },
+  "catalog_checked": "8e54b37923ec298b5c8bd2dd15a2f3bccc5720ef:a63073ba",
+  "id": "gwd_skills",
+  "repo": "Global-War-Addons/gwd_skills",
+  "repo_id": 1496993573,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 882179426,
+          "name": "gwd_skills-1.0.0.zip",
+          "sha256": "7cb83cf0a1093c95e6791b5a711668bf0e45ee133ce9eded038e3aa0d5d5f6fb",
+          "size": 264198,
+          "updated_at": "2026-12-14T22:58:08Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-14T23:25:14Z",
+      "date": "2026-12-14",
+      "files": "files/gwd_skills/1.0.0.json",
+      "game": "",
+      "issue": 8,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [
+          "gwd_prisoners",
+          "gwd_patches",
+          "gwd_loot_claim"
+        ],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "script"
+      },
+      "merge_files": 0,
+      "notes": "Publish release 1.0.0\n\n",
+      "pre": false,
+      "release_id": 482418635,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 1768582
+    }
+  }
+}

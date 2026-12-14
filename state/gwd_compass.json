@@ -9,7 +9,7 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "",
+    "icon": "icon.png",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,8 +23,11 @@
       "": "Tactical Compass",
       "ru": "Тактический компас"
     },
-    "rev": "e601046a356fdc8f05265b5ea4000992c794fea8",
-    "screenshots": [],
+    "rev": "6bfd0d35f96d48e32c47b77e2bfb95dd8f6c237a",
+    "screenshots": [
+      "screenshots/2026-12-15_01-25.webp",
+      "screenshots/2026-12-15_01-26.webp"
+    ],
     "summary": {
       "": "A compass tape at the top of the HUD: directions, tasks, stashes and your own marks, the distance of the mark in the middle",
       "ru": "Лента-компас вверху экрана: стороны света, задания, тайники и свои метки, расстояние до метки в центре"
@@ -34,7 +37,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "e601046a356fdc8f05265b5ea4000992c794fea8:a63073ba",
+  "catalog_checked": "6bfd0d35f96d48e32c47b77e2bfb95dd8f6c237a:a63073ba",
   "history": "history/gwd_compass.82624757.json",
   "id": "gwd_compass",
   "repo": "Global-War-Addons/gwd_compass",
