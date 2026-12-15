@@ -1,0 +1,31 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_skills-1.0.0.zip",
+        "sha256": "7cb83cf0a1093c95e6791b5a711668bf0e45ee133ce9eded038e3aa0d5d5f6fb",
+        "size": 264198
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-14",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "gwd_prisoners, gwd_patches, gwd_loot_claim",
+    "merge_files": 0,
+    "notes": "Publish release 1.0.0\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 1768582,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
