@@ -14,6 +14,7 @@ on:
       - 'news/**'
       - 'media.json'
       - 'media/**'
+  workflow_dispatch:
 
 jobs:
   notify:
