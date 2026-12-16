@@ -23,7 +23,7 @@
       "": "Extended companions",
       "ru": "Расширенные компаньоны"
     },
-    "rev": "08d905516be1e90ac48e10c5759c2d5721ae2fb4",
+    "rev": "675beb3ada4b941051437d80c1aa009aac977e8a",
     "screenshots": [
       "screenshots/01_command_tiles.webp",
       "screenshots/02_dialog.webp",
@@ -40,7 +40,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "08d905516be1e90ac48e10c5759c2d5721ae2fb4:a63073ba",
+  "catalog_checked": "675beb3ada4b941051437d80c1aa009aac977e8a:a63073ba",
   "history": "history/gwd_companion_extended.8e118e53.json",
   "id": "gwd_companion_extended",
   "old_history": [
