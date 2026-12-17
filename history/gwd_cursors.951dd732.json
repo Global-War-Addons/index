@@ -1,0 +1,31 @@
+[
+  {
+    "api": "",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_cursors-1.0.0.zip",
+        "sha256": "e59a11b2822cffd896bafe598871750ddf2bb82ec824bbc4a98cf5e0bcd64865",
+        "size": 3603058
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-17",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Курсоры Зоны 1.0.0\n\n27 вариантов курсора в настройках оформления Global War, из них 22 анимированы. Для полного списка нужен движок с поддержкой нескольких вариантов от одного аддона. На старых сборках доступен «Периметр».\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 28043663,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
