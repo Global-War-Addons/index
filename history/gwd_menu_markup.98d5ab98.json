@@ -1,0 +1,31 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_menu_markup-1.0.0.zip",
+        "sha256": "94b3ba07bae02b8fc12d18bad9d8fb9af1b4495b6cfdffad3441ac522689bfe1",
+        "size": 5712960
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-17",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Меню «Бешеная наценка» — анимированное главное меню для Global War\n\nСидорович отбивает у зомби свой обед. Комикс с летающей мелочью и кнопками-ценниками.\n\nВ разделе «Опции → Интерфейс → Оформление → Главное меню» выберите «Бешеная наценка» и нажмите «Применить».\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 13956507,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
