@@ -1,0 +1,86 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_menu_ritual"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Menu — Black Mass",
+      "ru": "Меню Чёрная месса"
+    },
+    "rev": "38abcdc9056d952b08ac4f43b20e96c89b44cba9",
+    "screenshots": [
+      "screenshots/menu.jpg"
+    ],
+    "summary": {
+      "": "A demon awakens in the turbine hall. A burning seal crowns its horns as sparks rise from the catwalk.",
+      "ru": "В машинном зале оживает демон. Над рогами горит печать, с мостков поднимаются искры."
+    },
+    "tags": [
+      "ui",
+      "menu"
+    ]
+  },
+  "catalog_checked": "38abcdc9056d952b08ac4f43b20e96c89b44cba9:dde88b34",
+  "id": "gwd_menu_ritual",
+  "repo": "Global-War-Addons/gwd_menu_ritual",
+  "repo_id": 1501266710,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 898044674,
+          "name": "gwd_menu_ritual-1.0.0.zip",
+          "sha256": "196906a5f0b122962fa4f01a1cd1d91651aa87e1f844da569508d4afc3461b61",
+          "size": 4206231,
+          "updated_at": "2026-12-17T22:02:21Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-17T22:03:30Z",
+      "date": "2026-12-17",
+      "files": "files/gwd_menu_ritual/1.0.0.json",
+      "game": "",
+      "issue": 21,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Меню «Чёрная месса» — анимированное главное меню для Global War\n\nВ машинном зале оживает демон. Над рогами горит печать, с мостков поднимаются искры.\n\nВ разделе «Опции → Интерфейс → Оформление → Главное меню» выберите «Чёрная месса» и нажмите «Применить».\n\n",
+      "pre": false,
+      "release_id": 487090167,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 14329600
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 592
+    },
+    {
+      "path": "README.md",
+      "size": 1083
+    },
+    {
+      "path": "addon.ltx",
+      "size": 256
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_menu_markup.xml",
+      "size": 306
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_menu_markup.xml",
+      "size": 384
+    },
+    {
+      "path": "gamedata/scripts/gwd_menu_markup_main.script",
+      "size": 277
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_markup_preview.dds",
+      "size": 1555328
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/mod_system_gwd_menu_markup.ltx",
+      "size": 159
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/eng/st_gwd_menu_markup_screen.xml",
+      "size": 634
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/rus/st_gwd_menu_markup_screen.xml",
+      "size": 696
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/gwd_menu_markup.xml",
+      "size": 1871
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_markup.xml",
+      "size": 1149
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_markup_motion.script",
+      "size": 6337
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_markup_view.script",
+      "size": 9355
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_markup/actions.dds",
+      "size": 5068928
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_markup/motion.dds",
+      "size": 655488
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_markup/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_markup/shade.dds",
+      "size": 360128
+    }
+  ],
+  "id": "gwd_menu_markup",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

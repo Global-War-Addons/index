@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 594
+    },
+    {
+      "path": "README.md",
+      "size": 1091
+    },
+    {
+      "path": "addon.ltx",
+      "size": 261
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_menu_ossuary.xml",
+      "size": 311
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_menu_ossuary.xml",
+      "size": 398
+    },
+    {
+      "path": "gamedata/scripts/gwd_menu_ossuary_main.script",
+      "size": 278
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_ossuary_preview.dds",
+      "size": 1555328
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/mod_system_gwd_menu_ossuary.ltx",
+      "size": 167
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/eng/st_gwd_menu_ossuary_screen.xml",
+      "size": 642
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/rus/st_gwd_menu_ossuary_screen.xml",
+      "size": 704
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/gwd_menu_ossuary.xml",
+      "size": 1905
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_ossuary.xml",
+      "size": 1157
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_ossuary_motion.script",
+      "size": 4785
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_ossuary_view.script",
+      "size": 8095
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_ossuary/actions.dds",
+      "size": 5431424
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_ossuary/motion.dds",
+      "size": 524416
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_ossuary/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_ossuary/shade.dds",
+      "size": 360128
+    }
+  ],
+  "id": "gwd_menu_ossuary",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

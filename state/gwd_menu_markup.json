@@ -1,0 +1,87 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_menu_markup"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Menu — Mad Markup",
+      "ru": "Меню Бешеная наценка"
+    },
+    "rev": "cfff635539467f2f522304461d9734a5b59ef5f8",
+    "screenshots": [
+      "screenshots/menu.jpg",
+      "screenshots/wide.jpg"
+    ],
+    "summary": {
+      "": "Sidorovich defends his lunch against a zombie horde. Flying coins and price tags in a pulp comic.",
+      "ru": "Сидорович отбивает у зомби свой обед. Комикс с летающей мелочью и кнопками-ценниками."
+    },
+    "tags": [
+      "ui",
+      "menu"
+    ]
+  },
+  "catalog_checked": "cfff635539467f2f522304461d9734a5b59ef5f8:dde88b34",
+  "id": "gwd_menu_markup",
+  "repo": "Global-War-Addons/gwd_menu_markup",
+  "repo_id": 1501266707,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 898044709,
+          "name": "gwd_menu_markup-1.0.0.zip",
+          "sha256": "94b3ba07bae02b8fc12d18bad9d8fb9af1b4495b6cfdffad3441ac522689bfe1",
+          "size": 5712960,
+          "updated_at": "2026-12-17T22:02:22Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-17T22:03:30Z",
+      "date": "2026-12-17",
+      "files": "files/gwd_menu_markup/1.0.0.json",
+      "game": "",
+      "issue": 19,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Меню «Бешеная наценка» — анимированное главное меню для Global War\n\nСидорович отбивает у зомби свой обед. Комикс с летающей мелочью и кнопками-ценниками.\n\nВ разделе «Опции → Интерфейс → Оформление → Главное меню» выберите «Бешеная наценка» и нажмите «Применить».\n\n",
+      "pre": false,
+      "release_id": 487090186,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 13956507
+    }
+  }
+}
