@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "ui",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -35,6 +36,7 @@
     ]
   },
   "catalog_checked": "6f78a6a602a06c14e7d45b7d4b9ec048f4edfddf:a63073ba",
+  "history": "history/gwd_menu_breach.c9ab9b5c.json",
   "id": "gwd_menu_breach",
   "repo": "Global-War-Addons/gwd_menu_breach",
   "repo_id": 1500873780,
@@ -72,12 +74,13 @@
       "merge_files": 0,
       "notes": "Прорыв — анимированное главное меню для Global War\n\nСхватка с мутантами у моста. Крупные пронумерованные команды справа и красная подсветка.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-17T15:48:14Z",
       "release_id": 486613756,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 15346395
     }
