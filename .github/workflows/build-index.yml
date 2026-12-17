@@ -2,7 +2,7 @@
 # new releases of the addon repos -> validator -> files/<id>/<ver>.json (+ <ver>.merge.json), state/, history/,
 # index.json. Commits only when something changed.
 #
-# Two jobs (review F3). `check` reads the untrusted packages (the validator, zipfile, gw_merge on the texts of an author)
+# Separate jobs (review F3). `check` reads the untrusted packages (the validator, zipfile, gw_merge on the texts of an author)
 # and holds no secret and no token that writes: GITHUB_TOKEN with contents: read (or the token of a read-only App),
 # the issues it would open go to an outbox. `publish` runs no code of a package: it checks the hand-over of `check`
 # (apply-changes: the generated files only, and every new package asset it names is downloaded again and hashed - the
@@ -11,19 +11,18 @@
 # of the environment `catalog-publish` (deployment branches: the default branch only), so no other branch and no other
 # job can read it.
 #
-# Polling (decision 63, no App "dispatch" in the addon repos): every 15 minutes. A run over an organization that did not
-# change is cheap: the lists of repos and releases and the commits of the branches are read with If-None-Match against
+# Poll every 30 minutes. When nothing changed the run is cheap:
+# the lists of repos and releases and the commits of the branches are read with If-None-Match against
 # the answers of the last run (an HTTP cache; 304 costs no rate limit), catalog/ is read only on a new commit (review F8),
 # no package is downloaded for a version already checked, a retry waits at least 25 minutes, and `publish` is skipped
-# when the hand-over is empty. The run at minute 0 goes without the HTTP cache and only an entry of the same hour is
-# restored: whatever an earlier run left there is dropped at least once an hour. Moderators start a run by hand
-# (workflow_dispatch, `only` = some addons).
+# when the hand-over is empty. Only the second poll of the hour restores the HTTP cache.
+# Manual runs and approved reviews use workflow_dispatch (`only` = some addons).
 name: build-index
 
 on:
   schedule:
-    - cron: "0 * * * *"           # without the HTTP cache
-    - cron: "15,30,45 * * * *"    # with the HTTP cache
+    - cron: "7 * * * *"     # without the HTTP cache
+    - cron: "37 * * * *"    # with the HTTP cache
   workflow_dispatch:
     inputs:
       only:
@@ -31,21 +30,34 @@ on:
         required: false
         default: ""
 
-# A full run and a run for some addons (only=<id>) have their own groups: GitHub keeps one pending run per group and a
-# newer one replaces it, so a manual run of one addon does not push the pending full cron run out of the queue (review
-# F9). Both may run at once: ci/commit.sh rebases on a race; a conflict fails the run (the next one repeats the work)
-# and the issues are not doubled (publish-issues finds them by their marker).
+# All runs write index.json. Queue polls and individual approvals without replacing pending runs.
 concurrency:
-  group: build-index-${{ inputs.only && 'only' || 'all' }}
-  cancel-in-progress: false
+  group: build-index
+  queue: max
 
 permissions:
   contents: read
 
 jobs:
-  check:
-    # a dispatch may name any branch: there the workflow file and its actions are not reviewed yet
+  # Earlier runs may have published while we waited. Pin the current default branch
+  # before reading packages so check cannot choose the code run by publish.
+  revision:
     if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.head.outputs.sha }}
+    steps:
+      - id: head
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$BRANCH" --jq .object.sha)
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+  check:
+    needs: revision
     runs-on: ubuntu-latest
     timeout-minutes: 120
     outputs:
@@ -53,6 +65,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ needs.revision.outputs.sha }}
           persist-credentials: false
       # Optional: an App with only Contents: read and Metadata: read (a higher rate limit of the API than GITHUB_TOKEN,
       # 1000 requests an hour). Its key is in this job: give that App nothing else
@@ -76,15 +89,12 @@ jobs:
           key: snapshots-${{ hashFiles('game_releases.ltx') }}
           restore-keys: snapshots-
       # The answers of the GitHub API of the last run with their ETags. An entry is used only when GitHub answers 304 to
-      # its ETag; not restored at minute 0 and on a run by hand. The key carries the hour (UTC): only an entry saved in
-      # the same hour is restored, so a file written by a run taken over by a package lives at most until the end of
-      # the hour even when the run at minute 0 fails (it saves nothing then, and `restore-keys: http-` would restore the
-      # old entry again and again)
+      # its ETag. Restore only at :37 and only from this UTC hour, even if the :07 poll did not run.
       - name: HTTP cache key
         id: http
         run: echo "hour=$(date -u +%Y%m%d%H)" >> "$GITHUB_OUTPUT"
       - name: HTTP cache
-        if: ${{ github.event_name == 'schedule' && github.event.schedule != '0 * * * *' }}
+        if: ${{ github.event_name == 'schedule' && github.event.schedule == '37 * * * *' }}
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/gw_http_cache
@@ -159,10 +169,10 @@ jobs:
           if-no-files-found: error
 
   publish:
-    needs: check
+    needs: [revision, check]
     if: ${{ needs.check.outputs.work == 'true' &&
             github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
-    # The secret CATALOG_APP_PRIVATE_KEY lives in this environment (no reviewers: it runs every 15 minutes; deployment
+    # The secret CATALOG_APP_PRIVATE_KEY lives in this environment (no reviewers: it runs every 30 minutes; deployment
     # branches: the default branch only)
     environment: catalog-publish
     runs-on: ubuntu-latest
@@ -191,9 +201,10 @@ jobs:
           private-key: ${{ secrets.CATALOG_APP_PRIVATE_KEY }}
           owner: ${{ github.repository_owner }}
           permission-issues: write
-      # The same commit as `check` (github.sha): the hand-over is made against it
+      # Apply changes to the exact commit checked at the front of the queue.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ needs.revision.outputs.sha }}
           token: ${{ steps.app.outputs.token }}
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
