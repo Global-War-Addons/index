@@ -1,0 +1,31 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_menu_ritual-1.0.0.zip",
+        "sha256": "196906a5f0b122962fa4f01a1cd1d91651aa87e1f844da569508d4afc3461b61",
+        "size": 4206231
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-17",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Меню «Чёрная месса» — анимированное главное меню для Global War\n\nВ машинном зале оживает демон. Над рогами горит печать, с мостков поднимаются искры.\n\nВ разделе «Опции → Интерфейс → Оформление → Главное меню» выберите «Чёрная месса» и нажмите «Применить».\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 14329600,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]

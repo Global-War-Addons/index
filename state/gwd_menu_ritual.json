@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "ui",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -36,6 +37,7 @@
     ]
   },
   "catalog_checked": "38abcdc9056d952b08ac4f43b20e96c89b44cba9:dde88b34",
+  "history": "history/gwd_menu_ritual.8359deeb.json",
   "id": "gwd_menu_ritual",
   "repo": "Global-War-Addons/gwd_menu_ritual",
   "repo_id": 1501266710,
@@ -73,12 +75,13 @@
       "merge_files": 0,
       "notes": "Меню «Чёрная месса» — анимированное главное меню для Global War\n\nВ машинном зале оживает демон. Над рогами горит печать, с мостков поднимаются искры.\n\nВ разделе «Опции → Интерфейс → Оформление → Главное меню» выберите «Чёрная месса» и нажмите «Применить».\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-17T22:48:31Z",
       "release_id": 487090167,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 14329600
     }
