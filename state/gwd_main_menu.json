@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "ui",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -35,6 +36,7 @@
     ]
   },
   "catalog_checked": "034389b654e724aefe3b59cae4f8eaa74235a2fd:a63073ba",
+  "history": "history/gwd_main_menu.2a7242da.json",
   "id": "gwd_main_menu",
   "repo": "Global-War-Addons/gwd_main_menu",
   "repo_id": 1500872830,
@@ -72,12 +74,13 @@
       "merge_files": 0,
       "notes": "Позывной «Искра» — анимированное главное меню для Global War\n\nДве разведчицы на крыше Припяти. Меню слева, закат и коралловая подсветка.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-17T15:48:23Z",
       "release_id": 486613649,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 29891355
     }
