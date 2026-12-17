@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "ui",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -35,6 +36,7 @@
     ]
   },
   "catalog_checked": "222b080dbda3f285f03d7047ba3ee0e0aa491eb7:a63073ba",
+  "history": "history/gwd_menu_camp.de7adf15.json",
   "id": "gwd_menu_camp",
   "repo": "Global-War-Addons/gwd_menu_camp",
   "repo_id": 1500873958,
@@ -72,12 +74,13 @@
       "merge_files": 0,
       "notes": "Привал — анимированное главное меню для Global War\n\nНочной лагерь под мостом. Команды и выбор языка на зелёном экране полевого КПК.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-17T15:48:16Z",
       "release_id": 486614033,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 16525520
     }
