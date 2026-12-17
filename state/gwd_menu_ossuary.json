@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "ui",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -36,6 +37,7 @@
     ]
   },
   "catalog_checked": "94b6f2c01db49ba5901b49d2a3e00dc5c4604e73:dde88b34",
+  "history": "history/gwd_menu_ossuary.2ae66c94.json",
   "id": "gwd_menu_ossuary",
   "repo": "Global-War-Addons/gwd_menu_ossuary",
   "repo_id": 1501266702,
@@ -73,12 +75,13 @@
       "merge_files": 0,
       "notes": "Меню «Мёртвый город» — анимированное главное меню для Global War\n\nКости на обочине, мертвецы в тумане Припяти. Серая палитра и латунные рамки стандартного меню.\n\nВ разделе «Опции → Интерфейс → Оформление → Главное меню» выберите «Мёртвый город» и нажмите «Применить».\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-17T22:48:51Z",
       "release_id": 487090195,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 14185220
     }
