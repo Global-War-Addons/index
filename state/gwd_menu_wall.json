@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "ui",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -35,6 +36,7 @@
     ]
   },
   "catalog_checked": "6dc5831fff94dd6dfeeaf22429765f671c08aab9:a63073ba",
+  "history": "history/gwd_menu_wall.68152e39.json",
   "id": "gwd_menu_wall",
   "repo": "Global-War-Addons/gwd_menu_wall",
   "repo_id": 1500874140,
@@ -72,12 +74,13 @@
       "merge_files": 0,
       "notes": "Меню Shadow Of Chernobyl — анимированное главное меню для Global War\n\nКостёр у кирпичной стены ЧАЭС. Справа панель с подвижными металлическими кнопками.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-17T15:48:18Z",
       "release_id": 486613894,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 17330997
     }
