@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "ui",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -35,6 +36,7 @@
     ]
   },
   "catalog_checked": "d917261b33723bf407a8891b9b698245254a14e7:a63073ba",
+  "history": "history/gwd_menu_monolith.f631c28d.json",
   "id": "gwd_menu_monolith",
   "repo": "Global-War-Addons/gwd_menu_monolith",
   "repo_id": 1500873606,
@@ -72,12 +74,13 @@
       "merge_files": 0,
       "notes": "Глас Монолита — анимированное главное меню для Global War\n\nЗал реактора, парящие осколки и холодное сияние Монолита. Команды на одной линии.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-17T15:51:26Z",
       "release_id": 486613694,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 16370068
     }
