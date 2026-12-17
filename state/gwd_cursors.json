@@ -1,0 +1,90 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team",
+      "Kanon Team",
+      "Lord-Infernis",
+      "Mad55",
+      "Mahzra"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "custom",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_cursors"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Cursors of the Zone",
+      "ru": "Курсоры Зоны"
+    },
+    "rev": "2acec82a5021cb5cd18b361728a8b5d0ac10348a",
+    "screenshots": [
+      "screenshots/01_global_war.jpg",
+      "screenshots/02_community.jpg"
+    ],
+    "summary": {
+      "": "27 cursors in one pack. Choose a design in the Appearance settings and preview it against two backgrounds.",
+      "ru": "27 курсоров в одном паке. Выбирайте в разделе «Оформление» и сравнивайте на светлом и тёмном фоне."
+    },
+    "tags": [
+      "ui"
+    ]
+  },
+  "catalog_checked": "2acec82a5021cb5cd18b361728a8b5d0ac10348a:dde88b34",
+  "id": "gwd_cursors",
+  "repo": "Global-War-Addons/gwd_cursors",
+  "repo_id": 1501059014,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 897178387,
+          "name": "gwd_cursors-1.0.0.zip",
+          "sha256": "e59a11b2822cffd896bafe598871750ddf2bb82ec824bbc4a98cf5e0bcd64865",
+          "size": 3603058,
+          "updated_at": "2026-12-17T18:21:46Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-17T18:23:10Z",
+      "date": "2026-12-17",
+      "files": "files/gwd_cursors/1.0.0.json",
+      "game": "",
+      "issue": 18,
+      "manifest": {
+        "api": "",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Курсоры Зоны 1.0.0\n\n27 вариантов курсора в настройках оформления Global War, из них 22 анимированы. Для полного списка нужен движок с поддержкой нескольких вариантов от одного аддона. На старых сборках доступен «Периметр».\n\n",
+      "pre": false,
+      "release_id": 486831240,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 28043663
+    }
+  }
+}

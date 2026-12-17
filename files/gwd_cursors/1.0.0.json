@@ -1,0 +1,2640 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 1072
+    },
+    {
+      "path": "README.md",
+      "size": 1636
+    },
+    {
+      "path": "addon.ltx",
+      "size": 3697
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_cursors.xml",
+      "size": 5582
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_cursors.xml",
+      "size": 6822
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/arrow.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/bolt.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/bronze.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/compass.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/echo.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/emission.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/fang.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/frost.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/green.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/herb.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/kanon.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/mask.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/meter.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/mini.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/monolith.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/perimeter.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/pink.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/poppy.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/psi.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/radar.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/raven.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/red.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/rust.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/skullsor.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/sky.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/terminal.dds",
+      "size": 786560
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_cursors/tracer.dds",
+      "size": 786560
+    },
+    {
+      "path": "slots/ui.cursor.variant.arrow/gamedata/textures/ui/gwd_cursors/arrow/frame_00.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.arrow/gamedata/textures/ui/gwd_cursors/arrow/frame_01.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.arrow/gamedata/textures/ui/gwd_cursors/arrow/frame_02.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.arrow/gamedata/textures/ui/gwd_cursors/arrow/frame_03.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.arrow/gamedata/textures/ui/gwd_cursors/arrow/frame_04.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.arrow/gamedata/textures/ui/gwd_cursors/arrow/frame_05.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.arrow/gamedata/textures/ui/gwd_cursors/arrow/frame_06.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.arrow/gamedata/textures/ui/gwd_cursors/arrow/frame_07.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.arrow/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 252
+    },
+    {
+      "path": "slots/ui.cursor.variant.bolt/gamedata/textures/ui/gwd_cursors/bolt/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.bolt/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 33
+    },
+    {
+      "path": "slots/ui.cursor.variant.bronze/gamedata/textures/ui/gwd_cursors/bronze/frame_00.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.bronze/gamedata/textures/ui/gwd_cursors/bronze/frame_01.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.bronze/gamedata/textures/ui/gwd_cursors/bronze/frame_02.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.bronze/gamedata/textures/ui/gwd_cursors/bronze/frame_03.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.bronze/gamedata/textures/ui/gwd_cursors/bronze/frame_04.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.bronze/gamedata/textures/ui/gwd_cursors/bronze/frame_05.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.bronze/gamedata/textures/ui/gwd_cursors/bronze/frame_06.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.bronze/gamedata/textures/ui/gwd_cursors/bronze/frame_07.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.bronze/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 260
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_01.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_02.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_03.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_04.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_05.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_06.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_07.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_08.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_09.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_10.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_11.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_12.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_13.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_14.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_15.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_16.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_17.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_18.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_19.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_20.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_21.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_22.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_23.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_24.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_25.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_26.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_27.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_28.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_29.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_30.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_31.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_32.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_33.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_34.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/gwd_cursors/compass/frame_35.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.compass/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 1192
+    },
+    {
+      "path": "slots/ui.cursor.variant.echo/gamedata/textures/ui/gwd_cursors/echo/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.echo/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 33
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_01.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_02.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_03.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_04.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_05.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_06.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_07.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_08.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_09.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_10.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_11.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_12.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_13.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_14.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_15.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_16.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_17.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_18.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_19.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_20.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_21.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_22.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/gwd_cursors/emission/frame_23.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.emission/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 820
+    },
+    {
+      "path": "slots/ui.cursor.variant.fang/gamedata/textures/ui/gwd_cursors/fang/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.fang/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 33
+    },
+    {
+      "path": "slots/ui.cursor.variant.frost/gamedata/textures/ui/gwd_cursors/frost/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.frost/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 34
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_00.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_01.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_02.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_03.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_04.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_05.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_06.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_07.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_08.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_09.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_10.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_11.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_12.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_13.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_14.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_15.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_16.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_17.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_18.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_19.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_20.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_21.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_22.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_23.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_24.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_25.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_26.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_27.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_28.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_29.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_30.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_31.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_32.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_33.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_34.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/gwd_cursors/green/frame_35.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.green/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 1120
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_00.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_01.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_02.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_03.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_04.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_05.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_06.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_07.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_08.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_09.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_10.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_11.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_12.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/gwd_cursors/herb/frame_13.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.herb/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 424
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_00.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_01.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_02.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_03.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_04.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_05.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_06.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_07.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_08.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_09.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_10.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_11.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_12.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_13.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_14.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_15.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_16.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_17.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_18.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_19.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_20.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_21.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_22.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_23.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_24.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_25.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_26.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_27.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_28.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_29.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_30.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_31.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_32.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_33.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_34.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/gwd_cursors/kanon/frame_35.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.kanon/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 1120
+    },
+    {
+      "path": "slots/ui.cursor.variant.mask/gamedata/textures/ui/gwd_cursors/mask/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.mask/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 33
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_01.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_02.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_03.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_04.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_05.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_06.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_07.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_08.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_09.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_10.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_11.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_12.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_13.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_14.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_15.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_16.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_17.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_18.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_19.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_20.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_21.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_22.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_23.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_24.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_25.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_26.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_27.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_28.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_29.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_30.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_31.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_32.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_33.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_34.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/gwd_cursors/meter/frame_35.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.meter/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 1120
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_00.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_01.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_02.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_03.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_04.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_05.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_06.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_07.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_08.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_09.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_10.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_11.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_12.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_13.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_14.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_15.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_16.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_17.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_18.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_19.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_20.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_21.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_22.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_23.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_24.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_25.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_26.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_27.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_28.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_29.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_30.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_31.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_32.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_33.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_34.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/gwd_cursors/mini/frame_35.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.mini/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 1084
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_01.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_02.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_03.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_04.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_05.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_06.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_07.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_08.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_09.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_10.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_11.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_12.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_13.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_14.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_15.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_16.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_17.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_18.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_19.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_20.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_21.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_22.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_23.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_24.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_25.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_26.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_27.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_28.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/gwd_cursors/monolith/frame_29.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.monolith/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 1024
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_00.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_01.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_02.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_03.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_04.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_05.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_06.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_07.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_08.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_09.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_10.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_11.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_12.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_13.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_14.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_15.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_16.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_17.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_18.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_19.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_20.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_21.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_22.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_23.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_24.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_25.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_26.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_27.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_28.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_29.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_30.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_31.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_32.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_33.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_34.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/gwd_cursors/pink/frame_35.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.pink/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 1084
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_01.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_02.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_03.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_04.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_05.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_06.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_07.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_08.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_09.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_10.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_11.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_12.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_13.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_14.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_15.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_16.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_17.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_18.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_19.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_20.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_21.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_22.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_23.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_24.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_25.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_26.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_27.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_28.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_29.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_30.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/gwd_cursors/poppy/frame_31.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.poppy/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 996
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_01.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_02.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_03.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_04.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_05.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_06.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_07.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_08.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_09.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_10.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_11.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_12.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_13.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_14.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_15.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_16.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_17.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_18.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_19.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_20.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_21.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_22.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_23.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_24.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_25.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_26.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_27.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_28.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_29.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_30.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/gwd_cursors/psi/frame_31.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.psi/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 932
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_01.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_02.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_03.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_04.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_05.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_06.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_07.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_08.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_09.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_10.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_11.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_12.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_13.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_14.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_15.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_16.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_17.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_18.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_19.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_20.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_21.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_22.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_23.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_24.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_25.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_26.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_27.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_28.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_29.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_30.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_31.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_32.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_33.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_34.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/gwd_cursors/radar/frame_35.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.radar/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 1120
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_01.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_02.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_03.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_04.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_05.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_06.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_07.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_08.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_09.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_10.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_11.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_12.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_13.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_14.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_15.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_16.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_17.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_18.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_19.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_20.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_21.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_22.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_23.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_24.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_25.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_26.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_27.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_28.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_29.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_30.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/gwd_cursors/raven/frame_31.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.raven/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 996
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_00.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_01.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_02.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_03.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_04.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_05.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_06.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_07.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_08.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_09.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_10.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_11.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_12.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_13.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_14.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_15.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_16.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_17.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_18.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_19.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_20.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_21.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_22.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_23.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_24.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_25.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_26.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_27.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_28.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_29.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_30.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_31.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_32.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_33.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_34.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/gwd_cursors/red/frame_35.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.red/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 1048
+    },
+    {
+      "path": "slots/ui.cursor.variant.rust/gamedata/textures/ui/gwd_cursors/rust/frame_00.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.rust/gamedata/textures/ui/gwd_cursors/rust/frame_01.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.rust/gamedata/textures/ui/gwd_cursors/rust/frame_02.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.rust/gamedata/textures/ui/gwd_cursors/rust/frame_03.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.rust/gamedata/textures/ui/gwd_cursors/rust/frame_04.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.rust/gamedata/textures/ui/gwd_cursors/rust/frame_05.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.rust/gamedata/textures/ui/gwd_cursors/rust/frame_06.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.rust/gamedata/textures/ui/gwd_cursors/rust/frame_07.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.rust/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 244
+    },
+    {
+      "path": "slots/ui.cursor.variant.skullsor/gamedata/textures/ui/gwd_cursors/skullsor/frame_00.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.skullsor/gamedata/textures/ui/gwd_cursors/skullsor/frame_01.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.skullsor/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 24008
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_00.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_01.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_02.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_03.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_04.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_05.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_06.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_07.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_08.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_09.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_10.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_11.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_12.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_13.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_14.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_15.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_16.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_17.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_18.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_19.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_20.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_21.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_22.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_23.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_24.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_25.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_26.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_27.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_28.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_29.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_30.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_31.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_32.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_33.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_34.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/gwd_cursors/sky/frame_35.dds",
+      "size": 4224
+    },
+    {
+      "path": "slots/ui.cursor.variant.sky/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 1048
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_01.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_02.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_03.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_04.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_05.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_06.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_07.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_08.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_09.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_10.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_11.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_12.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_13.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_14.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_15.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_16.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_17.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_18.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_19.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_20.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_21.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_22.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/gwd_cursors/terminal/frame_23.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.terminal/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 820
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_01.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_02.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_03.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_04.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_05.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_06.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_07.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_08.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_09.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_10.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_11.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_12.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_13.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_14.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_15.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_16.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_17.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_18.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_19.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_20.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_21.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_22.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/gwd_cursors/tracer/frame_23.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor.variant.tracer/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 772
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_00.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_01.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_02.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_03.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_04.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_05.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_06.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_07.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_08.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_09.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_10.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_11.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_12.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_13.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_14.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_15.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_16.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_17.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_18.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_19.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_20.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_21.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_22.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_23.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_24.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_25.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_26.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_27.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_28.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_29.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_30.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/gwd_cursors/perimeter/frame_31.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.cursor/gamedata/textures/ui/ui_ani_cursor.seq",
+      "size": 1124
+    }
+  ],
+  "id": "gwd_cursors",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}
