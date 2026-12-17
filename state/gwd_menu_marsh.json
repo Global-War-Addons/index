@@ -20,10 +20,10 @@
       "gwd-publisher"
     ],
     "name": {
-      "": "Silent Marsh",
-      "ru": "Тихая топь"
+      "": "Menu — Silent Marsh",
+      "ru": "Меню Тихая топь"
     },
-    "rev": "ff860722872f4228c17e043589d4da0f957bfc77",
+    "rev": "389d71533b31bc8a03ef05e9d58ae17a749e9dda",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -32,10 +32,11 @@
       "ru": "Заброшенный кран и затопленные дороги. Туман над болотами и простое меню по центру."
     },
     "tags": [
-      "ui"
+      "ui",
+      "menu"
     ]
   },
-  "catalog_checked": "ff860722872f4228c17e043589d4da0f957bfc77:dde88b34",
+  "catalog_checked": "389d71533b31bc8a03ef05e9d58ae17a749e9dda:dde88b34",
   "history": "history/gwd_menu_marsh.ba3e4695.json",
   "id": "gwd_menu_marsh",
   "repo": "Global-War-Addons/gwd_menu_marsh",
