@@ -20,10 +20,10 @@
       "gwd-publisher"
     ],
     "name": {
-      "": "Call Sign “Spark”",
-      "ru": "Позывной «Искра»"
+      "": "Menu — Call Sign “Spark”",
+      "ru": "Меню Позывной «Искра»"
     },
-    "rev": "034389b654e724aefe3b59cae4f8eaa74235a2fd",
+    "rev": "7cc5fa56d2e2aef2ca26e9598427d798fea24a3f",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -32,10 +32,11 @@
       "ru": "Две разведчицы на крыше Припяти. Меню слева, закат и коралловая подсветка."
     },
     "tags": [
-      "ui"
+      "ui",
+      "menu"
     ]
   },
-  "catalog_checked": "034389b654e724aefe3b59cae4f8eaa74235a2fd:a63073ba",
+  "catalog_checked": "7cc5fa56d2e2aef2ca26e9598427d798fea24a3f:dde88b34",
   "history": "history/gwd_main_menu.2a7242da.json",
   "id": "gwd_main_menu",
   "repo": "Global-War-Addons/gwd_main_menu",

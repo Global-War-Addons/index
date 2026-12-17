@@ -20,10 +20,10 @@
       "gwd-publisher"
     ],
     "name": {
-      "": "Campfire",
-      "ru": "Привал"
+      "": "Menu — Campfire",
+      "ru": "Меню Привал"
     },
-    "rev": "222b080dbda3f285f03d7047ba3ee0e0aa491eb7",
+    "rev": "81e72913b36008f1aab29800ca91c71431425564",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -32,10 +32,11 @@
       "ru": "Ночной лагерь под мостом. Команды и выбор языка на зелёном экране полевого КПК."
     },
     "tags": [
-      "ui"
+      "ui",
+      "menu"
     ]
   },
-  "catalog_checked": "222b080dbda3f285f03d7047ba3ee0e0aa491eb7:a63073ba",
+  "catalog_checked": "81e72913b36008f1aab29800ca91c71431425564:dde88b34",
   "history": "history/gwd_menu_camp.de7adf15.json",
   "id": "gwd_menu_camp",
   "repo": "Global-War-Addons/gwd_menu_camp",

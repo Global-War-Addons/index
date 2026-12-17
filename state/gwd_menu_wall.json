@@ -20,10 +20,10 @@
       "gwd-publisher"
     ],
     "name": {
-      "": "Shadow Of Chernobyl Menu",
+      "": "Menu — Shadow Of Chernobyl",
       "ru": "Меню Shadow Of Chernobyl"
     },
-    "rev": "6dc5831fff94dd6dfeeaf22429765f671c08aab9",
+    "rev": "937aff959ecbcc12c174bac195f9f21e92754c76",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -32,10 +32,11 @@
       "ru": "Костёр у кирпичной стены ЧАЭС. Справа панель с подвижными металлическими кнопками."
     },
     "tags": [
-      "ui"
+      "ui",
+      "menu"
     ]
   },
-  "catalog_checked": "6dc5831fff94dd6dfeeaf22429765f671c08aab9:a63073ba",
+  "catalog_checked": "937aff959ecbcc12c174bac195f9f21e92754c76:dde88b34",
   "history": "history/gwd_menu_wall.68152e39.json",
   "id": "gwd_menu_wall",
   "repo": "Global-War-Addons/gwd_menu_wall",

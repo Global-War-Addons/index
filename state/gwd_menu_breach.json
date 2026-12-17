@@ -20,10 +20,10 @@
       "gwd-publisher"
     ],
     "name": {
-      "": "Breach",
-      "ru": "Прорыв"
+      "": "Menu — Breach",
+      "ru": "Меню Прорыв"
     },
-    "rev": "6f78a6a602a06c14e7d45b7d4b9ec048f4edfddf",
+    "rev": "200381706e8f550dd86471675d5474e2681e4f4c",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -32,10 +32,11 @@
       "ru": "Схватка с мутантами у моста. Крупные пронумерованные команды справа и красная подсветка."
     },
     "tags": [
-      "ui"
+      "ui",
+      "menu"
     ]
   },
-  "catalog_checked": "6f78a6a602a06c14e7d45b7d4b9ec048f4edfddf:a63073ba",
+  "catalog_checked": "200381706e8f550dd86471675d5474e2681e4f4c:dde88b34",
   "history": "history/gwd_menu_breach.c9ab9b5c.json",
   "id": "gwd_menu_breach",
   "repo": "Global-War-Addons/gwd_menu_breach",

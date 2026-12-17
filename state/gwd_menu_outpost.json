@@ -20,10 +20,10 @@
       "gwd-publisher"
     ],
     "name": {
-      "": "Far Outpost",
-      "ru": "Дальний кордон"
+      "": "Menu — Far Outpost",
+      "ru": "Меню Дальний кордон"
     },
-    "rev": "db3056728518c5f58141bd80ee7e1883d04b8d03",
+    "rev": "a02d2714bf7a60ab8c2b8830120accb0e090dda7",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -32,10 +32,11 @@
       "ru": "Разведчик у старых ворот, вертолёт над лесом и свет сквозь грозовые тучи."
     },
     "tags": [
-      "ui"
+      "ui",
+      "menu"
     ]
   },
-  "catalog_checked": "db3056728518c5f58141bd80ee7e1883d04b8d03:a63073ba",
+  "catalog_checked": "a02d2714bf7a60ab8c2b8830120accb0e090dda7:dde88b34",
   "history": "history/gwd_menu_outpost.2fd7ced1.json",
   "id": "gwd_menu_outpost",
   "repo": "Global-War-Addons/gwd_menu_outpost",

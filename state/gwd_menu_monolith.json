@@ -20,10 +20,10 @@
       "gwd-publisher"
     ],
     "name": {
-      "": "Voice of the Monolith",
-      "ru": "Глас Монолита"
+      "": "Menu — Voice of the Monolith",
+      "ru": "Меню Глас Монолита"
     },
-    "rev": "d917261b33723bf407a8891b9b698245254a14e7",
+    "rev": "b71cbe1190e2154ce4d8885e3e641b19c27220ed",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -32,10 +32,11 @@
       "ru": "Зал реактора, парящие осколки и холодное сияние Монолита. Команды на одной линии."
     },
     "tags": [
-      "ui"
+      "ui",
+      "menu"
     ]
   },
-  "catalog_checked": "d917261b33723bf407a8891b9b698245254a14e7:a63073ba",
+  "catalog_checked": "b71cbe1190e2154ce4d8885e3e641b19c27220ed:dde88b34",
   "history": "history/gwd_menu_monolith.f631c28d.json",
   "id": "gwd_menu_monolith",
   "repo": "Global-War-Addons/gwd_menu_monolith",
