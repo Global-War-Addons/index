@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "ui",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -35,6 +36,7 @@
     ]
   },
   "catalog_checked": "ff860722872f4228c17e043589d4da0f957bfc77:a63073ba",
+  "history": "history/gwd_menu_marsh.ba3e4695.json",
   "id": "gwd_menu_marsh",
   "repo": "Global-War-Addons/gwd_menu_marsh",
   "repo_id": 1500874534,
@@ -72,12 +74,13 @@
       "merge_files": 0,
       "notes": "Тихая топь — анимированное главное меню для Global War\n\nЗаброшенный кран и затопленные дороги. Туман над болотами и простое меню по центру.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-17T15:48:21Z",
       "release_id": 486614116,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 13442762
     }
