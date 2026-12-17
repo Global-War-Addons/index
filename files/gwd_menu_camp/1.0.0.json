@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 565
+    },
+    {
+      "path": "README.md",
+      "size": 1028
+    },
+    {
+      "path": "addon.ltx",
+      "size": 246
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_menu_camp.xml",
+      "size": 286
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_menu_camp.xml",
+      "size": 351
+    },
+    {
+      "path": "gamedata/scripts/gwd_menu_camp_main.script",
+      "size": 275
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_camp_preview.dds",
+      "size": 1555328
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/mod_system_gwd_menu_camp.ltx",
+      "size": 330
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/eng/st_gwd_menu_camp_screen.xml",
+      "size": 828
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/rus/st_gwd_menu_camp_screen.xml",
+      "size": 890
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/gwd_menu_camp.xml",
+      "size": 2516
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_camp.xml",
+      "size": 1151
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_camp_motion.script",
+      "size": 7384
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_camp_view.script",
+      "size": 8070
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_camp/actions.dds",
+      "size": 3544832
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_camp/badge.dds",
+      "size": 160128
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_camp/motion.dds",
+      "size": 4587648
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_camp/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_camp/shade.dds",
+      "size": 360128
+    }
+  ],
+  "id": "gwd_menu_camp",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

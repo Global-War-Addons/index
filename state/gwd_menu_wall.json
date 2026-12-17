@@ -1,0 +1,85 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_menu_wall"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Shadow Of Chernobyl Menu",
+      "ru": "Меню Shadow Of Chernobyl"
+    },
+    "rev": "6dc5831fff94dd6dfeeaf22429765f671c08aab9",
+    "screenshots": [
+      "screenshots/menu.jpg"
+    ],
+    "summary": {
+      "": "A fire by a brick wall at the power plant. Moving metal buttons on a mechanical panel.",
+      "ru": "Костёр у кирпичной стены ЧАЭС. Справа панель с подвижными металлическими кнопками."
+    },
+    "tags": [
+      "ui"
+    ]
+  },
+  "catalog_checked": "6dc5831fff94dd6dfeeaf22429765f671c08aab9:a63073ba",
+  "id": "gwd_menu_wall",
+  "repo": "Global-War-Addons/gwd_menu_wall",
+  "repo_id": 1500874140,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 896522972,
+          "name": "gwd_menu_wall-1.0.0.zip",
+          "sha256": "d57d1ea1e23a51d7d91be8fc128e99a07abcfb10bcfa989a703ba1106b1d01a2",
+          "size": 6325476,
+          "updated_at": "2026-12-17T15:42:29Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-17T15:45:51Z",
+      "date": "2026-12-17",
+      "files": "files/gwd_menu_wall/1.0.0.json",
+      "game": "",
+      "issue": 15,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Меню Shadow Of Chernobyl — анимированное главное меню для Global War\n\nКостёр у кирпичной стены ЧАЭС. Справа панель с подвижными металлическими кнопками.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
+      "pre": false,
+      "release_id": 486613894,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 17330997
+    }
+  }
+}

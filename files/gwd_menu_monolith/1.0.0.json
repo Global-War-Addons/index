@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 605
+    },
+    {
+      "path": "README.md",
+      "size": 1058
+    },
+    {
+      "path": "addon.ltx",
+      "size": 266
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_menu_monolith.xml",
+      "size": 321
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_menu_monolith.xml",
+      "size": 376
+    },
+    {
+      "path": "gamedata/scripts/gwd_menu_monolith_main.script",
+      "size": 279
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_monolith_preview.dds",
+      "size": 1555328
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/mod_system_gwd_menu_monolith.ltx",
+      "size": 352
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/eng/st_gwd_menu_monolith_screen.xml",
+      "size": 872
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/rus/st_gwd_menu_monolith_screen.xml",
+      "size": 934
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/gwd_menu_monolith.xml",
+      "size": 2591
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_monolith.xml",
+      "size": 1159
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_monolith_motion.script",
+      "size": 5792
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_monolith_view.script",
+      "size": 8103
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_monolith/actions.dds",
+      "size": 5225600
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_monolith/badge.dds",
+      "size": 160128
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_monolith/motion.dds",
+      "size": 2752640
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_monolith/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_monolith/shade.dds",
+      "size": 360128
+    }
+  ],
+  "id": "gwd_menu_monolith",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

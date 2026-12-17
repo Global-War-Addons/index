@@ -1,0 +1,85 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_menu_breach"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Breach",
+      "ru": "Прорыв"
+    },
+    "rev": "6f78a6a602a06c14e7d45b7d4b9ec048f4edfddf",
+    "screenshots": [
+      "screenshots/menu.jpg"
+    ],
+    "summary": {
+      "": "A mutant attack at the bridge. Large numbered commands on the right with red highlights.",
+      "ru": "Схватка с мутантами у моста. Крупные пронумерованные команды справа и красная подсветка."
+    },
+    "tags": [
+      "ui"
+    ]
+  },
+  "catalog_checked": "6f78a6a602a06c14e7d45b7d4b9ec048f4edfddf:a63073ba",
+  "id": "gwd_menu_breach",
+  "repo": "Global-War-Addons/gwd_menu_breach",
+  "repo_id": 1500873780,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 896522237,
+          "name": "gwd_menu_breach-1.0.0.zip",
+          "sha256": "9997bac4282f635715653384ee918933305b35e9180265f67fcdd578490c567f",
+          "size": 5092535,
+          "updated_at": "2026-12-17T15:42:23Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-17T15:45:51Z",
+      "date": "2026-12-17",
+      "files": "files/gwd_menu_breach/1.0.0.json",
+      "game": "",
+      "issue": 10,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Прорыв — анимированное главное меню для Global War\n\nСхватка с мутантами у моста. Крупные пронумерованные команды справа и красная подсветка.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
+      "pre": false,
+      "release_id": 486613756,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 15346395
+    }
+  }
+}

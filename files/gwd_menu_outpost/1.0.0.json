@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 578
+    },
+    {
+      "path": "README.md",
+      "size": 1047
+    },
+    {
+      "path": "addon.ltx",
+      "size": 261
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_menu_outpost.xml",
+      "size": 302
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_menu_outpost.xml",
+      "size": 361
+    },
+    {
+      "path": "gamedata/scripts/gwd_menu_outpost_main.script",
+      "size": 278
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_outpost_preview.dds",
+      "size": 1555328
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/mod_system_gwd_menu_outpost.ltx",
+      "size": 168
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/eng/st_gwd_menu_outpost_screen.xml",
+      "size": 642
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/rus/st_gwd_menu_outpost_screen.xml",
+      "size": 704
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/gwd_menu_outpost.xml",
+      "size": 1899
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_outpost.xml",
+      "size": 1157
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_outpost_motion.script",
+      "size": 4317
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_outpost_view.script",
+      "size": 8096
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_outpost/actions.dds",
+      "size": 3628928
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_outpost/motion.dds",
+      "size": 524416
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_outpost/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_outpost/shade.dds",
+      "size": 360128
+    }
+  ],
+  "id": "gwd_menu_outpost",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

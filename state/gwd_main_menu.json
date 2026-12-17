@@ -1,0 +1,85 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_main_menu"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Call Sign “Spark”",
+      "ru": "Позывной «Искра»"
+    },
+    "rev": "034389b654e724aefe3b59cae4f8eaa74235a2fd",
+    "screenshots": [
+      "screenshots/menu.jpg"
+    ],
+    "summary": {
+      "": "Two scouts above Pripyat at sunset. Left-hand navigation with coral highlights.",
+      "ru": "Две разведчицы на крыше Припяти. Меню слева, закат и коралловая подсветка."
+    },
+    "tags": [
+      "ui"
+    ]
+  },
+  "catalog_checked": "034389b654e724aefe3b59cae4f8eaa74235a2fd:a63073ba",
+  "id": "gwd_main_menu",
+  "repo": "Global-War-Addons/gwd_main_menu",
+  "repo_id": 1500872830,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 896521958,
+          "name": "gwd_main_menu-1.0.0.zip",
+          "sha256": "dd2e76cb5a2c4eef288e3c354b87aa5746974271d2b90fdf25400a781df67a44",
+          "size": 6678246,
+          "updated_at": "2026-12-17T15:42:19Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-17T15:45:51Z",
+      "date": "2026-12-17",
+      "files": "files/gwd_main_menu/1.0.0.json",
+      "game": "",
+      "issue": 9,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Позывной «Искра» — анимированное главное меню для Global War\n\nДве разведчицы на крыше Припяти. Меню слева, закат и коралловая подсветка.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
+      "pre": false,
+      "release_id": 486613649,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 29891355
+    }
+  }
+}

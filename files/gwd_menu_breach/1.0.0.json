@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 566
+    },
+    {
+      "path": "README.md",
+      "size": 1047
+    },
+    {
+      "path": "addon.ltx",
+      "size": 256
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_menu_breach.xml",
+      "size": 293
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_menu_breach.xml",
+      "size": 374
+    },
+    {
+      "path": "gamedata/scripts/gwd_menu_breach_main.script",
+      "size": 277
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_breach_preview.dds",
+      "size": 1555328
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/mod_system_gwd_menu_breach.ltx",
+      "size": 331
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/eng/st_gwd_menu_breach_screen.xml",
+      "size": 1240
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/rus/st_gwd_menu_breach_screen.xml",
+      "size": 1302
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/gwd_menu_breach.xml",
+      "size": 3739
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_breach.xml",
+      "size": 1147
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_breach_motion.script",
+      "size": 6296
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_breach_view.script",
+      "size": 8087
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_breach/actions.dds",
+      "size": 6034688
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_breach/badge.dds",
+      "size": 160128
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_breach/motion.dds",
+      "size": 917632
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_breach/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_breach/shade.dds",
+      "size": 360128
+    }
+  ],
+  "id": "gwd_menu_breach",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

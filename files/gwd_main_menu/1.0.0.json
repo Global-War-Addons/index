@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 587
+    },
+    {
+      "path": "README.md",
+      "size": 1057
+    },
+    {
+      "path": "addon.ltx",
+      "size": 246
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_main_menu.xml",
+      "size": 295
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_main_menu.xml",
+      "size": 361
+    },
+    {
+      "path": "gamedata/scripts/gwd_main_menu_main.script",
+      "size": 275
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_main_menu_preview.dds",
+      "size": 1555328
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/mod_system_gwd_main_menu.ltx",
+      "size": 320
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/eng/st_gwd_main_menu_screen.xml",
+      "size": 828
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/rus/st_gwd_main_menu_screen.xml",
+      "size": 890
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/gwd_main_menu.xml",
+      "size": 2500
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/mod_gw_menu_language_gwd_main_menu.xml",
+      "size": 1151
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_main_menu_motion.script",
+      "size": 7091
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_main_menu_view.script",
+      "size": 8074
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_main_menu/actions.dds",
+      "size": 4721216
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_main_menu/badge.dds",
+      "size": 160128
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_main_menu/motion.dds",
+      "size": 16777344
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_main_menu/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_main_menu/shade.dds",
+      "size": 360128
+    }
+  ],
+  "id": "gwd_main_menu",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

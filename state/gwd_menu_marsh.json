@@ -1,0 +1,85 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_menu_marsh"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Silent Marsh",
+      "ru": "Тихая топь"
+    },
+    "rev": "ff860722872f4228c17e043589d4da0f957bfc77",
+    "screenshots": [
+      "screenshots/menu.jpg"
+    ],
+    "summary": {
+      "": "An abandoned crane, flooded roads and mist over the marsh. A minimal centered menu.",
+      "ru": "Заброшенный кран и затопленные дороги. Туман над болотами и простое меню по центру."
+    },
+    "tags": [
+      "ui"
+    ]
+  },
+  "catalog_checked": "ff860722872f4228c17e043589d4da0f957bfc77:a63073ba",
+  "id": "gwd_menu_marsh",
+  "repo": "Global-War-Addons/gwd_menu_marsh",
+  "repo_id": 1500874534,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 896523616,
+          "name": "gwd_menu_marsh-1.0.0.zip",
+          "sha256": "d72f563f276408cfbe2e3a75ec97bc89520fc8005610173e72f7a04a398367ea",
+          "size": 3338162,
+          "updated_at": "2026-12-17T15:42:38Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-17T15:45:51Z",
+      "date": "2026-12-17",
+      "files": "files/gwd_menu_marsh/1.0.0.json",
+      "game": "",
+      "issue": 12,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Тихая топь — анимированное главное меню для Global War\n\nЗаброшенный кран и затопленные дороги. Туман над болотами и простое меню по центру.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
+      "pre": false,
+      "release_id": 486614116,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 13442762
+    }
+  }
+}
