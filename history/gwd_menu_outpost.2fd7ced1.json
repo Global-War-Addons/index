@@ -1,0 +1,31 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_menu_outpost-1.0.0.zip",
+        "sha256": "f6cf92f6a8069f09dc6052e0ec0b3b3303ac9e43509189734e75597cb276f2e9",
+        "size": 4939765
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-17",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Дальний кордон — анимированное главное меню для Global War\n\nРазведчик у старых ворот, вертолёт над лесом и свет сквозь грозовые тучи.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 12382146,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
