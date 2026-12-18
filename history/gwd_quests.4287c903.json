@@ -1,0 +1,31 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_quests-1.0.0.zip",
+        "sha256": "513de4994b909e15492c7e6b7825a87b40d1e9c2d896dad204320c7002969861",
+        "size": 366872
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-18",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "**Квесты**\n\n18 заданий с целями на карте и наградами. Обороняйте базы, охотьтесь с отрядами, доставляйте припасы и спасайте раненых.\n\n**Quests**\n\n18 quests with map objectives and rewards. Defend bases, hunt with squads, deliver supplies and rescue wounded fighters.\n\nGlobal-War-Dev · `gwd_quests-1.0.0.zip`\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 1215920,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
