@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "script",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -33,6 +34,7 @@
     ]
   },
   "catalog_checked": "776e5ccf21c9266da90e783caaaa741f2e3e2cdb:dde88b34",
+  "history": "history/gwd_inventory_volume.9ac6dbfe.json",
   "id": "gwd_inventory_volume",
   "repo": "Global-War-Addons/gwd_inventory_volume",
   "repo_id": 1502517665,
@@ -70,12 +72,13 @@
       "merge_files": 0,
       "notes": "**Вместимость рюкзака**\n\nВместимость рюкзака измеряется в литрах. Рюкзак побольше и карманы брони дают дополнительное место, а переполнение замедляет бег.\n\n**Backpack Capacity**\n\nBackpack space is measured in litres. Larger backpacks and outfit pockets let you carry more, while overfilling slows you down.\n\nGlobal-War-Dev · `gwd_inventory_volume-1.0.0.zip`\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-18T20:35:42Z",
       "release_id": 488438306,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 60583
     }
