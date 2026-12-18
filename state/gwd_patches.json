@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "script",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -34,6 +35,7 @@
     ]
   },
   "catalog_checked": "b1e69eb1e9ca1addb23179b6663ff7828c9488f1:dde88b34",
+  "history": "history/gwd_patches.aeb6f6ec.json",
   "id": "gwd_patches",
   "repo": "Global-War-Addons/gwd_patches",
   "repo_id": 1502517087,
@@ -71,12 +73,13 @@
       "merge_files": 0,
       "notes": "**Награды за нашивки**\n\nСдавайте нашивки чужих группировок по десять штук. Выбирайте деньги, медикаменты, еду или патроны и зарабатывайте репутацию.\n\n**Patch rewards**\n\nTurn in other factions’ patches in batches of ten. Choose cash, medicine, food or ammo and earn reputation with the receiving faction.\n\nGlobal-War-Dev · `gwd_patches-1.0.0.zip`\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-18T20:35:25Z",
       "release_id": 488438393,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 116326
     }
