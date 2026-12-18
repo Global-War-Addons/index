@@ -52,12 +52,6 @@
   "catalog_checked": "1ed380b6fdad174ed5d1f25db81b9a806bdce9fe:dde88b34",
   "history": "history/gwd_glowsticks.1bd61566.json",
   "id": "gwd_glowsticks",
-  "old_history": [
-    {
-      "file": "history/gwd_glowsticks.04e26df2.json",
-      "replaced_at": "2026-12-04T21:57:05Z"
-    }
-  ],
   "repo": "Global-War-Addons/gwd_glowsticks",
   "repo_id": 1483599989,
   "schema": 1,

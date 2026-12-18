@@ -1,0 +1,87 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_menu_village"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Menu — Rookie Village",
+      "ru": "Меню Деревня новичков"
+    },
+    "rev": "354ea764689b77b476787699909ce56a59d841f6",
+    "screenshots": [
+      "screenshots/menu.jpg",
+      "screenshots/wide.jpg"
+    ],
+    "summary": {
+      "": "Rookies in the Cordon listen to a guitarist as the fire flickers across their faces and a rusty barrel.",
+      "ru": "На Кордоне новички слушают гитариста у костра. Отблески пламени играют на лицах и старой бочке."
+    },
+    "tags": [
+      "ui",
+      "menu"
+    ]
+  },
+  "catalog_checked": "354ea764689b77b476787699909ce56a59d841f6:dde88b34",
+  "id": "gwd_menu_village",
+  "repo": "Global-War-Addons/gwd_menu_village",
+  "repo_id": 1502466507,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 902652038,
+          "name": "gwd_menu_village-1.0.0.zip",
+          "sha256": "2fcdb26762439be5e119d07bb6736dba85cc6e860c4798f11b02859ec51c3531",
+          "size": 7458953,
+          "updated_at": "2026-12-18T19:23:48Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-18T22:41:22Z",
+      "date": "2026-12-18",
+      "files": "files/gwd_menu_village/1.0.0.json",
+      "game": "",
+      "issue": 29,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Меню «Деревня новичков» — анимированное главное меню для Global War\n\nНовички на Кордоне слушают гитариста у костра. В бочке горит огонь, над поленьями поднимаются дым и искры. При выборе команды подсвечивается деревянный указатель.\n\nВ разделе «Опции → Оформление → Главное меню» выберите «Деревня новичков» и нажмите «Применить».\n\n",
+      "pre": false,
+      "release_id": 488372883,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 16163929
+    }
+  }
+}

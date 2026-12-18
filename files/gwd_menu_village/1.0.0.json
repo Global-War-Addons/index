@@ -1,0 +1,80 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 592
+    },
+    {
+      "path": "README.md",
+      "size": 1082
+    },
+    {
+      "path": "addon.ltx",
+      "size": 261
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_menu_village.xml",
+      "size": 318
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_menu_village.xml",
+      "size": 406
+    },
+    {
+      "path": "gamedata/scripts/gwd_menu_village_main.script",
+      "size": 278
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_village_preview.dds",
+      "size": 1555328
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/mod_system_gwd_menu_village.ltx",
+      "size": 168
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/eng/st_gwd_menu_village_screen.xml",
+      "size": 642
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/rus/st_gwd_menu_village_screen.xml",
+      "size": 704
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/gwd_menu_village.xml",
+      "size": 1918
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_village.xml",
+      "size": 1153
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_village_motion.script",
+      "size": 7641
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_village_view.script",
+      "size": 9662
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_village/actions.dds",
+      "size": 4128896
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_village/motion.dds",
+      "size": 3801216
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_village/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_village/shade.dds",
+      "size": 360128
+    }
+  ],
+  "id": "gwd_menu_village",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}
