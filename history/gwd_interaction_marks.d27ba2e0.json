@@ -1,0 +1,31 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_interaction_marks-1.0.0.zip",
+        "sha256": "2e77266243ae90abd34402dc3ac76bff08671e5b141e0ab495fd105bb4c9f1a1",
+        "size": 16957
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-18",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "**Точки взаимодействия**\n\nЦветные точки отмечают предметы, тела с добычей и непустые ящики. Ближайшая точка крупнее. По умолчанию стены скрывают метки.\n\n**Interaction Marks**\n\nColoured dots highlight nearby items, bodies with loot and containers. The closest dot is larger. By default, walls block the marks.\n\nGlobal-War-Dev · `gwd_interaction_marks-1.0.0.zip`\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 41309,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
