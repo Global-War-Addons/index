@@ -1,0 +1,31 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_waypoints-1.0.0.zip",
+        "sha256": "8314d46c7fe19a73601fa7cc6e9170489b7bda4c70a57b58a6d5505b604f93b5",
+        "size": 25520
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-18",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "**Свои метки на карте**\n\nСтавьте на карте ПДА метки с названием, цветом и значком, оставляйте заметки и прокладывайте путь к трём целям одновременно.\n\n**Перед отключением или удалением аддона** загрузите игру с включённым аддоном, выполните в консоли `gwd_waypoints_clear_marks` и сохраните игру. Команда удалит все ваши метки. Без очистки сохранение может не загрузиться.\n\n**Personal Waypoints**\n\nPlace named, colour-coded waypoints on the PDA map, add notes to existing markers and track up to three destinations at once.\n\n**Before disabling or uninstalling the addon**, load the game with the addon enabled, run `gwd_waypoints_clear_marks` in the console and save the game. This clears all your waypoints. Skipping this step may prevent the save from loading.\n\nGlobal-War-Dev · `gwd_waypoints-1.0.0.zip`\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 78011,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
