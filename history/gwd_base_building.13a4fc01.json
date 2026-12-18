@@ -1,0 +1,31 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_base_building-1.0.0.zip",
+        "sha256": "67a09882c6b7f0ec7f4347da68e60cd51cec7598b1270d0fb9627e396a9be052",
+        "size": 34649655
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-18",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "**Обустройство баз**\n\nРасставляйте на базе мебель, лампы и тайники. Перемещайте и поворачивайте объекты или стройте без расхода наборов в творческом режиме.\n\n**Перед отключением аддона или набора декора** заберите вещи из его тайников и сохраните игру.\nПри загрузке без аддона эти тайники исчезают вместе с содержимым. Обычный декор снова появится после включения аддона.\n\n**Base building**\n\nFurnish your base with storage crates, lamps and furniture. Move and rotate objects or experiment in creative mode.\n\n**Before disabling this addon or a decor pack**, empty its stashes and save the game.\nLoading without the addon removes those stashes and their contents. Ordinary decor returns when you enable the addon again.\n\nGlobal-War-Dev · `gwd_base_building-1.0.0.zip`\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 62742395,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
