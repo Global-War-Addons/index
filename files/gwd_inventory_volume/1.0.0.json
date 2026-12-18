@@ -1,0 +1,56 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 4661
+    },
+    {
+      "path": "README.md",
+      "size": 7832
+    },
+    {
+      "path": "addon.ltx",
+      "size": 2230
+    },
+    {
+      "path": "gamedata/configs/gwd_inventory_volume/volumes.ltx",
+      "size": 2793
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_inventory_volume.xml",
+      "size": 3490
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_inventory_volume.xml",
+      "size": 4476
+    },
+    {
+      "path": "gamedata/configs/ui/gwd_inventory_volume.xml",
+      "size": 507
+    },
+    {
+      "path": "gamedata/configs/ui/gwd_inventory_volume_16.xml",
+      "size": 575
+    },
+    {
+      "path": "gamedata/scripts/gwd_inventory_volume_data.script",
+      "size": 12796
+    },
+    {
+      "path": "gamedata/scripts/gwd_inventory_volume_main.script",
+      "size": 8048
+    },
+    {
+      "path": "gamedata/scripts/gwd_inventory_volume_rules.script",
+      "size": 8043
+    },
+    {
+      "path": "gamedata/scripts/gwd_inventory_volume_ui.script",
+      "size": 5132
+    }
+  ],
+  "id": "gwd_inventory_volume",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

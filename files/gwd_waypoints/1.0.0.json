@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 4287
+    },
+    {
+      "path": "README.md",
+      "size": 7004
+    },
+    {
+      "path": "addon.ltx",
+      "size": 2123
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_waypoints.xml",
+      "size": 7080
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_waypoints.xml",
+      "size": 8561
+    },
+    {
+      "path": "gamedata/configs/ui/gwd_waypoints.xml",
+      "size": 2136
+    },
+    {
+      "path": "gamedata/configs/ui/gwd_waypoints_16.xml",
+      "size": 2143
+    },
+    {
+      "path": "gamedata/configs/ui/mod_map_spots_16_gwd_waypoints.xml",
+      "size": 2537
+    },
+    {
+      "path": "gamedata/configs/ui/mod_map_spots_gwd_waypoints.xml",
+      "size": 2521
+    },
+    {
+      "path": "gamedata/scripts/gwd_waypoints_core.script",
+      "size": 17473
+    },
+    {
+      "path": "gamedata/scripts/gwd_waypoints_main.script",
+      "size": 10867
+    },
+    {
+      "path": "gamedata/scripts/gwd_waypoints_nav.script",
+      "size": 4836
+    },
+    {
+      "path": "gamedata/scripts/gwd_waypoints_ui.script",
+      "size": 6443
+    }
+  ],
+  "id": "gwd_waypoints",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

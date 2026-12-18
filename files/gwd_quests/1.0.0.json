@@ -1,0 +1,264 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 79010
+    },
+    {
+      "path": "README.md",
+      "size": 116932
+    },
+    {
+      "path": "addon.ltx",
+      "size": 3745
+    },
+    {
+      "path": "gamedata/configs/mod_system_gwd_quests_parcel.ltx",
+      "size": 1994
+    },
+    {
+      "path": "gamedata/configs/mod_system_gwd_quests_supply.ltx",
+      "size": 2066
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests.xml",
+      "size": 816
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_artefact.xml",
+      "size": 3332
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_assault.xml",
+      "size": 5705
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_clear.xml",
+      "size": 4696
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_conquest.xml",
+      "size": 4799
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_contract.xml",
+      "size": 3623
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_defense.xml",
+      "size": 3829
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_hunt.xml",
+      "size": 3449
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_hunt_together.xml",
+      "size": 4223
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_intro.xml",
+      "size": 1665
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_leader.xml",
+      "size": 5158
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_medicine.xml",
+      "size": 3137
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_parcel.xml",
+      "size": 3787
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_parts.xml",
+      "size": 3805
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_resources.xml",
+      "size": 4332
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_supply.xml",
+      "size": 5678
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_trader.xml",
+      "size": 6306
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_weapon_repair.xml",
+      "size": 5140
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_quests_wounded.xml",
+      "size": 4417
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests.xml",
+      "size": 1439
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_artefact.xml",
+      "size": 6321
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_assault.xml",
+      "size": 7452
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_clear.xml",
+      "size": 6540
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_conquest.xml",
+      "size": 8597
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_contract.xml",
+      "size": 8065
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_defense.xml",
+      "size": 6399
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_hunt.xml",
+      "size": 6350
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_hunt_together.xml",
+      "size": 7878
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_intro.xml",
+      "size": 2634
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_leader.xml",
+      "size": 9665
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_medicine.xml",
+      "size": 5937
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_parcel.xml",
+      "size": 7579
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_parts.xml",
+      "size": 6837
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_resources.xml",
+      "size": 7544
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_supply.xml",
+      "size": 8783
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_trader.xml",
+      "size": 9691
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_weapon_repair.xml",
+      "size": 9153
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_quests_wounded.xml",
+      "size": 7550
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_artefact.script",
+      "size": 25082
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_assault.script",
+      "size": 37142
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_clear.script",
+      "size": 39536
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_common.script",
+      "size": 19591
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_conquest.script",
+      "size": 45457
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_contract.script",
+      "size": 46274
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_defense.script",
+      "size": 47277
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_hunt.script",
+      "size": 33892
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_hunt_together.script",
+      "size": 47451
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_intro.script",
+      "size": 16408
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_leader.script",
+      "size": 44329
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_main.script",
+      "size": 19316
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_medicine.script",
+      "size": 29675
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_parcel.script",
+      "size": 51632
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_parts.script",
+      "size": 33112
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_resources.script",
+      "size": 35568
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_rewards.script",
+      "size": 15135
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_supply.script",
+      "size": 57255
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_trader.script",
+      "size": 40829
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_weapon_repair.script",
+      "size": 55713
+    },
+    {
+      "path": "gamedata/scripts/gwd_quests_wounded.script",
+      "size": 59188
+    }
+  ],
+  "id": "gwd_quests",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

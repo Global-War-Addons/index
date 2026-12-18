@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 4035
+    },
+    {
+      "path": "README.md",
+      "size": 6940
+    },
+    {
+      "path": "addon.ltx",
+      "size": 2068
+    },
+    {
+      "path": "gamedata/configs/gwd_interaction_marks/classes.ltx",
+      "size": 861
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_interaction_marks.xml",
+      "size": 3212
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_interaction_marks.xml",
+      "size": 3888
+    },
+    {
+      "path": "gamedata/configs/ui/gwd_interaction_marks.xml",
+      "size": 585
+    },
+    {
+      "path": "gamedata/configs/ui/gwd_interaction_marks_16.xml",
+      "size": 593
+    },
+    {
+      "path": "gamedata/scripts/gwd_interaction_marks_classify.script",
+      "size": 3860
+    },
+    {
+      "path": "gamedata/scripts/gwd_interaction_marks_main.script",
+      "size": 14115
+    },
+    {
+      "path": "gamedata/textures/ui/ui_gwd_im_dot.dds",
+      "size": 1152
+    }
+  ],
+  "id": "gwd_interaction_marks",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

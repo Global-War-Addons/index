@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 4437
+    },
+    {
+      "path": "README.md",
+      "size": 7044
+    },
+    {
+      "path": "addon.ltx",
+      "size": 2126
+    },
+    {
+      "path": "gamedata/configs/gameplay/gwd_patches_dialogs.xml",
+      "size": 17521
+    },
+    {
+      "path": "gamedata/configs/gameplay/mod_info_portions_gwd_patches.xml",
+      "size": 784
+    },
+    {
+      "path": "gamedata/configs/gwd_patches/gwd_patches.ltx",
+      "size": 7593
+    },
+    {
+      "path": "gamedata/configs/mod_system_gwd_patches.ltx",
+      "size": 377
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_patches.xml",
+      "size": 6971
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_patches.xml",
+      "size": 8626
+    },
+    {
+      "path": "gamedata/scripts/gwd_patches_dialog.script",
+      "size": 7280
+    },
+    {
+      "path": "gamedata/scripts/gwd_patches_main.script",
+      "size": 6897
+    },
+    {
+      "path": "gamedata/scripts/gwd_patches_rules.script",
+      "size": 34848
+    },
+    {
+      "path": "gamedata/scripts/gwd_patches_tasks.script",
+      "size": 11822
+    }
+  ],
+  "id": "gwd_patches",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

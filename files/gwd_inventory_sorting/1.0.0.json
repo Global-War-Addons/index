@@ -1,0 +1,408 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 5503
+    },
+    {
+      "path": "README.md",
+      "size": 8278
+    },
+    {
+      "path": "addon.ltx",
+      "size": 2405
+    },
+    {
+      "path": "gamedata/configs/gwd_inventory_sorting/defaults.ltx",
+      "size": 510
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_inventory_sorting.xml",
+      "size": 8195
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_inventory_sorting.xml",
+      "size": 10127
+    },
+    {
+      "path": "gamedata/configs/ui/gwd_inventory_sorting.xml",
+      "size": 7554
+    },
+    {
+      "path": "gamedata/configs/ui/gwd_inventory_sorting_16.xml",
+      "size": 7668
+    },
+    {
+      "path": "gamedata/scripts/gwd_inventory_sorting_filters.script",
+      "size": 11852
+    },
+    {
+      "path": "gamedata/scripts/gwd_inventory_sorting_main.script",
+      "size": 10531
+    },
+    {
+      "path": "gamedata/scripts/gwd_inventory_sorting_marks.script",
+      "size": 7455
+    },
+    {
+      "path": "gamedata/scripts/gwd_inventory_sorting_ui.script",
+      "size": 9432
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_cost_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_cost_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_cost_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_cost_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_name_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_name_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_name_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_name_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_type_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_type_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_type_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_type_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_weight_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_weight_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_weight_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/sort_weight_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_all_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_all_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_all_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_all_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_ammo_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_ammo_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_ammo_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_ammo_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_armor_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_armor_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_armor_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_armor_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_artefacts_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_artefacts_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_artefacts_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_artefacts_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_fav_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_fav_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_fav_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_fav_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_food_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_food_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_food_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_food_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_junk_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_junk_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_junk_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_junk_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_medical_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_medical_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_medical_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_medical_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_misc_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_misc_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_misc_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_misc_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_grenade_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_grenade_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_grenade_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_grenade_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_heavy_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_heavy_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_heavy_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_heavy_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_melee_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_melee_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_melee_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_melee_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_pistol_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_pistol_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_pistol_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_pistol_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_rifle_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_rifle_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_rifle_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_rifle_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_shotgun_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_shotgun_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_shotgun_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_shotgun_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_smg_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_smg_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_smg_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_smg_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_sniper_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_sniper_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_sniper_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_w_sniper_t.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_weapons_d.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_weapons_e.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_weapons_h.dds",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_isort/tab_weapons_t.dds",
+      "size": 16512
+    }
+  ],
+  "id": "gwd_inventory_sorting",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

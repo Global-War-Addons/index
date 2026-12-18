@@ -1,0 +1,4076 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 51136
+    },
+    {
+      "path": "README.md",
+      "size": 143657
+    },
+    {
+      "path": "addon.ltx",
+      "size": 2150
+    },
+    {
+      "path": "gamedata/configs/gameplay/gwd_base_building_vendor_character.xml",
+      "size": 2184
+    },
+    {
+      "path": "gamedata/configs/gameplay/gwd_base_building_vendor_dialogs.xml",
+      "size": 1200
+    },
+    {
+      "path": "gamedata/configs/gameplay/gwd_base_building_vendor_profile.xml",
+      "size": 611
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/decor_trader.ltx",
+      "size": 5378
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/door_custom_metal_large.ltx",
+      "size": 1208
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/door_custom_metal_small.ltx",
+      "size": 1208
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/door_custom_wood.ltx",
+      "size": 1207
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/highlight.ltx",
+      "size": 3066
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/kits.ltx",
+      "size": 5277
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/kits_decor_ext.ltx",
+      "size": 40311
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/kits_lvl.ltx",
+      "size": 561730
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/kits_storage.ltx",
+      "size": 4119
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/settings.ltx",
+      "size": 10435
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/smart_cfg.ltx",
+      "size": 623
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/smart_custom.ltx",
+      "size": 397
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/smarts.ltx",
+      "size": 22496
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/types.ltx",
+      "size": 17750
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/types_decor_ext.ltx",
+      "size": 53560
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/types_items.ltx",
+      "size": 6523
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/types_lvl.ltx",
+      "size": 632295
+    },
+    {
+      "path": "gamedata/configs/gwd_base_building/types_storage.ltx",
+      "size": 6874
+    },
+    {
+      "path": "gamedata/configs/misc/mod_simulation_objects_props_gwd_base_building.ltx",
+      "size": 1515
+    },
+    {
+      "path": "gamedata/configs/misc/trade/mod_supplies_addons_gwd_base_building.ltx",
+      "size": 661
+    },
+    {
+      "path": "gamedata/configs/misc/trade/mod_supplies_addons_gwd_base_building_decor_ext.ltx",
+      "size": 4152
+    },
+    {
+      "path": "gamedata/configs/misc/trade/mod_supplies_addons_gwd_base_building_storage.ltx",
+      "size": 1013
+    },
+    {
+      "path": "gamedata/configs/misc/trade/mod_trade_gwd_bb_decor_gwd_base_building_lvl.ltx",
+      "size": 69504
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_base_modded_gwd_base_building.ltx",
+      "size": 403
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_base_modded_gwd_base_building_decor_ext.ltx",
+      "size": 2112
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_base_modded_gwd_base_building_lvl.ltx",
+      "size": 42844
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_base_modded_gwd_base_building_storage.ltx",
+      "size": 607
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_base_modded_gwd_base_building_vendor.ltx",
+      "size": 991
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_misc_modded_gwd_base_building.ltx",
+      "size": 808
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_misc_modded_gwd_base_building_decor_ext.ltx",
+      "size": 7781
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_misc_modded_gwd_base_building_lvl.ltx",
+      "size": 137810
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_misc_modded_gwd_base_building_storage.ltx",
+      "size": 1021
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/modded/mod_misc_modded_gwd_base_building_vendor.ltx",
+      "size": 1280
+    },
+    {
+      "path": "gamedata/configs/misc/trade/trade_gwd_bb_decor.ltx",
+      "size": 13102
+    },
+    {
+      "path": "gamedata/configs/mod_system_gwd_base_building.ltx",
+      "size": 1441
+    },
+    {
+      "path": "gamedata/configs/mod_system_gwd_base_building_decor_ext.ltx",
+      "size": 3893
+    },
+    {
+      "path": "gamedata/configs/mod_system_gwd_base_building_items.ltx",
+      "size": 960
+    },
+    {
+      "path": "gamedata/configs/mod_system_gwd_base_building_lvl.ltx",
+      "size": 46428
+    },
+    {
+      "path": "gamedata/configs/mod_system_gwd_base_building_vendor.ltx",
+      "size": 3850
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_base_building.xml",
+      "size": 32497
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_base_building_decor_ext.xml",
+      "size": 19117
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_base_building_highlight.xml",
+      "size": 904
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_base_building_items.xml",
+      "size": 5846
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_base_building_lvl.xml",
+      "size": 238483
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_base_building_quest.xml",
+      "size": 5376
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_base_building_vendor.xml",
+      "size": 2136
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_base_building.xml",
+      "size": 40346
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_base_building_decor_ext.xml",
+      "size": 23752
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_base_building_highlight.xml",
+      "size": 1160
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_base_building_items.xml",
+      "size": 8041
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_base_building_lvl.xml",
+      "size": 276927
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_base_building_quest.xml",
+      "size": 9065
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_base_building_vendor.xml",
+      "size": 2643
+    },
+    {
+      "path": "gamedata/configs/ui/mod_map_spots_16_gwd_base_building.xml",
+      "size": 1357
+    },
+    {
+      "path": "gamedata/configs/ui/mod_map_spots_gwd_base_building.xml",
+      "size": 1336
+    },
+    {
+      "path": "gamedata/configs/ui/ui_gwd_base_building.xml",
+      "size": 1734
+    },
+    {
+      "path": "gamedata/configs/ui/ui_gwd_base_building_16.xml",
+      "size": 1691
+    },
+    {
+      "path": "gamedata/configs/ui/ui_gwd_base_building_panel.xml",
+      "size": 8669
+    },
+    {
+      "path": "gamedata/configs/ui/ui_gwd_base_building_panel_16.xml",
+      "size": 8717
+    },
+    {
+      "path": "gamedata/configs/ui/ui_gwd_base_building_rename.xml",
+      "size": 1517
+    },
+    {
+      "path": "gamedata/configs/ui/ui_gwd_base_building_rename_16.xml",
+      "size": 1526
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/campfire_wood.ogf",
+      "size": 331459
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/door_military_01.ogf",
+      "size": 84508
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/balon_kislorod.ogf",
+      "size": 20425
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/bochka_wood1.ogf",
+      "size": 32681
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/bochka_wood_open.ogf",
+      "size": 36537
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/cistern_01.ogf",
+      "size": 262572
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/cistern_02.ogf",
+      "size": 334944
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/cistern_03.ogf",
+      "size": 127765
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/cisterna_part.ogf",
+      "size": 18316
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/cisterna_part_centr.ogf",
+      "size": 18065
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/cisterna_part_hole.ogf",
+      "size": 26044
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/cisterna_part_hole2.ogf",
+      "size": 24340
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/cover_barrel_2.ogf",
+      "size": 20204
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/cover_barrel_8.ogf",
+      "size": 25856
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/barrels/karbid_balon.ogf",
+      "size": 36504
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/bricks_1.ogf",
+      "size": 14023
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/bricks_2.ogf",
+      "size": 15959
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/briks_blok_1.ogf",
+      "size": 67274
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/briks_blok_2.ogf",
+      "size": 59936
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/briks_blok_3.ogf",
+      "size": 145135
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/briks_blok_4.ogf",
+      "size": 110743
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/cover_village_9.ogf",
+      "size": 41482
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/cover_village_wood_10.ogf",
+      "size": 107326
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/cover_village_wood_2.ogf",
+      "size": 60909
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/cover_village_wood_4.ogf",
+      "size": 19837
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/cover_village_wood_5.ogf",
+      "size": 56213
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/cover_village_wood_5a.ogf",
+      "size": 61572
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/cover_village_wood_6.ogf",
+      "size": 39390
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/cover_village_wood_7.ogf",
+      "size": 126923
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/doski_a.ogf",
+      "size": 19256
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/doski_b.ogf",
+      "size": 22124
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/doski_c.ogf",
+      "size": 23204
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/doski_seat.ogf",
+      "size": 20848
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/garage_closed.ogf",
+      "size": 22490
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/kolodets_derevnya.ogf",
+      "size": 81121
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/kolodets_derevnya2a.ogf",
+      "size": 97236
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/kolodets_derevnya2b.ogf",
+      "size": 170196
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/luk_01.ogf",
+      "size": 8170
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/luk_02.ogf",
+      "size": 14578
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/luk_03.ogf",
+      "size": 16908
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/metall_polosa.ogf",
+      "size": 9675
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/nastil_2.ogf",
+      "size": 29479
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/nastil_metal_01.ogf",
+      "size": 3368
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/nastil_metal_02.ogf",
+      "size": 4972
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/nastil_metal_03.ogf",
+      "size": 2930
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/nastil_wood_01.ogf",
+      "size": 29478
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/nastil_wood_02.ogf",
+      "size": 48910
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/nastil_wood_proper_01.ogf",
+      "size": 17778
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/nastil_wood_proper_02.ogf",
+      "size": 31450
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/panton_6.ogf",
+      "size": 74906
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/panton_6_wood.ogf",
+      "size": 79270
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/panton_joint_pipe.ogf",
+      "size": 52362
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/plita2_1_kusok.ogf",
+      "size": 15220
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/plita2_2_kusok.ogf",
+      "size": 3859
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/plita_1_kusok.ogf",
+      "size": 14822
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/plita_1_kusok2.ogf",
+      "size": 12734
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/plita_2_kuska.ogf",
+      "size": 17548
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/plita_4plitu.ogf",
+      "size": 25705
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/plita_7plit.ogf",
+      "size": 27898
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/plita_celka.ogf",
+      "size": 5131
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/plita_podstavka_empty.ogf",
+      "size": 123869
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/poddon_k.ogf",
+      "size": 31425
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/poddon_k_lejak.ogf",
+      "size": 15049
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_02.ogf",
+      "size": 133207
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_03.ogf",
+      "size": 24856
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_03_br.ogf",
+      "size": 40284
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_04.ogf",
+      "size": 21687
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_05.ogf",
+      "size": 13317
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_07.ogf",
+      "size": 18102
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_11.ogf",
+      "size": 33700
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_11_br.ogf",
+      "size": 84957
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_12.ogf",
+      "size": 6220
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_13.ogf",
+      "size": 11338
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_14.ogf",
+      "size": 89370
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_14a.ogf",
+      "size": 89499
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/roof_cover_tubes_02.ogf",
+      "size": 434564
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/stoika1.ogf",
+      "size": 7995
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/stoika2.ogf",
+      "size": 11804
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/village_budka_01.ogf",
+      "size": 34560
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/village_budka_02.ogf",
+      "size": 36113
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/village_budka_03.ogf",
+      "size": 34860
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/village_budka_04.ogf",
+      "size": 50679
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/village_dush.ogf",
+      "size": 110590
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/village_house_5.ogf",
+      "size": 7751
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/village_wood_house_02.ogf",
+      "size": 142706
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/water_border_1.ogf",
+      "size": 16730
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/water_border_2.ogf",
+      "size": 14896
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/constructions/water_border_3.ogf",
+      "size": 14804
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/doors/door_darkvalley_01.ogf",
+      "size": 25528
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/doors/door_wood_150x260_01.ogf",
+      "size": 26889
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/doors/gate_darkvalley_01_l.ogf",
+      "size": 18239
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/doors/gate_darkvalley_01_r.ogf",
+      "size": 18228
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/lab_switcher.ogf",
+      "size": 89774
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/magnitofon.ogf",
+      "size": 23628
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/oscilograph.ogf",
+      "size": 9083
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/psi_detector.ogf",
+      "size": 282339
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/psi_detector_2.ogf",
+      "size": 59668
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/radiola.ogf",
+      "size": 12778
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/schetchik.ogf",
+      "size": 25360
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/ship_control_panel_1.ogf",
+      "size": 16854
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/ship_control_panel_10.ogf",
+      "size": 6636
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/ship_control_panel_2.ogf",
+      "size": 29964
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/ship_control_panel_3.ogf",
+      "size": 93102
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/ship_control_panel_4.ogf",
+      "size": 35682
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/ship_control_panel_5.ogf",
+      "size": 41898
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/ship_control_panel_6.ogf",
+      "size": 29886
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/ship_control_panel_7.ogf",
+      "size": 13902
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/ship_control_panel_8.ogf",
+      "size": 25998
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/technica_details.ogf",
+      "size": 42704
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_01.ogf",
+      "size": 37945
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_02.ogf",
+      "size": 195771
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_03.ogf",
+      "size": 37565
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_04.ogf",
+      "size": 26237
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_05.ogf",
+      "size": 43693
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_06.ogf",
+      "size": 25861
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_07.ogf",
+      "size": 57469
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_08.ogf",
+      "size": 47953
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_09.ogf",
+      "size": 28148
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_10.ogf",
+      "size": 14746
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_11.ogf",
+      "size": 14976
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_12.ogf",
+      "size": 12072
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_13.ogf",
+      "size": 11938
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_14.ogf",
+      "size": 30140
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_15.ogf",
+      "size": 14586
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/transiver_16.ogf",
+      "size": 10123
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/electronics/tv_vesna.ogf",
+      "size": 20254
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/betoncilindr_celka.ogf",
+      "size": 12488
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/betoncilindr_kusok.ogf",
+      "size": 13042
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/betoncilindr_polovina1.ogf",
+      "size": 18337
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/betoncilindr_polovina2.ogf",
+      "size": 16896
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/betoncilindr_razlon.ogf",
+      "size": 27397
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/brevna_setka.ogf",
+      "size": 7189
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/brevna_setka_stoper.ogf",
+      "size": 8368
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_1.ogf",
+      "size": 32907
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_10.ogf",
+      "size": 5239
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_11.ogf",
+      "size": 10735
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_12.ogf",
+      "size": 10558
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_13.ogf",
+      "size": 10114
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_14.ogf",
+      "size": 19264
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_2.ogf",
+      "size": 4184
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_3.ogf",
+      "size": 13867
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_4.ogf",
+      "size": 5083
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_5.ogf",
+      "size": 10414
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_6.ogf",
+      "size": 41643
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_7.ogf",
+      "size": 41298
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_8.ogf",
+      "size": 65259
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/concrete_block_9.ogf",
+      "size": 42651
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_concrete_1.ogf",
+      "size": 34303
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_concrete_1a.ogf",
+      "size": 28710
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_concrete_4.ogf",
+      "size": 32407
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_concrete_4a.ogf",
+      "size": 42276
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_concrete_5.ogf",
+      "size": 39031
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_concrete_5a.ogf",
+      "size": 45557
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_old_concrete_1.ogf",
+      "size": 14327
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_old_concrete_1a.ogf",
+      "size": 12011
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_old_concrete_2.ogf",
+      "size": 9356
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_old_concrete_2a.ogf",
+      "size": 12593
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_old_concrete_3.ogf",
+      "size": 20560
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_old_concrete_4.ogf",
+      "size": 16985
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_old_concrete_4a.ogf",
+      "size": 17705
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_original_1.ogf",
+      "size": 2180
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_original_2.ogf",
+      "size": 2180
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_original_3.ogf",
+      "size": 2180
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_original_4.ogf",
+      "size": 7268
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_original_5.ogf",
+      "size": 2180
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_original_6.ogf",
+      "size": 5445
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_original_7.ogf",
+      "size": 5445
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_original_8.ogf",
+      "size": 6548
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/cover_zabor_6.ogf",
+      "size": 60921
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/ston_zabor_01.ogf",
+      "size": 22323
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/ston_zabor_02.ogf",
+      "size": 2168
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/wood_zabor_01.ogf",
+      "size": 58232
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/wood_zabor_02.ogf",
+      "size": 56624
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/wood_zabor_village_1.ogf",
+      "size": 21896
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/wood_zabor_village_2.ogf",
+      "size": 22032
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/wood_zabor_village_3.ogf",
+      "size": 16512
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/wood_zabor_village_4.ogf",
+      "size": 18216
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/zabor_rabica_1.ogf",
+      "size": 39333
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fences/zabor_rabica_2.ogf",
+      "size": 22560
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_alarm.ogf",
+      "size": 41245
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_alarm_nolight.ogf",
+      "size": 33321
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_alarm_white.ogf",
+      "size": 33440
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_big_1_nolight.ogf",
+      "size": 52414
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_big_2.ogf",
+      "size": 60701
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_big_2_nolight.ogf",
+      "size": 52414
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_chandelier.ogf",
+      "size": 128675
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_galogen_1.ogf",
+      "size": 15094
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_galogen_1_box.ogf",
+      "size": 7012
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_galogen_1_nolight.ogf",
+      "size": 7972
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_gas_1.ogf",
+      "size": 17397
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_lab.ogf",
+      "size": 8593
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_road.ogf",
+      "size": 34187
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_switch_1.ogf",
+      "size": 43838
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_uglovaya_1.ogf",
+      "size": 18667
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_uglovaya_1_nolight.ogf",
+      "size": 18533
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_white.ogf",
+      "size": 54904
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_white_broken.ogf",
+      "size": 50733
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_white_nolight.ogf",
+      "size": 54900
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_wire_1.ogf",
+      "size": 53257
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/fixtures/light_wire_1_nolight.ogf",
+      "size": 48935
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/barrel_chair.ogf",
+      "size": 16154
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_01.ogf",
+      "size": 159388
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_01_fire.ogf",
+      "size": 147195
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_01_matras_1.ogf",
+      "size": 301564
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_01_matras_2.ogf",
+      "size": 288508
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_01_matras_3.ogf",
+      "size": 282268
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_02.ogf",
+      "size": 139420
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_02_fire.ogf",
+      "size": 126987
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_03.ogf",
+      "size": 146235
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_03_fire.ogf",
+      "size": 147195
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_04.ogf",
+      "size": 128331
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_04_fire.ogf",
+      "size": 129051
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_05.ogf",
+      "size": 89963
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_05_fire.ogf",
+      "size": 89963
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_village.ogf",
+      "size": 29508
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_village2.ogf",
+      "size": 36952
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_village_03.ogf",
+      "size": 23834
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_village_04.ogf",
+      "size": 45722
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bed_village_05.ogf",
+      "size": 41329
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bookcase_village_100x110_ph.ogf",
+      "size": 15833
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bookcase_village_100x122.ogf",
+      "size": 27698
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bookcase_village_50x120_ph.ogf",
+      "size": 15833
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bookcase_village_50x122.ogf",
+      "size": 19472
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/bookcase_village_50x90_ph.ogf",
+      "size": 12809
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/box_wooden_01.ogf",
+      "size": 38456
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/cabinet_child_170x200_01.ogf",
+      "size": 14934
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/cabinet_child_350x200_01.ogf",
+      "size": 28722
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/cabinet_child_350x200_02.ogf",
+      "size": 38550
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/cabinet_child_350x200_04.ogf",
+      "size": 37038
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/cabinet_child_350x200_06.ogf",
+      "size": 34770
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/cabinet_child_45x80_01.ogf",
+      "size": 6450
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/cabinet_child_45x80_02.ogf",
+      "size": 8214
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/cabinet_child_bench_245x50_01.ogf",
+      "size": 11798
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/cabinet_village_140x210_a.ogf",
+      "size": 38019
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/cabinet_village_140x210_ph.ogf",
+      "size": 41237
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/desk_02.ogf",
+      "size": 38965
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/desk_04.ogf",
+      "size": 57609
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/desk_05.ogf",
+      "size": 107268
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/divan_01.ogf",
+      "size": 36532
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/divan_01a.ogf",
+      "size": 36532
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/divan_01b.ogf",
+      "size": 36532
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/grate_01.ogf",
+      "size": 7757
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/grate_02.ogf",
+      "size": 24965
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/lejak1.ogf",
+      "size": 33500
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/lejak2.ogf",
+      "size": 77118
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/matras_01.ogf",
+      "size": 13826
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/matras_02.ogf",
+      "size": 24746
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/matras_03.ogf",
+      "size": 18506
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/matras_2_01.ogf",
+      "size": 32873
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/matras_2_02.ogf",
+      "size": 29361
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/matras_2_03.ogf",
+      "size": 19848
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/podushka.ogf",
+      "size": 8724
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/safe_01_ph.ogf",
+      "size": 23429
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/seif_01.ogf",
+      "size": 17343
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/seif_02.ogf",
+      "size": 17103
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_lab_01.ogf",
+      "size": 70484
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_lab_01_br1.ogf",
+      "size": 73892
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_lab_01_br2.ogf",
+      "size": 77204
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_lab_02.ogf",
+      "size": 54356
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_lab_02_br1.ogf",
+      "size": 59228
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_lab_02_br2.ogf",
+      "size": 60932
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_metal_160x200.ogf",
+      "size": 21801
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_podves_01.ogf",
+      "size": 13737
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_podves_02.ogf",
+      "size": 16195
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_podves_03.ogf",
+      "size": 8648
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_podves_04.ogf",
+      "size": 13784
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_podves_05.ogf",
+      "size": 9172
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_podves_05_village.ogf",
+      "size": 8931
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_podves_06.ogf",
+      "size": 19188
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_podves_07_village.ogf",
+      "size": 16560
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_podves_08_village.ogf",
+      "size": 11520
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_140x210_ph.ogf",
+      "size": 72593
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_1x2.ogf",
+      "size": 60736
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_1x3.ogf",
+      "size": 92104
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_1x4.ogf",
+      "size": 121552
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_2x2_ugol.ogf",
+      "size": 108820
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_2x3_ugol.ogf",
+      "size": 145540
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_2x4_ugol.ogf",
+      "size": 200476
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_3x2.ogf",
+      "size": 144820
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_3x2_ugol.ogf",
+      "size": 151300
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_3x3.ogf",
+      "size": 204988
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_3x3_ugol.ogf",
+      "size": 206044
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_3x4.ogf",
+      "size": 282532
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shelf_village_3x4_ugol.ogf",
+      "size": 283612
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shkaf_blue.ogf",
+      "size": 72605
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shkaf_lab_01.ogf",
+      "size": 51045
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shkaf_lab_02.ogf",
+      "size": 76509
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shkaf_lab_medkit.ogf",
+      "size": 116299
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shkaf_morosha.ogf",
+      "size": 72614
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/shkaf_work_01.ogf",
+      "size": 31480
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/skameyka.ogf",
+      "size": 10560
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol.ogf",
+      "size": 28408
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_1.ogf",
+      "size": 58960
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_2.ogf",
+      "size": 19246
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_3.ogf",
+      "size": 56896
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_4.ogf",
+      "size": 22454
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_5.ogf",
+      "size": 19746
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_6.ogf",
+      "size": 25457
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_6_ph.ogf",
+      "size": 25817
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_7.ogf",
+      "size": 28073
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_7_ph.ogf",
+      "size": 28793
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_8.ogf",
+      "size": 24297
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_8_ph.ogf",
+      "size": 15729
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_8_village.ogf",
+      "size": 24281
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_8a_ph.ogf",
+      "size": 24705
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_9a.ogf",
+      "size": 39484
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_9a_ph.ogf",
+      "size": 16686
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_bar.ogf",
+      "size": 30164
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_bar_2.ogf",
+      "size": 56875
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_lab_1.ogf",
+      "size": 16336
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_lab_2.ogf",
+      "size": 43185
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_lab_3.ogf",
+      "size": 35297
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_lab_4.ogf",
+      "size": 26097
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_obedenniy.ogf",
+      "size": 16609
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_obedenniy_village.ogf",
+      "size": 16204
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_school_01.ogf",
+      "size": 47781
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_village.ogf",
+      "size": 27872
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_village_a.ogf",
+      "size": 28599
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_village_b.ogf",
+      "size": 33511
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stol_wood_1.ogf",
+      "size": 27897
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stul_concert_hall_1.ogf",
+      "size": 69920
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stul_concert_hall_1_br.ogf",
+      "size": 62488
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/stul_wood_01.ogf",
+      "size": 24192
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/table.ogf",
+      "size": 24123
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/table2.ogf",
+      "size": 16980
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/taburet_wood_01.ogf",
+      "size": 18112
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/tumba_54x90_01.ogf",
+      "size": 20745
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/tumba_village_100x120_ph.ogf",
+      "size": 14321
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/tumba_village_100x90_ph.ogf",
+      "size": 14069
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/tumba_village_140x60_a.ogf",
+      "size": 20458
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/tumba_village_140x60_ph.ogf",
+      "size": 14069
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/tumba_village_180x120.ogf",
+      "size": 13517
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/furniture/tumba_village_50x120_ph.ogf",
+      "size": 17093
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/hearth/fireplace_1.ogf",
+      "size": 100797
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/hearth/fireplace_2.ogf",
+      "size": 201864
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/hearth/fireplace_nastil_1.ogf",
+      "size": 48030
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/hearth/fireplace_nastil_2.ogf",
+      "size": 22002
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/hearth/fireplace_nastil_3.ogf",
+      "size": 15630
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/hearth/fireplace_small_stove.ogf",
+      "size": 101386
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/hearth/ritual_fire_1.ogf",
+      "size": 283491
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/hearth/ritual_fire_2.ogf",
+      "size": 37789
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/hearth/ritual_fire_3.ogf",
+      "size": 37591
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/hearth/ritual_fire_4.ogf",
+      "size": 18681
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/box_paper.ogf",
+      "size": 12382
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/carpet_01.ogf",
+      "size": 2574
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/cash_register_1.ogf",
+      "size": 14174
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/clock_walls_1.ogf",
+      "size": 17818
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/dining_room_cooking_1.ogf",
+      "size": 28122
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/dining_room_sink_1.ogf",
+      "size": 24210
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/dining_room_sink_2.ogf",
+      "size": 33042
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/el_lamp_01.ogf",
+      "size": 6327
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/el_lamp_02.ogf",
+      "size": 5187
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/el_switch_01.ogf",
+      "size": 2939
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/el_switch_02.ogf",
+      "size": 1907
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/el_switch_04.ogf",
+      "size": 3442
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/gaz_balon.ogf",
+      "size": 38356
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/gaz_plita.ogf",
+      "size": 109794
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/gaz_plita_small.ogf",
+      "size": 94882
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/kucha.ogf",
+      "size": 3454
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_kasrula.ogf",
+      "size": 18908
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_kasrula_gnutaya.ogf",
+      "size": 19328
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_kasrula_krishka.ogf",
+      "size": 23240
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_kasrula_small.ogf",
+      "size": 10052
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_konservy.ogf",
+      "size": 135125
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_krishka.ogf",
+      "size": 10376
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_krishka_gnutaya.ogf",
+      "size": 10376
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_krujka.ogf",
+      "size": 11384
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_krujka_tea.ogf",
+      "size": 13155
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_lojka.ogf",
+      "size": 6860
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_miska.ogf",
+      "size": 13940
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_miska_kasha.ogf",
+      "size": 15668
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/posuda_tarelka.ogf",
+      "size": 7304
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/shop_counter_1.ogf",
+      "size": 59246
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/shop_counter_2.ogf",
+      "size": 73382
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/shop_fridge_1.ogf",
+      "size": 26226
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/shop_fridge_2.ogf",
+      "size": 21400
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/shop_fridge_4.ogf",
+      "size": 38377
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/shop_fridge_5.ogf",
+      "size": 49741
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/shop_stoyka_1.ogf",
+      "size": 34285
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/shop_stoyka_2.ogf",
+      "size": 26720
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/umivalnik_1.ogf",
+      "size": 17398
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/umivalnik_2.ogf",
+      "size": 58357
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/umivalnik_na_derevo.ogf",
+      "size": 27815
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/umivalnik_trumo.ogf",
+      "size": 59805
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/umivalnik_trumo_village.ogf",
+      "size": 83506
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/unitaz_1.ogf",
+      "size": 31232
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/unitaz_bachok_1.ogf",
+      "size": 66467
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/unitaz_bachok_2.ogf",
+      "size": 26999
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/vanna.ogf",
+      "size": 34913
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/vannoe_zerkalo_01.ogf",
+      "size": 4185
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/vesy_1.ogf",
+      "size": 76713
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/vesy_2.ogf",
+      "size": 80721
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/washer_01.ogf",
+      "size": 142030
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/washer_02.ogf",
+      "size": 81437
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/household/washer_03.ogf",
+      "size": 42585
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/antena_01.ogf",
+      "size": 30126
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/big_generator_1.ogf",
+      "size": 122547
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/big_generator_pult_1.ogf",
+      "size": 52596
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/big_generator_top_1.ogf",
+      "size": 115875
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/circle.ogf",
+      "size": 170527
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/compressor.ogf",
+      "size": 159601
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/cover_vent_box_5.ogf",
+      "size": 31465
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/cover_vent_box_7.ogf",
+      "size": 23269
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/dummy_rainbow.ogf",
+      "size": 334049
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_01.ogf",
+      "size": 15751
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_02.ogf",
+      "size": 21199
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_03.ogf",
+      "size": 8507
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_04.ogf",
+      "size": 15943
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_05.ogf",
+      "size": 24391
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_06.ogf",
+      "size": 14237
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_07.ogf",
+      "size": 11763
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_08.ogf",
+      "size": 21547
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_09.ogf",
+      "size": 44991
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_10.ogf",
+      "size": 33591
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_11.ogf",
+      "size": 41607
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_box_12.ogf",
+      "size": 106447
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_shitok.ogf",
+      "size": 22259
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_shkaf_01.ogf",
+      "size": 11558
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_shkaf_02.ogf",
+      "size": 43746
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_shkaf_03.ogf",
+      "size": 46259
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_shkaf_04.ogf",
+      "size": 55883
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/el_shkaf_05.ogf",
+      "size": 60816
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/fire_plug_1.ogf",
+      "size": 74370
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/fire_plug_2.ogf",
+      "size": 39596
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/fire_plug_3.ogf",
+      "size": 102281
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/katushka_01.ogf",
+      "size": 21264
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/katushka_01_empty.ogf",
+      "size": 16676
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/katushka_01_high_res.ogf",
+      "size": 57792
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/kotelna.ogf",
+      "size": 414664
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/pechka.ogf",
+      "size": 286092
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/pipe_01.ogf",
+      "size": 29903
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/pipe_02.ogf",
+      "size": 29545
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/pipe_03.ogf",
+      "size": 20366
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/pipe_04.ogf",
+      "size": 13542
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/pipe_05.ogf",
+      "size": 13542
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/psiradar_01.ogf",
+      "size": 652294
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/railroad_zapravka.ogf",
+      "size": 140869
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/semafor01.ogf",
+      "size": 65075
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/semafor01a.ogf",
+      "size": 58527
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/semafor02.ogf",
+      "size": 38631
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/semafor_1.ogf",
+      "size": 52517
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/semafor_2.ogf",
+      "size": 51323
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/semafor_3.ogf",
+      "size": 45751
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/semafor_mechanic.ogf",
+      "size": 86530
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/semafor_small_1.ogf",
+      "size": 116069
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/strelka.ogf",
+      "size": 42015
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/technica_el_shkaf_01.ogf",
+      "size": 45402
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/transformator_1.ogf",
+      "size": 580807
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/transformator_2.ogf",
+      "size": 591403
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/transformator_3.ogf",
+      "size": 572075
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/truba_beton_02.ogf",
+      "size": 38123
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/truba_beton_03.ogf",
+      "size": 33899
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/truba_metall_01.ogf",
+      "size": 105617
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/truba_metall_01_vertex.ogf",
+      "size": 23606
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/truba_metall_02.ogf",
+      "size": 82793
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/truba_metall_02_vertex.ogf",
+      "size": 105617
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/truba_ugol_01.ogf",
+      "size": 33844
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/truba_ugol_03.ogf",
+      "size": 61948
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/truba_uzel.ogf",
+      "size": 78314
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/vent_block_01.ogf",
+      "size": 61926
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/vent_stack.ogf",
+      "size": 27671
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/ventilacija_1_object.ogf",
+      "size": 182842
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/ventilacija_2_object.ogf",
+      "size": 221602
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/ventilacija_3_object.ogf",
+      "size": 296830
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/ventilacija_4_object.ogf",
+      "size": 55554
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/industrial/zapravka.ogf",
+      "size": 59456
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_auto.ogf",
+      "size": 123802
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_basketball.ogf",
+      "size": 57082
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_elephant.ogf",
+      "size": 85753
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_girafe.ogf",
+      "size": 87066
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_gorka.ogf",
+      "size": 127975
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_gorka_2.ogf",
+      "size": 50113
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_karusel.ogf",
+      "size": 175208
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_lestnica.ogf",
+      "size": 17940
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_pesochnica.ogf",
+      "size": 48643
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_petuch.ogf",
+      "size": 100992
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_rukochod.ogf",
+      "size": 28940
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_rukohod.ogf",
+      "size": 41360
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_stenka.ogf",
+      "size": 45686
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/kids/kinder_item_wire.ogf",
+      "size": 105288
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/beach_bed_1.ogf",
+      "size": 12073
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/beach_bed_2.ogf",
+      "size": 27205
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/beach_bed_3.ogf",
+      "size": 24013
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/beach_cabin_1.ogf",
+      "size": 21820
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/beach_cabin_2.ogf",
+      "size": 39232
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/beach_cabin_3.ogf",
+      "size": 45832
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/beach_umbrella_1.ogf",
+      "size": 75470
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/beach_umbrella_2.ogf",
+      "size": 75998
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/beach_zont_1.ogf",
+      "size": 10579
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/beach_zont_2.ogf",
+      "size": 10725
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/beach_zont_3.ogf",
+      "size": 27929
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/billiard.ogf",
+      "size": 61948
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/kalyan.ogf",
+      "size": 47805
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/nardi.ogf",
+      "size": 47175
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/piano.ogf",
+      "size": 72408
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/leisure/piano_brocken.ogf",
+      "size": 103860
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/barocamera.ogf",
+      "size": 199780
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/med_women_chair.ogf",
+      "size": 100176
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_armchair_doctor.ogf",
+      "size": 24107
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_armchair_one.ogf",
+      "size": 23939
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_armchair_two.ogf",
+      "size": 25943
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_barokamera_1.ogf",
+      "size": 92712
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_barokamera_2.ogf",
+      "size": 87504
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_barokamera_3.ogf",
+      "size": 100980
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_bed.ogf",
+      "size": 56118
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_bed_small.ogf",
+      "size": 26249
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_lamp_big_1.ogf",
+      "size": 68591
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_lamp_big_2.ogf",
+      "size": 22704
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_lamp_big_3.ogf",
+      "size": 17012
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_lamp_big_4.ogf",
+      "size": 38708
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_lamp_top.ogf",
+      "size": 56930
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_shell_1.ogf",
+      "size": 33420
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_shell_2.ogf",
+      "size": 35796
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_shell_3.ogf",
+      "size": 39228
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/medical/medical_tul_1.ogf",
+      "size": 39535
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/barikada_01.ogf",
+      "size": 414851
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/beton_ograda.ogf",
+      "size": 3464
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/blockpost_1.ogf",
+      "size": 323596
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/blockpost_2.ogf",
+      "size": 196288
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/blockpost_3.ogf",
+      "size": 182896
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/blockpost_4.ogf",
+      "size": 189904
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/blockpost_bar_open_2.ogf",
+      "size": 30467
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/blockpost_bar_open_3.ogf",
+      "size": 19185
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/blockpost_bar_open_4.ogf",
+      "size": 28075
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/bronik_nebo_1.ogf",
+      "size": 44369
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/bronik_nebo_2.ogf",
+      "size": 40733
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/cover_barikada_1.ogf",
+      "size": 19137
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/cover_barikada_3.ogf",
+      "size": 18878
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/cover_barikada_3a.ogf",
+      "size": 22917
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/cover_barikada_5.ogf",
+      "size": 191660
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/cover_barikada_5a.ogf",
+      "size": 30784
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/cover_metal_shield_3.ogf",
+      "size": 23566
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/cover_metal_shield_3a.ogf",
+      "size": 28160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/cover_metal_shield_3b.ogf",
+      "size": 18471
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/cover_metal_shield_5.ogf",
+      "size": 35540
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/cover_metal_shield_5a.ogf",
+      "size": 38000
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/cover_metal_shield_9.ogf",
+      "size": 59828
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/glove_nebo_2.ogf",
+      "size": 18137
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/gun_nebo_2.ogf",
+      "size": 12353
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/knife_nebo_1.ogf",
+      "size": 15065
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/l_boot_nebo1.ogf",
+      "size": 14465
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/l_boot_nebo_2.ogf",
+      "size": 13457
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/nakolenik_nebo1.ogf",
+      "size": 12221
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/naplech_nebo1.ogf",
+      "size": 12461
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_01_occ.ogf",
+      "size": 2163
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_02.ogf",
+      "size": 37637
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_03.ogf",
+      "size": 37529
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_04.ogf",
+      "size": 114608
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_04_occ.ogf",
+      "size": 7462
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_05.ogf",
+      "size": 232360
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_05_occ.ogf",
+      "size": 2163
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_06.ogf",
+      "size": 188712
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_07.ogf",
+      "size": 44870
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_07_occ.ogf",
+      "size": 2163
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_08.ogf",
+      "size": 36764
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_08_occ.ogf",
+      "size": 2163
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_09.ogf",
+      "size": 157492
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_09_occ.ogf",
+      "size": 2163
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_10.ogf",
+      "size": 115640
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_11.ogf",
+      "size": 89408
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_12.ogf",
+      "size": 84336
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_13.ogf",
+      "size": 225359
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_14.ogf",
+      "size": 21462
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_15.ogf",
+      "size": 13350
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_15a.ogf",
+      "size": 14841
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_16.ogf",
+      "size": 46027
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_16a.ogf",
+      "size": 39883
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_17.ogf",
+      "size": 40479
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_army_base_tent_small.ogf",
+      "size": 112964
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/prop_palatka.ogf",
+      "size": 140320
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/r_boot_nebo_2.ogf",
+      "size": 14213
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/military/slem_nebo_2.ogf",
+      "size": 30065
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/misc/notes_photo_2.ogf",
+      "size": 5698
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/misc/tomb_1.ogf",
+      "size": 30273
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/misc/tomb_2.ogf",
+      "size": 60561
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/misc/tomb_3.ogf",
+      "size": 45011
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/misc/tomb_4.ogf",
+      "size": 4008
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/misc/tomb_5.ogf",
+      "size": 12640
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/misc/tomb_6.ogf",
+      "size": 20669
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/misc/weapons_schit.ogf",
+      "size": 32950
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/misc/weapons_schit_02.ogf",
+      "size": 52767
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_1.ogf",
+      "size": 11967
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_10.ogf",
+      "size": 75225
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_10a.ogf",
+      "size": 52623
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_1a.ogf",
+      "size": 11967
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_2.ogf",
+      "size": 13785
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_3.ogf",
+      "size": 11289
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_4.ogf",
+      "size": 25497
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_5.ogf",
+      "size": 12645
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_5a.ogf",
+      "size": 48177
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_5b.ogf",
+      "size": 60825
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_6.ogf",
+      "size": 29547
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_7.ogf",
+      "size": 14865
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_7a.ogf",
+      "size": 26469
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_8.ogf",
+      "size": 18681
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_stone_9.ogf",
+      "size": 31149
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_tree_1.ogf",
+      "size": 27653
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_tree_2.ogf",
+      "size": 19673
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_tree_3.ogf",
+      "size": 37534
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_tree_3a.ogf",
+      "size": 26826
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_tree_4.ogf",
+      "size": 22422
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_tree_7.ogf",
+      "size": 39244
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/cover_tree_8.ogf",
+      "size": 30973
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/woods_1.ogf",
+      "size": 42161
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/woods_2.ogf",
+      "size": 47165
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/woods_3.ogf",
+      "size": 23185
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/woods_4.ogf",
+      "size": 31561
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/nature/woods_6.ogf",
+      "size": 47329
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/prop_map_01.ogf",
+      "size": 44110
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/prop_map_02.ogf",
+      "size": 4989
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/prop_map_03.ogf",
+      "size": 20160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_4ernobil.ogf",
+      "size": 5112
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_50years.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_60.ogf",
+      "size": 5232
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_agit_1.ogf",
+      "size": 1913
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_agit_2.ogf",
+      "size": 1913
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_agit_3.ogf",
+      "size": 2033
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_agit_4.ogf",
+      "size": 1913
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_ashot.ogf",
+      "size": 2294
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_bariga.ogf",
+      "size": 2169
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_blockpost.ogf",
+      "size": 9181
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_boss.ogf",
+      "size": 2169
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_c.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_danger.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_danger_avto.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_danger_elect.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_dispetch.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_dispetch_1.ogf",
+      "size": 3696
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_documents.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_gaz_nd.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_gaz_vd.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_havchik.ogf",
+      "size": 2169
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_hospital_plakat_1.ogf",
+      "size": 2163
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_hospital_plakat_2.ogf",
+      "size": 2163
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_hospital_spravka.ogf",
+      "size": 1575
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_hospital_table_kardio.ogf",
+      "size": 6303
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_hospital_temperature.ogf",
+      "size": 1959
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_indoor_arrow.ogf",
+      "size": 3699
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_indoor_cafe.ogf",
+      "size": 3699
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_jd.ogf",
+      "size": 4848
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_jek.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_jupiter_plan.ogf",
+      "size": 2158
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_kb.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_klapan.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_komendant.ogf",
+      "size": 2294
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_lift.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_lim_kalendar.ogf",
+      "size": 2690
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_lim_plakat.ogf",
+      "size": 2030
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_lim_road.ogf",
+      "size": 12337
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_lim_zapovednik.ogf",
+      "size": 20003
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_magistral.ogf",
+      "size": 2160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_marshrunka.ogf",
+      "size": 5232
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_n19.ogf",
+      "size": 4956
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_noname.ogf",
+      "size": 3696
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_pg.ogf",
+      "size": 4956
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_prip_children.ogf",
+      "size": 2931
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_prip_dnarod1.ogf",
+      "size": 4959
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_prip_kindergarden.ogf",
+      "size": 2163
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_prip_post.ogf",
+      "size": 2163
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_prip_pr_lenina.ogf",
+      "size": 1443
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_prip_pripyat.ogf",
+      "size": 3699
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_radiation.ogf",
+      "size": 11432
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_raspred.ogf",
+      "size": 3696
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_remstroybaza.ogf",
+      "size": 2163
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_stolb.ogf",
+      "size": 7347
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_stop.ogf",
+      "size": 11579
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_tehservis.ogf",
+      "size": 2163
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/signs/sign_zapravka.ogf",
+      "size": 5232
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/box_food.ogf",
+      "size": 23965
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/container_4x4_green.ogf",
+      "size": 39783
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/container_4x4_red.ogf",
+      "size": 40839
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_1.ogf",
+      "size": 113807
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_10.ogf",
+      "size": 32540
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_10a.ogf",
+      "size": 162690
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_10b.ogf",
+      "size": 57160
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_1a.ogf",
+      "size": 25326
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_2.ogf",
+      "size": 106620
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_2a.ogf",
+      "size": 25791
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_3.ogf",
+      "size": 45531
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_5.ogf",
+      "size": 131474
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_5a.ogf",
+      "size": 90228
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_5b.ogf",
+      "size": 253706
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_5c.ogf",
+      "size": 22053
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_6.ogf",
+      "size": 60180
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_6a.ogf",
+      "size": 75970
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_7.ogf",
+      "size": 155858
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_7a.ogf",
+      "size": 42710
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_9.ogf",
+      "size": 30972
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_9a.ogf",
+      "size": 30975
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_9b.ogf",
+      "size": 54987
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/cover_wood_box_9c.ogf",
+      "size": 49034
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/konteyner_big_01.ogf",
+      "size": 14875
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/konteyner_big_crush.ogf",
+      "size": 16585
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/konteyner_big_open.ogf",
+      "size": 28459
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/konteyner_small_01.ogf",
+      "size": 12066
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/konteyner_small_03.ogf",
+      "size": 34139
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/konteyner_small_04.ogf",
+      "size": 38885
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/konteyner_small_05.ogf",
+      "size": 37263
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/konteyner_small_crush.ogf",
+      "size": 16956
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/wood_box.ogf",
+      "size": 38455
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/wood_box_m.ogf",
+      "size": 226327
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/wooden_tara_1.ogf",
+      "size": 33678
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/wooden_tara_2.ogf",
+      "size": 30894
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/storage/wooden_tara_3.ogf",
+      "size": 226446
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/bench_1.ogf",
+      "size": 42718
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/bench_1_br1.ogf",
+      "size": 56930
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/bench_1_br2.ogf",
+      "size": 48530
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/besedka.ogf",
+      "size": 159899
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/bortik_1_01.ogf",
+      "size": 34805
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/bortik_1_02.ogf",
+      "size": 33749
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/bortik_1_03.ogf",
+      "size": 27497
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/bortik_2_01.ogf",
+      "size": 14456
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/bortik_2_02.ogf",
+      "size": 15932
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/bortik_2_03.ogf",
+      "size": 16184
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/doska_pocheta.ogf",
+      "size": 119119
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/kiosk_1.ogf",
+      "size": 90777
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/kiosk_2.ogf",
+      "size": 142759
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/klumba_01.ogf",
+      "size": 46446
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/lamppost_small_01.ogf",
+      "size": 13280
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/lamppost_small_01_wall.ogf",
+      "size": 8984
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/lamppost_small_02.ogf",
+      "size": 16225
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/lamppost_small_02_br.ogf",
+      "size": 16921
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/letter_box.ogf",
+      "size": 38070
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/phone_booth_01.ogf",
+      "size": 42317
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/phone_booth_02.ogf",
+      "size": 42317
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/phone_booth_03.ogf",
+      "size": 45485
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/phone_booth_04.ogf",
+      "size": 26005
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/prop_skamya_01.ogf",
+      "size": 14369
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/prop_skamya_02.ogf",
+      "size": 17743
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/sodavoda.ogf",
+      "size": 19305
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/statue_bear.ogf",
+      "size": 51555
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/statue_prometey.ogf",
+      "size": 216983
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/stolbik.ogf",
+      "size": 2166
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/sushilka_1.ogf",
+      "size": 14704
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/sushilka_2.ogf",
+      "size": 6886
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/sushilka_3.ogf",
+      "size": 6886
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/table_of_faces_1.ogf",
+      "size": 37941
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/tv_antena_1.ogf",
+      "size": 22851
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/tv_antena_2.ogf",
+      "size": 38867
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/tv_antena_3.ogf",
+      "size": 23185
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/vine_01.ogf",
+      "size": 4754
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/vine_02.ogf",
+      "size": 5601
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/vine_03.ogf",
+      "size": 3775
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/vine_04.ogf",
+      "size": 3403
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/vine_05.ogf",
+      "size": 3103
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/street/vine_06.ogf",
+      "size": 2256
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/axe.ogf",
+      "size": 9908
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/bike_whell.ogf",
+      "size": 30004
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/drova_kozli.ogf",
+      "size": 22332
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_1.ogf",
+      "size": 6188
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_10.ogf",
+      "size": 19618
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_11.ogf",
+      "size": 12574
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_12.ogf",
+      "size": 18407
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_13.ogf",
+      "size": 18354
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_2.ogf",
+      "size": 20447
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_3.ogf",
+      "size": 30791
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_4.ogf",
+      "size": 29312
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_5.ogf",
+      "size": 19222
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_6.ogf",
+      "size": 31292
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_7.ogf",
+      "size": 18100
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_8.ogf",
+      "size": 63705
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_uaz_9.ogf",
+      "size": 75335
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_zaz_1.ogf",
+      "size": 20275
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_zaz_10.ogf",
+      "size": 17381
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_zaz_2.ogf",
+      "size": 9823
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_zaz_3.ogf",
+      "size": 19019
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_zaz_4.ogf",
+      "size": 2161
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_zaz_5.ogf",
+      "size": 79489
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_zaz_6.ogf",
+      "size": 22459
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_zaz_7.ogf",
+      "size": 70741
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_zaz_8.ogf",
+      "size": 30511
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/garage_items_zaz_9.ogf",
+      "size": 154465
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/hammer.ogf",
+      "size": 3985
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/kamaz_part_01.ogf",
+      "size": 21537
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/kamaz_wheel.ogf",
+      "size": 27485
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/stanok_tokarniy.ogf",
+      "size": 120924
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/tiski_1.ogf",
+      "size": 68128
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/tools/tros_stena_1.ogf",
+      "size": 133438
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/cover_technika_4.ogf",
+      "size": 33765
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/cover_technika_7.ogf",
+      "size": 135709
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/cover_trash_box_3.ogf",
+      "size": 38573
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/cover_veh_8.ogf",
+      "size": 107932
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/garbage_17.ogf",
+      "size": 31281
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/garbage_19.ogf",
+      "size": 10223
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/garbage_23.ogf",
+      "size": 50842
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/garbage_24.ogf",
+      "size": 12137
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/garbage_25.ogf",
+      "size": 8345
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/garbage_28.ogf",
+      "size": 109933
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/garbage_29.ogf",
+      "size": 50072
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/garbage_36.ogf",
+      "size": 7109
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/garbage_37.ogf",
+      "size": 36381
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/garbage_38.ogf",
+      "size": 38829
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/garbage_39.ogf",
+      "size": 23321
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/nasip_01a.ogf",
+      "size": 7969
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/nasip_01b.ogf",
+      "size": 9432
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/nasip_01c.ogf",
+      "size": 14767
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/nasip_02.ogf",
+      "size": 5825
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/nasip_03.ogf",
+      "size": 9725
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/nasip_04.ogf",
+      "size": 13884
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_box_01.ogf",
+      "size": 36173
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_box_02.ogf",
+      "size": 28436
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_box_03.ogf",
+      "size": 17815
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_box_04.ogf",
+      "size": 15079
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_box_05.ogf",
+      "size": 38434
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_box_06.ogf",
+      "size": 54086
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_box_07.ogf",
+      "size": 19543
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_box_big_1.ogf",
+      "size": 159030
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_box_big_2.ogf",
+      "size": 121449
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_box_big_3.ogf",
+      "size": 79500
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_konteyner_01.ogf",
+      "size": 29265
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_konteyner_01_full.ogf",
+      "size": 30388
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_konteyner_green.ogf",
+      "size": 16629
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_konteyner_green_full.ogf",
+      "size": 37423
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_konteyner_rust.ogf",
+      "size": 48005
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_konteyner_rust_full.ogf",
+      "size": 68931
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_leaves1.ogf",
+      "size": 2634
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_leaves2.ogf",
+      "size": 2182
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_leaves3.ogf",
+      "size": 2777
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_1.ogf",
+      "size": 34997
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_10.ogf",
+      "size": 10817
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_11.ogf",
+      "size": 12835
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_12.ogf",
+      "size": 67065
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_13.ogf",
+      "size": 15473
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_14.ogf",
+      "size": 18353
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_15.ogf",
+      "size": 9119
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_16.ogf",
+      "size": 5605
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_2.ogf",
+      "size": 35765
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_3.ogf",
+      "size": 33161
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_4.ogf",
+      "size": 19445
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_5.ogf",
+      "size": 15287
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_6.ogf",
+      "size": 17729
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_7.ogf",
+      "size": 16541
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_8.ogf",
+      "size": 11237
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_metall_9.ogf",
+      "size": 18821
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_shifer_1.ogf",
+      "size": 4581
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_shifer_2.ogf",
+      "size": 3309
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_shifer_3.ogf",
+      "size": 3945
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_shifer_4.ogf",
+      "size": 4461
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_shifer_5.ogf",
+      "size": 3249
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_shifer_6.ogf",
+      "size": 3567
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_shifer_7.ogf",
+      "size": 3249
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_shifer_8.ogf",
+      "size": 3249
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_shifer_9.ogf",
+      "size": 2673
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_1.ogf",
+      "size": 30527
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_10.ogf",
+      "size": 21383
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_11.ogf",
+      "size": 30527
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_12.ogf",
+      "size": 16007
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_13.ogf",
+      "size": 16007
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_14.ogf",
+      "size": 26999
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_15.ogf",
+      "size": 26999
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_2.ogf",
+      "size": 30527
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_3.ogf",
+      "size": 21383
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_4.ogf",
+      "size": 33215
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_5.ogf",
+      "size": 18695
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_6.ogf",
+      "size": 30527
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_8.ogf",
+      "size": 24611
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/trash/trash_sigareta_9.ogf",
+      "size": 18695
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/avtobus.ogf",
+      "size": 551320
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/benzovoz_gaz.ogf",
+      "size": 450416
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/benzovoz_zil.ogf",
+      "size": 479589
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/bochka_pricep.ogf",
+      "size": 196223
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/buldozer.ogf",
+      "size": 591877
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/ekskavator_niz.ogf",
+      "size": 244925
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/fishers_lodka.ogf",
+      "size": 65463
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/fishers_lodka_02.ogf",
+      "size": 49222
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/fishers_lodka_03.ogf",
+      "size": 60982
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/gaz.ogf",
+      "size": 450538
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/gaz66_01.ogf",
+      "size": 342790
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/gaz66_02.ogf",
+      "size": 346630
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/gazon.ogf",
+      "size": 437211
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/kamaz_kabina.ogf",
+      "size": 169445
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/m_vagon.ogf",
+      "size": 128583
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/m_vagon_c.ogf",
+      "size": 99975
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/molokovoz_01.ogf",
+      "size": 480621
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/moskvich.ogf",
+      "size": 204693
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/moskvich_02.ogf",
+      "size": 204453
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/niva_01.ogf",
+      "size": 301843
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/niva_02.ogf",
+      "size": 229213
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/niva_03.ogf",
+      "size": 184000
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/polevaya_kuhnya.ogf",
+      "size": 338728
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/rls_chp75b.ogf",
+      "size": 392793
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/ship_motor_boat_2.ogf",
+      "size": 138256
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/traktor_1.ogf",
+      "size": 770753
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/traktor_2.ogf",
+      "size": 707021
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/traktor_3.ogf",
+      "size": 168405
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/traktor_4.ogf",
+      "size": 205413
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/uaz_1.ogf",
+      "size": 341866
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/uazik_01.ogf",
+      "size": 560560
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/uazik_01_new.ogf",
+      "size": 562888
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/uazik_02.ogf",
+      "size": 547444
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/uazik_02_new.ogf",
+      "size": 549634
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/vagon_work_4.ogf",
+      "size": 322143
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_01_blue_brake.ogf",
+      "size": 95850
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_01_blue_empty.ogf",
+      "size": 94830
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_01_blue_full.ogf",
+      "size": 97047
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_01_rust_brake.ogf",
+      "size": 95850
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_01_rust_empty.ogf",
+      "size": 94830
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_01_rust_full.ogf",
+      "size": 97047
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_01_white_brake.ogf",
+      "size": 95850
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_01_white_empty.ogf",
+      "size": 94830
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_01_white_full.ogf",
+      "size": 97049
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_02_blue_brake.ogf",
+      "size": 93870
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_02_blue_empty.ogf",
+      "size": 92934
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_02_blue_full.ogf",
+      "size": 95439
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_02_rust_brake.ogf",
+      "size": 93870
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_02_rust_empty.ogf",
+      "size": 92934
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_02_rust_full.ogf",
+      "size": 95439
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_02_white_brake.ogf",
+      "size": 93870
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_02_white_empty.ogf",
+      "size": 92934
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_02_white_full.ogf",
+      "size": 95441
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_03_blue_brake.ogf",
+      "size": 105534
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_03_blue_empty.ogf",
+      "size": 104310
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_03_blue_full.ogf",
+      "size": 106527
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_03_rust_brake.ogf",
+      "size": 105534
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_03_rust_empty.ogf",
+      "size": 104310
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_03_rust_full.ogf",
+      "size": 106527
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_03_white_brake.ogf",
+      "size": 105054
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_03_white_empty.ogf",
+      "size": 104310
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/veh_lorry_03_white_full.ogf",
+      "size": 106529
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/voz_br.ogf",
+      "size": 157223
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/voz_drova.ogf",
+      "size": 195150
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/voz_fire.ogf",
+      "size": 138370
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/voz_rare.ogf",
+      "size": 148965
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/zaz968_1.ogf",
+      "size": 396429
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/zaz968_2.ogf",
+      "size": 419145
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/zil_130_3.ogf",
+      "size": 189211
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/zilok_1.ogf",
+      "size": 504767
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/zilok_2.ogf",
+      "size": 503747
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/lvl/vehicles/zilok_4.ogf",
+      "size": 465239
+    },
+    {
+      "path": "gamedata/meshes/gwd_base_building/stash_box.ogf",
+      "size": 15006
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building.script",
+      "size": 13873
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_decor_ext.script",
+      "size": 24992
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_highlight.script",
+      "size": 11448
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_items.script",
+      "size": 17342
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_main.script",
+      "size": 12896
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_mode.script",
+      "size": 90783
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_panel.script",
+      "size": 5051
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_probe.script",
+      "size": 13038
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_quest.script",
+      "size": 24096
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_registry.script",
+      "size": 21637
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_rename.script",
+      "size": 6286
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_se.script",
+      "size": 2136
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_smarts.script",
+      "size": 55817
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_smarts_jobs.script",
+      "size": 12078
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_smarts_mode.script",
+      "size": 78917
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_spawner.script",
+      "size": 2889
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_store.script",
+      "size": 16427
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_streamer.script",
+      "size": 38490
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_ui.script",
+      "size": 13293
+    },
+    {
+      "path": "gamedata/scripts/gwd_base_building_vendor.script",
+      "size": 21091
+    }
+  ],
+  "id": "gwd_base_building",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}
