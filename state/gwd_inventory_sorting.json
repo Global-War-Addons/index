@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "script",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -34,6 +35,7 @@
     ]
   },
   "catalog_checked": "ab3f1facae8e7d190780833541494bda97235583:dde88b34",
+  "history": "history/gwd_inventory_sorting.af59b38e.json",
   "id": "gwd_inventory_sorting",
   "repo": "Global-War-Addons/gwd_inventory_sorting",
   "repo_id": 1502517823,
@@ -71,12 +73,13 @@
       "merge_files": 0,
       "notes": "**Сортировка инвентаря**\n\nФильтруйте вещи в рюкзаке, при торговле и обыске. Сортируйте по типу, весу, цене или названию, отмечайте избранное и хлам.\n\n**Inventory Sorting**\n\nFilter your backpack, trade and loot lists by category. Sort by type, weight, price or name and mark items as favourites or junk.\n\nGlobal-War-Dev · `gwd_inventory_sorting-1.0.0.zip`\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-18T20:35:55Z",
       "release_id": 488438146,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 1542566
     }

@@ -1,0 +1,31 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_inventory_sorting-1.0.0.zip",
+        "sha256": "dc11c68c83ada73a3f172bf187333105109cd4880dedb19cc9ded35a0d94e762",
+        "size": 382342
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-18",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "**Сортировка инвентаря**\n\nФильтруйте вещи в рюкзаке, при торговле и обыске. Сортируйте по типу, весу, цене или названию, отмечайте избранное и хлам.\n\n**Inventory Sorting**\n\nFilter your backpack, trade and loot lists by category. Sort by type, weight, price or name and mark items as favourites or junk.\n\nGlobal-War-Dev · `gwd_inventory_sorting-1.0.0.zip`\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 1542566,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
