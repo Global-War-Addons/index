@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "ui",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -37,6 +38,7 @@
     ]
   },
   "catalog_checked": "354ea764689b77b476787699909ce56a59d841f6:dde88b34",
+  "history": "history/gwd_menu_village.ae3fe465.json",
   "id": "gwd_menu_village",
   "repo": "Global-War-Addons/gwd_menu_village",
   "repo_id": 1502466507,
@@ -74,12 +76,13 @@
       "merge_files": 0,
       "notes": "Меню «Деревня новичков» — анимированное главное меню для Global War\n\nНовички на Кордоне слушают гитариста у костра. В бочке горит огонь, над поленьями поднимаются дым и искры. При выборе команды подсвечивается деревянный указатель.\n\nВ разделе «Опции → Оформление → Главное меню» выберите «Деревня новичков» и нажмите «Применить».\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-19T08:56:12Z",
       "release_id": 488372883,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 16163929
     }
