@@ -1,0 +1,91 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_menu_fox"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Menu — Fox in the Zone",
+      "ru": "Меню «Лисичка в Зоне»"
+    },
+    "rev": "c3f65f255675b97141108392bf6341bf7388a8e7",
+    "screenshots": [
+      "screenshots/01-amber.jpg",
+      "screenshots/02-patrol.jpg",
+      "screenshots/03-snow.jpg",
+      "screenshots/04-fire.jpg",
+      "screenshots/05-radio.jpg",
+      "screenshots/06-road.jpg"
+    ],
+    "summary": {
+      "": "Six animated main menus featuring a fox scout. Choose your favorite scene in Appearance.",
+      "ru": "Шесть анимированных тем главного меню с лисичкой. Выберите любимый сюжет в настройках оформления."
+    },
+    "tags": [
+      "ui",
+      "menu"
+    ]
+  },
+  "catalog_checked": "c3f65f255675b97141108392bf6341bf7388a8e7:dde88b34",
+  "id": "gwd_menu_fox",
+  "repo": "Global-War-Addons/gwd_menu_fox",
+  "repo_id": 1503088739,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 905354304,
+          "name": "gwd_menu_fox-1.0.0.zip",
+          "sha256": "498dd9c80cc6468cc44e91681d8ec58346a7f3443bc8775187d4b2a5e7bb077e",
+          "size": 31622682,
+          "updated_at": "2026-12-19T09:47:54Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-19T09:52:16Z",
+      "date": "2026-12-19",
+      "files": "files/gwd_menu_fox/1.0.0.json",
+      "game": "",
+      "issue": 30,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Меню «Лисичка в Зоне» — шесть анимированных тем главного меню для Global War\n\nВыберите тему в разделе «Опции → Оформление → Главное меню» и нажмите «Применить». Для отображения всех шести тем нужна версия игры с поддержкой нескольких вариантов одного слота.\n\n",
+      "pre": false,
+      "release_id": 488961888,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 89269618
+    }
+  }
+}

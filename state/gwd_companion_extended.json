@@ -43,12 +43,6 @@
   "catalog_checked": "675beb3ada4b941051437d80c1aa009aac977e8a:dde88b34",
   "history": "history/gwd_companion_extended.8e118e53.json",
   "id": "gwd_companion_extended",
-  "old_history": [
-    {
-      "file": "history/gwd_companion_extended.a98227a3.json",
-      "replaced_at": "2026-12-05T09:39:49Z"
-    }
-  ],
   "repo": "Global-War-Addons/gwd_companion_extended",
   "repo_id": 1478547965,
   "schema": 1,
