@@ -1,0 +1,31 @@
+[
+  {
+    "api": "",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_pda_map_autumn-1.0.0.zip",
+        "sha256": "c1679acd688fe6ec3404c6fd2f42f59b94a3407cddeac7d1d52942b5a38a823d",
+        "size": 284135100
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-20",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Initial release of the autumn PDA map\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 461379854,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
