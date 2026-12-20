@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "ui",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -37,6 +38,7 @@
     ]
   },
   "catalog_checked": "4ee8855857ea3d0b7f8246d8365ff7d0cb244478:dde88b34",
+  "history": "history/gwd_pda_map_summer.fe6ef0af.json",
   "id": "gwd_pda_map_summer",
   "repo": "Global-War-Addons/gwd_pda_map_summer",
   "repo_id": 1504852808,
@@ -74,12 +76,13 @@
       "merge_files": 0,
       "notes": "Initial release of the summer PDA map\n\n",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-20T21:55:08Z",
       "release_id": 490430575,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 461379853
     }

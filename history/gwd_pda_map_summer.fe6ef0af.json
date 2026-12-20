@@ -1,0 +1,31 @@
+[
+  {
+    "api": "",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_pda_map_summer-1.0.0.zip",
+        "sha256": "cbd6c11a8261db755a7fcc4a48593e8c9550e8d0c98100df1aa9760c916ba495",
+        "size": 284867530
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-20",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Initial release of the summer PDA map\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 461379853,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]
