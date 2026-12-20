@@ -1,0 +1,87 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "custom",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_pda_map_autumn"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "PDA Map — Late Autumn",
+      "ru": "Карта ПДА «Поздняя осень»"
+    },
+    "rev": "cf81be125e3b23e45d9230430dd99c5149b4d073",
+    "screenshots": [
+      "screenshots/01_chornobyl.jpg",
+      "screenshots/02_bar_rostok.jpg",
+      "screenshots/03_marshes.jpg"
+    ],
+    "summary": {
+      "": "Copper foliage, damp earth and slate-blue water on the PDA map. Includes a 4096×8192 background and 25 surface maps.",
+      "ru": "Медная листва, влажная земля и холодная синяя вода на карте ПДА. В комплекте фон 4096×8192 и 25 карт наземных локаций."
+    },
+    "tags": [
+      "ui"
+    ]
+  },
+  "catalog_checked": "cf81be125e3b23e45d9230430dd99c5149b4d073:dde88b34",
+  "id": "gwd_pda_map_autumn",
+  "repo": "Global-War-Addons/gwd_pda_map_autumn",
+  "repo_id": 1504852807,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 912670057,
+          "name": "gwd_pda_map_autumn-1.0.0.zip",
+          "sha256": "c1679acd688fe6ec3404c6fd2f42f59b94a3407cddeac7d1d52942b5a38a823d",
+          "size": 284135100,
+          "updated_at": "2026-12-20T21:41:15Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-20T21:45:59Z",
+      "date": "2026-12-20",
+      "files": "files/gwd_pda_map_autumn/1.0.0.json",
+      "game": "",
+      "issue": 31,
+      "manifest": {
+        "api": "",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Initial release of the autumn PDA map\n\n",
+      "pre": false,
+      "release_id": 490430651,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 461379854
+    }
+  }
+}

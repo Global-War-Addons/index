@@ -1,0 +1,124 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 1130
+    },
+    {
+      "path": "README.md",
+      "size": 1835
+    },
+    {
+      "path": "addon.ltx",
+      "size": 81
+    },
+    {
+      "path": "gamedata/textures/map/map_agroprom.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_bar.dds",
+      "size": 8388736
+    },
+    {
+      "path": "gamedata/textures/map/map_cop_pripyat.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_darkscape.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_darkvalley.dds",
+      "size": 8388736
+    },
+    {
+      "path": "gamedata/textures/map/map_deadcity.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_escape.dds",
+      "size": 8388736
+    },
+    {
+      "path": "gamedata/textures/map/map_garbage.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_generators.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_hospital.dds",
+      "size": 8388736
+    },
+    {
+      "path": "gamedata/textures/map/map_jupiter.dds",
+      "size": 4194452
+    },
+    {
+      "path": "gamedata/textures/map/map_limansk.dds",
+      "size": 8388736
+    },
+    {
+      "path": "gamedata/textures/map/map_marsh.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_military.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_pole.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_predban.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_radar.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_red_forest.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_rostok.dds",
+      "size": 8388736
+    },
+    {
+      "path": "gamedata/textures/map/map_soc_pripyat.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_stancia.dds",
+      "size": 8388736
+    },
+    {
+      "path": "gamedata/textures/map/map_stancia_2.dds",
+      "size": 8388736
+    },
+    {
+      "path": "gamedata/textures/map/map_trucks_cemetery.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_yantar.dds",
+      "size": 16777344
+    },
+    {
+      "path": "gamedata/textures/map/map_zaton.dds",
+      "size": 4194452
+    },
+    {
+      "path": "gamedata/textures/ui/ui_global_map.dds",
+      "size": 134217856
+    }
+  ],
+  "id": "gwd_pda_map_autumn",
+  "schema": 1,
+  "tag": "v1.0.0",
+  "version": "1.0.0"
+}

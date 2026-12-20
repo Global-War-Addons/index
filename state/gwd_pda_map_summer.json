@@ -1,0 +1,87 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "custom",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_pda_map_summer"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "PDA Map — Late Summer",
+      "ru": "Карта ПДА «Конец лета»"
+    },
+    "rev": "4ee8855857ea3d0b7f8246d8365ff7d0cb244478",
+    "screenshots": [
+      "screenshots/01_chornobyl.jpg",
+      "screenshots/02_bar_rostok.jpg",
+      "screenshots/03_marshes.jpg"
+    ],
+    "summary": {
+      "": "Dark pine forests, sun-bleached fields and green water on the PDA map. Includes a 4096×8192 background and 25 surface maps.",
+      "ru": "Тёмные сосновые леса, выгоревшие поля и зелёная вода на карте ПДА. В комплекте фон 4096×8192 и 25 карт наземных локаций."
+    },
+    "tags": [
+      "ui"
+    ]
+  },
+  "catalog_checked": "4ee8855857ea3d0b7f8246d8365ff7d0cb244478:dde88b34",
+  "id": "gwd_pda_map_summer",
+  "repo": "Global-War-Addons/gwd_pda_map_summer",
+  "repo_id": 1504852808,
+  "schema": 1,
+  "versions": {
+    "1.0.0": {
+      "assets": [
+        {
+          "id": 912670055,
+          "name": "gwd_pda_map_summer-1.0.0.zip",
+          "sha256": "cbd6c11a8261db755a7fcc4a48593e8c9550e8d0c98100df1aa9760c916ba495",
+          "size": 284867530,
+          "updated_at": "2026-12-20T21:41:14Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-20T21:45:59Z",
+      "date": "2026-12-20",
+      "files": "files/gwd_pda_map_summer/1.0.0.json",
+      "game": "",
+      "issue": 32,
+      "manifest": {
+        "api": "",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Initial release of the summer PDA map\n\n",
+      "pre": false,
+      "release_id": 490430575,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v1.0.0",
+      "unpacked_size": 461379853
+    }
+  }
+}
