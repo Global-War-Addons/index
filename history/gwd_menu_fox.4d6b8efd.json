@@ -1,0 +1,60 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_menu_fox-1.1.0.zip",
+        "sha256": "65825741e2ecbc48d2745c14218666e610795f17b88b6cce5ac8f04172bcf25e",
+        "size": 32458573
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-20",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Добавлен загрузочный экран в стиле главного меню.\n\nВ разделе «Опции → Оформление» выберите аддон в пунктах «Главное меню» и «Экран загрузки». Загрузочный экран требует сборку Global War с поддержкой gw_loading_screen.xml.\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 90595380,
+    "tag": "v1.1.0",
+    "v": "1.1.0",
+    "yanked": false
+  },
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_menu_fox-1.0.0.zip",
+        "sha256": "498dd9c80cc6468cc44e91681d8ec58346a7f3443bc8775187d4b2a5e7bb077e",
+        "size": 31622682
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-19",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Меню «Лисичка в Зоне» — шесть анимированных тем главного меню для Global War\n\nВыберите тему в разделе «Опции → Оформление → Главное меню» и нажмите «Применить». Для отображения всех шести тем нужна версия игры с поддержкой нескольких вариантов одного слота.\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 89269618,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_main_menu-1.1.0.zip",
+        "sha256": "f4ea668650355ca2445fc5b94bc583232914c461b18106cd664be0de83cf1351",
+        "size": 7473072
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-20",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Добавлен загрузочный экран в стиле главного меню.\n\nВ разделе «Опции → Оформление» выберите аддон в пунктах «Главное меню» и «Экран загрузки». Загрузочный экран требует сборку Global War с поддержкой gw_loading_screen.xml.\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 31209162,
+    "tag": "v1.1.0",
+    "v": "1.1.0",
+    "yanked": false
+  },
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_main_menu-1.0.0.zip",
+        "sha256": "dd2e76cb5a2c4eef288e3c354b87aa5746974271d2b90fdf25400a781df67a44",
+        "size": 6678246
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-17",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Позывной «Искра» — анимированное главное меню для Global War\n\nДве разведчицы на крыше Припяти. Меню слева, закат и коралловая подсветка.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 29891355,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]

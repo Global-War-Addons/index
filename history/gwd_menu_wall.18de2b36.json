@@ -1,0 +1,60 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_menu_wall-1.1.0.zip",
+        "sha256": "95b4d197d0480a1558200d857aaf29ff6b90ec47cddf011f7851c23d064223ad",
+        "size": 7243050
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-20",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Добавлен загрузочный экран в стиле главного меню.\n\nВ разделе «Опции → Оформление» выберите аддон в пунктах «Главное меню» и «Экран загрузки». Загрузочный экран требует сборку Global War с поддержкой gw_loading_screen.xml.\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 18627939,
+    "tag": "v1.1.0",
+    "v": "1.1.0",
+    "yanked": false
+  },
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "gwd_menu_wall-1.0.0.zip",
+        "sha256": "d57d1ea1e23a51d7d91be8fc128e99a07abcfb10bcfa989a703ba1106b1d01a2",
+        "size": 6325476
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-17",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Меню Shadow Of Chernobyl — анимированное главное меню для Global War\n\nКостёр у кирпичной стены ЧАЭС. Справа панель с подвижными металлическими кнопками.\n\nВыберите тему в разделе «Опции → Интерфейс → Оформление → Главное меню» и нажмите «Применить».\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 17330997,
+    "tag": "v1.0.0",
+    "v": "1.0.0",
+    "yanked": false
+  }
+]

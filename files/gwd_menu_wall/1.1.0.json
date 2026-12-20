@@ -1,0 +1,116 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 908
+    },
+    {
+      "path": "README.md",
+      "size": 1546
+    },
+    {
+      "path": "addon.ltx",
+      "size": 373
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_loading_soc.xml",
+      "size": 342
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_menu_wall.xml",
+      "size": 305
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_loading_soc.xml",
+      "size": 384
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_menu_wall.xml",
+      "size": 375
+    },
+    {
+      "path": "gamedata/scripts/gwd_menu_wall_main.script",
+      "size": 275
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_loading_soc/preview.dds",
+      "size": 194528
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_wall_preview.dds",
+      "size": 1555328
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/configs/ui/gw_loading_screen.xml",
+      "size": 1639
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/textures/ui/gwd_loading_soc/bezel.dds",
+      "size": 22592
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/textures/ui/gwd_loading_soc/fill.dds",
+      "size": 512
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/textures/ui/gwd_loading_soc/glow.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/textures/ui/gwd_loading_soc/scene.dds",
+      "size": 1036928
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/textures/ui/gwd_loading_soc/track.dds",
+      "size": 22592
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/mod_system_gwd_menu_wall.ltx",
+      "size": 165
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/eng/st_gwd_menu_wall_screen.xml",
+      "size": 618
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/text/rus/st_gwd_menu_wall_screen.xml",
+      "size": 680
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/gwd_menu_wall.xml",
+      "size": 1857
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_wall.xml",
+      "size": 1151
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_wall_motion.script",
+      "size": 6054
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_wall_view.script",
+      "size": 8067
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_wall/actions.dds",
+      "size": 4512896
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_wall/motion.dds",
+      "size": 4587648
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_wall/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_wall/shade.dds",
+      "size": 360128
+    }
+  ],
+  "id": "gwd_menu_wall",
+  "schema": 1,
+  "tag": "v1.1.0",
+  "version": "1.1.0"
+}

@@ -23,27 +23,34 @@
       "": "Menu — Fox in the Zone",
       "ru": "Меню «Лисичка в Зоне»"
     },
-    "rev": "c3f65f255675b97141108392bf6341bf7388a8e7",
+    "rev": "87ad9b510fc10206013e394dee0ef5aac77a97a1",
     "screenshots": [
       "screenshots/01-amber.jpg",
       "screenshots/02-patrol.jpg",
       "screenshots/03-snow.jpg",
       "screenshots/04-fire.jpg",
       "screenshots/05-radio.jpg",
-      "screenshots/06-road.jpg"
+      "screenshots/06-road.jpg",
+      "screenshots/loading.jpg"
     ],
     "summary": {
-      "": "Six animated main menus featuring a fox scout. Choose your favorite scene in Appearance.",
-      "ru": "Шесть анимированных тем главного меню с лисичкой. Выберите любимый сюжет в настройках оформления."
+      "": "Six animated main menus featuring a fox scout. Choose your favorite scene in Appearance. The fox scout checks her map above the rail yard.",
+      "ru": "Шесть анимированных тем главного меню с лисичкой. Выберите любимый сюжет в настройках оформления. Лисичка сверяется с картой над железнодорожной станцией."
     },
     "tags": [
       "ui",
       "menu"
     ]
   },
-  "catalog_checked": "c3f65f255675b97141108392bf6341bf7388a8e7:dde88b34",
-  "history": "history/gwd_menu_fox.ca7a3e74.json",
+  "catalog_checked": "87ad9b510fc10206013e394dee0ef5aac77a97a1:dde88b34",
+  "history": "history/gwd_menu_fox.4d6b8efd.json",
   "id": "gwd_menu_fox",
+  "old_history": [
+    {
+      "file": "history/gwd_menu_fox.ca7a3e74.json",
+      "replaced_at": "2026-12-20T13:20:26Z"
+    }
+  ],
   "repo": "Global-War-Addons/gwd_menu_fox",
   "repo_id": 1503088739,
   "schema": 1,
@@ -89,6 +96,43 @@
       "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 89269618
+    },
+    "1.1.0": {
+      "assets": [
+        {
+          "id": 910744500,
+          "name": "gwd_menu_fox-1.1.0.zip",
+          "sha256": "65825741e2ecbc48d2745c14218666e610795f17b88b6cce5ac8f04172bcf25e",
+          "size": 32458573,
+          "updated_at": "2026-12-20T13:13:06Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-20T13:20:13Z",
+      "date": "2026-12-20",
+      "files": "files/gwd_menu_fox/1.1.0.json",
+      "game": "",
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Добавлен загрузочный экран в стиле главного меню.\n\nВ разделе «Опции → Оформление» выберите аддон в пунктах «Главное меню» и «Экран загрузки». Загрузочный экран требует сборку Global War с поддержкой gw_loading_screen.xml.\n\n",
+      "pre": false,
+      "release_id": 490037051,
+      "scanner": [],
+      "status": "listed",
+      "tag": "v1.1.0",
+      "unpacked_size": 90595380
     }
   }
 }

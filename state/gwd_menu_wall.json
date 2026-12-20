@@ -23,22 +23,29 @@
       "": "Menu — Shadow Of Chernobyl",
       "ru": "Меню Shadow Of Chernobyl"
     },
-    "rev": "937aff959ecbcc12c174bac195f9f21e92754c76",
+    "rev": "1e8e95794a355ee788ea90d564c5d8b113e576fd",
     "screenshots": [
+      "screenshots/loading.jpg",
       "screenshots/menu.jpg"
     ],
     "summary": {
-      "": "A fire by a brick wall at the power plant. Moving metal buttons on a mechanical panel.",
-      "ru": "Костёр у кирпичной стены ЧАЭС. Справа панель с подвижными металлическими кнопками."
+      "": "A fire by a brick wall at the power plant. Moving metal buttons on a mechanical panel. A view of the power plant from a rain-soaked maintenance shop.",
+      "ru": "Костёр у кирпичной стены ЧАЭС. Справа панель с подвижными металлическими кнопками. Вид на ЧАЭС из промокшего ремонтного цеха."
     },
     "tags": [
       "ui",
       "menu"
     ]
   },
-  "catalog_checked": "937aff959ecbcc12c174bac195f9f21e92754c76:dde88b34",
-  "history": "history/gwd_menu_wall.68152e39.json",
+  "catalog_checked": "1e8e95794a355ee788ea90d564c5d8b113e576fd:dde88b34",
+  "history": "history/gwd_menu_wall.18de2b36.json",
   "id": "gwd_menu_wall",
+  "old_history": [
+    {
+      "file": "history/gwd_menu_wall.68152e39.json",
+      "replaced_at": "2026-12-20T13:20:26Z"
+    }
+  ],
   "repo": "Global-War-Addons/gwd_menu_wall",
   "repo_id": 1500874140,
   "schema": 1,
@@ -84,6 +91,43 @@
       "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 17330997
+    },
+    "1.1.0": {
+      "assets": [
+        {
+          "id": 910744156,
+          "name": "gwd_menu_wall-1.1.0.zip",
+          "sha256": "95b4d197d0480a1558200d857aaf29ff6b90ec47cddf011f7851c23d064223ad",
+          "size": 7243050,
+          "updated_at": "2026-12-20T13:12:58Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-20T13:20:13Z",
+      "date": "2026-12-20",
+      "files": "files/gwd_menu_wall/1.1.0.json",
+      "game": "",
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Добавлен загрузочный экран в стиле главного меню.\n\nВ разделе «Опции → Оформление» выберите аддон в пунктах «Главное меню» и «Экран загрузки». Загрузочный экран требует сборку Global War с поддержкой gw_loading_screen.xml.\n\n",
+      "pre": false,
+      "release_id": 490036954,
+      "scanner": [],
+      "status": "listed",
+      "tag": "v1.1.0",
+      "unpacked_size": 18627939
     }
   }
 }

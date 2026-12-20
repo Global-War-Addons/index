@@ -1,0 +1,288 @@
+{
+  "files": [
+    {
+      "path": "README.EN.md",
+      "size": 1461
+    },
+    {
+      "path": "README.md",
+      "size": 2381
+    },
+    {
+      "path": "addon.ltx",
+      "size": 1080
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_loading_fox.xml",
+      "size": 325
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_gwd_menu_fox.xml",
+      "size": 2810
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_loading_fox.xml",
+      "size": 419
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_gwd_menu_fox.xml",
+      "size": 3316
+    },
+    {
+      "path": "gamedata/scripts/gwd_menu_fox_main.script",
+      "size": 772
+    },
+    {
+      "path": "gamedata/scripts/gwd_menu_fox_view.script",
+      "size": 10895
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_loading_fox/preview.dds",
+      "size": 194528
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_fox/amber.dds",
+      "size": 1555328
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_fox/fire.dds",
+      "size": 1555328
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_fox/patrol.dds",
+      "size": 1555328
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_fox/radio.dds",
+      "size": 1555328
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_fox/road.dds",
+      "size": 1555328
+    },
+    {
+      "path": "gamedata/textures/ui/gwd_menu_fox/snow.dds",
+      "size": 1555328
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/configs/ui/gw_loading_screen.xml",
+      "size": 1630
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/textures/ui/gwd_loading_fox/bezel.dds",
+      "size": 36992
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/textures/ui/gwd_loading_fox/fill.dds",
+      "size": 512
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/textures/ui/gwd_loading_fox/glow.dds",
+      "size": 16512
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/textures/ui/gwd_loading_fox/scene.dds",
+      "size": 1036928
+    },
+    {
+      "path": "slots/ui.loading_screen/gamedata/textures/ui/gwd_loading_fox/track.dds",
+      "size": 36992
+    },
+    {
+      "path": "slots/ui.main_menu.variant.fire/gamedata/configs/mod_system_gwd_menu_fox_fire.ltx",
+      "size": 170
+    },
+    {
+      "path": "slots/ui.main_menu.variant.fire/gamedata/configs/ui/gwd_menu_fox_fire.xml",
+      "size": 1877
+    },
+    {
+      "path": "slots/ui.main_menu.variant.fire/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_fox_fire.xml",
+      "size": 1149
+    },
+    {
+      "path": "slots/ui.main_menu.variant.fire/gamedata/scripts/gwd_menu_fox_fire.script",
+      "size": 9100
+    },
+    {
+      "path": "slots/ui.main_menu.variant.fire/gamedata/textures/ui/gwd_menu_fox_fire/actions.dds",
+      "size": 5614208
+    },
+    {
+      "path": "slots/ui.main_menu.variant.fire/gamedata/textures/ui/gwd_menu_fox_fire/motion.dds",
+      "size": 4456576
+    },
+    {
+      "path": "slots/ui.main_menu.variant.fire/gamedata/textures/ui/gwd_menu_fox_fire/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu.variant.fire/gamedata/textures/ui/gwd_menu_fox_fire/shade.dds",
+      "size": 360128
+    },
+    {
+      "path": "slots/ui.main_menu.variant.patrol/gamedata/configs/mod_system_gwd_menu_fox_patrol.ltx",
+      "size": 169
+    },
+    {
+      "path": "slots/ui.main_menu.variant.patrol/gamedata/configs/ui/gwd_menu_fox_patrol.xml",
+      "size": 1917
+    },
+    {
+      "path": "slots/ui.main_menu.variant.patrol/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_fox_patrol.xml",
+      "size": 1149
+    },
+    {
+      "path": "slots/ui.main_menu.variant.patrol/gamedata/scripts/gwd_menu_fox_patrol.script",
+      "size": 7510
+    },
+    {
+      "path": "slots/ui.main_menu.variant.patrol/gamedata/textures/ui/gwd_menu_fox_patrol/actions.dds",
+      "size": 6614528
+    },
+    {
+      "path": "slots/ui.main_menu.variant.patrol/gamedata/textures/ui/gwd_menu_fox_patrol/motion.dds",
+      "size": 1441920
+    },
+    {
+      "path": "slots/ui.main_menu.variant.patrol/gamedata/textures/ui/gwd_menu_fox_patrol/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu.variant.patrol/gamedata/textures/ui/gwd_menu_fox_patrol/shade.dds",
+      "size": 360128
+    },
+    {
+      "path": "slots/ui.main_menu.variant.radio/gamedata/configs/mod_system_gwd_menu_fox_radio.ltx",
+      "size": 169
+    },
+    {
+      "path": "slots/ui.main_menu.variant.radio/gamedata/configs/ui/gwd_menu_fox_radio.xml",
+      "size": 3056
+    },
+    {
+      "path": "slots/ui.main_menu.variant.radio/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_fox_radio.xml",
+      "size": 1145
+    },
+    {
+      "path": "slots/ui.main_menu.variant.radio/gamedata/scripts/gwd_menu_fox_radio.script",
+      "size": 7203
+    },
+    {
+      "path": "slots/ui.main_menu.variant.radio/gamedata/textures/ui/gwd_menu_fox_radio/actions.dds",
+      "size": 4297472
+    },
+    {
+      "path": "slots/ui.main_menu.variant.radio/gamedata/textures/ui/gwd_menu_fox_radio/motion.dds",
+      "size": 524416
+    },
+    {
+      "path": "slots/ui.main_menu.variant.radio/gamedata/textures/ui/gwd_menu_fox_radio/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu.variant.radio/gamedata/textures/ui/gwd_menu_fox_radio/shade.dds",
+      "size": 360128
+    },
+    {
+      "path": "slots/ui.main_menu.variant.road/gamedata/configs/mod_system_gwd_menu_fox_road.ltx",
+      "size": 158
+    },
+    {
+      "path": "slots/ui.main_menu.variant.road/gamedata/configs/ui/gwd_menu_fox_road.xml",
+      "size": 2019
+    },
+    {
+      "path": "slots/ui.main_menu.variant.road/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_fox_road.xml",
+      "size": 1145
+    },
+    {
+      "path": "slots/ui.main_menu.variant.road/gamedata/scripts/gwd_menu_fox_road.script",
+      "size": 8517
+    },
+    {
+      "path": "slots/ui.main_menu.variant.road/gamedata/textures/ui/gwd_menu_fox_road/actions.dds",
+      "size": 4001216
+    },
+    {
+      "path": "slots/ui.main_menu.variant.road/gamedata/textures/ui/gwd_menu_fox_road/motion.dds",
+      "size": 917632
+    },
+    {
+      "path": "slots/ui.main_menu.variant.road/gamedata/textures/ui/gwd_menu_fox_road/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu.variant.road/gamedata/textures/ui/gwd_menu_fox_road/shade.dds",
+      "size": 360128
+    },
+    {
+      "path": "slots/ui.main_menu.variant.snow/gamedata/configs/mod_system_gwd_menu_fox_snow.ltx",
+      "size": 168
+    },
+    {
+      "path": "slots/ui.main_menu.variant.snow/gamedata/configs/ui/gwd_menu_fox_snow.xml",
+      "size": 1885
+    },
+    {
+      "path": "slots/ui.main_menu.variant.snow/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_fox_snow.xml",
+      "size": 1149
+    },
+    {
+      "path": "slots/ui.main_menu.variant.snow/gamedata/scripts/gwd_menu_fox_snow.script",
+      "size": 7415
+    },
+    {
+      "path": "slots/ui.main_menu.variant.snow/gamedata/textures/ui/gwd_menu_fox_snow/actions.dds",
+      "size": 5446784
+    },
+    {
+      "path": "slots/ui.main_menu.variant.snow/gamedata/textures/ui/gwd_menu_fox_snow/motion.dds",
+      "size": 786560
+    },
+    {
+      "path": "slots/ui.main_menu.variant.snow/gamedata/textures/ui/gwd_menu_fox_snow/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu.variant.snow/gamedata/textures/ui/gwd_menu_fox_snow/shade.dds",
+      "size": 360128
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/mod_system_gwd_menu_fox_amber.ltx",
+      "size": 161
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/gwd_menu_fox_amber.xml",
+      "size": 1910
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/configs/ui/mod_gw_menu_language_gwd_menu_fox_amber.xml",
+      "size": 1145
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/scripts/gwd_menu_fox_amber.script",
+      "size": 6997
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_fox_amber/actions.dds",
+      "size": 5300864
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_fox_amber/motion.dds",
+      "size": 524416
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_fox_amber/scene.dds",
+      "size": 6293536
+    },
+    {
+      "path": "slots/ui.main_menu/gamedata/textures/ui/gwd_menu_fox_amber/shade.dds",
+      "size": 360128
+    }
+  ],
+  "id": "gwd_menu_fox",
+  "schema": 1,
+  "tag": "v1.1.0",
+  "version": "1.1.0"
+}

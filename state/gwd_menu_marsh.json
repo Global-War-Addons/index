@@ -23,22 +23,29 @@
       "": "Menu — Silent Marsh",
       "ru": "Меню Тихая топь"
     },
-    "rev": "389d71533b31bc8a03ef05e9d58ae17a749e9dda",
+    "rev": "f319b71fd9a3a0247f9c38263720039229531115",
     "screenshots": [
+      "screenshots/loading.jpg",
       "screenshots/menu.jpg"
     ],
     "summary": {
-      "": "An abandoned crane, flooded roads and mist over the marsh. A minimal centered menu.",
-      "ru": "Заброшенный кран и затопленные дороги. Туман над болотами и простое меню по центру."
+      "": "An abandoned crane, flooded roads and mist over the marsh. A minimal centered menu. An old ferry landing amid flooded lowlands.",
+      "ru": "Заброшенный кран и затопленные дороги. Туман над болотами и простое меню по центру. Старая паромная пристань среди затопленных низин."
     },
     "tags": [
       "ui",
       "menu"
     ]
   },
-  "catalog_checked": "389d71533b31bc8a03ef05e9d58ae17a749e9dda:dde88b34",
-  "history": "history/gwd_menu_marsh.ba3e4695.json",
+  "catalog_checked": "f319b71fd9a3a0247f9c38263720039229531115:dde88b34",
+  "history": "history/gwd_menu_marsh.28bd932f.json",
   "id": "gwd_menu_marsh",
+  "old_history": [
+    {
+      "file": "history/gwd_menu_marsh.ba3e4695.json",
+      "replaced_at": "2026-12-20T13:20:26Z"
+    }
+  ],
   "repo": "Global-War-Addons/gwd_menu_marsh",
   "repo_id": 1500874534,
   "schema": 1,
@@ -84,6 +91,43 @@
       "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 13442762
+    },
+    "1.1.0": {
+      "assets": [
+        {
+          "id": 910744275,
+          "name": "gwd_menu_marsh-1.1.0.zip",
+          "sha256": "af894133e1143b2098b20022d6700a51a3f2e89d367757613573de64154c204c",
+          "size": 3999649,
+          "updated_at": "2026-12-20T13:13:02Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-20T13:20:13Z",
+      "date": "2026-12-20",
+      "files": "files/gwd_menu_marsh/1.1.0.json",
+      "game": "",
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Добавлен загрузочный экран в стиле главного меню.\n\nВ разделе «Опции → Оформление» выберите аддон в пунктах «Главное меню» и «Экран загрузки». Загрузочный экран требует сборку Global War с поддержкой gw_loading_screen.xml.\n\n",
+      "pre": false,
+      "release_id": 490036987,
+      "scanner": [],
+      "status": "listed",
+      "tag": "v1.1.0",
+      "unpacked_size": 14796184
     }
   }
 }

@@ -23,22 +23,29 @@
       "": "Menu — Call Sign “Spark”",
       "ru": "Меню Позывной «Искра»"
     },
-    "rev": "7cc5fa56d2e2aef2ca26e9598427d798fea24a3f",
+    "rev": "8a589aaad512563e56eeb3ade6c2eca949bc672d",
     "screenshots": [
+      "screenshots/loading.jpg",
       "screenshots/menu.jpg"
     ],
     "summary": {
-      "": "Two scouts above Pripyat at sunset. Left-hand navigation with coral highlights.",
-      "ru": "Две разведчицы на крыше Припяти. Меню слева, закат и коралловая подсветка."
+      "": "Two scouts above Pripyat at sunset. Left-hand navigation with coral highlights. Spark and her partner pass a flickering heat anomaly in Pripyat at night.",
+      "ru": "Две разведчицы на крыше Припяти. Меню слева, закат и коралловая подсветка. Искра и её напарница идут по ночной Припяти мимо «Жарки»."
     },
     "tags": [
       "ui",
       "menu"
     ]
   },
-  "catalog_checked": "7cc5fa56d2e2aef2ca26e9598427d798fea24a3f:dde88b34",
-  "history": "history/gwd_main_menu.2a7242da.json",
+  "catalog_checked": "8a589aaad512563e56eeb3ade6c2eca949bc672d:dde88b34",
+  "history": "history/gwd_main_menu.484be2dd.json",
   "id": "gwd_main_menu",
+  "old_history": [
+    {
+      "file": "history/gwd_main_menu.2a7242da.json",
+      "replaced_at": "2026-12-20T13:20:26Z"
+    }
+  ],
   "repo": "Global-War-Addons/gwd_main_menu",
   "repo_id": 1500872830,
   "schema": 1,
@@ -84,6 +91,43 @@
       "status": "listed",
       "tag": "v1.0.0",
       "unpacked_size": 29891355
+    },
+    "1.1.0": {
+      "assets": [
+        {
+          "id": 910744311,
+          "name": "gwd_main_menu-1.1.0.zip",
+          "sha256": "f4ea668650355ca2445fc5b94bc583232914c461b18106cd664be0de83cf1351",
+          "size": 7473072,
+          "updated_at": "2026-12-20T13:13:02Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-20T13:20:13Z",
+      "date": "2026-12-20",
+      "files": "files/gwd_main_menu/1.1.0.json",
+      "game": "",
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "ui"
+      },
+      "merge_files": 0,
+      "notes": "Добавлен загрузочный экран в стиле главного меню.\n\nВ разделе «Опции → Оформление» выберите аддон в пунктах «Главное меню» и «Экран загрузки». Загрузочный экран требует сборку Global War с поддержкой gw_loading_screen.xml.\n\n",
+      "pre": false,
+      "release_id": 490036998,
+      "scanner": [],
+      "status": "listed",
+      "tag": "v1.1.0",
+      "unpacked_size": 31209162
     }
   }
 }
