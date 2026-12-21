@@ -1,0 +1,41 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/levels_mlr"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "MLR locations",
+      "ru": "Локации MLR"
+    },
+    "rev": "912e7436d1c70fca713d9e05772fc80acda4c3c2",
+    "screenshots": [],
+    "summary": {
+      "": "Replaces the game world with the MLR world: 18 levels, its own all.spawn and simulation",
+      "ru": "Заменяет мир игры на мир MLR: 18 уровней, свой all.spawn и симуляция"
+    },
+    "tags": [
+      "locations"
+    ]
+  },
+  "catalog_checked": "912e7436d1c70fca713d9e05772fc80acda4c3c2:dde88b34",
+  "id": "levels_mlr",
+  "repo": "Global-War-Addons/levels_mlr",
+  "repo_id": 1504904031,
+  "schema": 1,
+  "versions": {}
+}

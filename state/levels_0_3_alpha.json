@@ -1,0 +1,41 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "icon.png",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/levels_0_3_alpha"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Locations 0.3-Alpha",
+      "ru": "Локации 0.3-Alpha"
+    },
+    "rev": "a98965629326a4910b2570341dbdf1fd20b6e66c",
+    "screenshots": [],
+    "summary": {
+      "": "Replaces the game world with the world of 0.3-Alpha: 42 levels, its own all.spawn and simulation",
+      "ru": "Заменяет мир игры на мир 0.3-Alpha: 42 уровня, свой all.spawn и симуляция"
+    },
+    "tags": [
+      "locations"
+    ]
+  },
+  "catalog_checked": "a98965629326a4910b2570341dbdf1fd20b6e66c:dde88b34",
+  "id": "levels_0_3_alpha",
+  "repo": "Global-War-Addons/levels_0_3_alpha",
+  "repo_id": 1504903945,
+  "schema": 1,
+  "versions": {}
+}
