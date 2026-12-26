@@ -63,3 +63,5 @@ jobs:
       - name: Tests of the validator
         if: ${{ hashFiles('tools/validator/tests/*.py') != '' }}
         run: python -m unittest discover -s tools/validator/tests -v
+      - name: Tests of the CI scripts
+        run: python -m unittest discover -s ci -v

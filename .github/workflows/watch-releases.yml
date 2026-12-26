@@ -1,0 +1,55 @@
+# Look for first publications between full polls. GitHub may delay or skip scheduled runs.
+name: watch-releases
+
+on:
+  schedule:
+    - cron: "4-59/5 * * * *"  # offset from the full polls at :07 and :37
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Coalesce ticks while a long build is running.
+concurrency:
+  group: watch-releases
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+    # Read state after the current build has committed. Keep pending builds and approvals in the queue.
+    concurrency:
+      group: build-index
+      queue: max
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      only: ${{ steps.releases.outputs.only }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: refs/heads/${{ github.event.repository.default_branch }}
+          persist-credentials: false
+          sparse-checkout: |
+            ci
+            state
+            tools/validator/gwcat
+      - name: Find new releases of addons awaiting first approval
+        id: releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 ci/watch_releases.py
+
+  dispatch:
+    needs: scan
+    if: ${{ needs.scan.outputs.only != '' }}
+    permissions:
+      actions: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the selected addons
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+          ONLY: ${{ needs.scan.outputs.only }}
+        run: gh workflow run build-index.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH" -f "only=$ONLY"
