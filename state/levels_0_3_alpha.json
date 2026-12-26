@@ -37,5 +37,75 @@
   "repo": "Global-War-Addons/levels_0_3_alpha",
   "repo_id": 1504903945,
   "schema": 1,
-  "versions": {}
+  "versions": {
+    "0.1.0": {
+      "assets": [
+        {
+          "id": 947414871,
+          "name": "levels_0_3_alpha-0.1.0.part1.zip",
+          "sha256": "64b2cb11358b6d16250169490160738a302e68796b34547951782d2e2566164b",
+          "size": 921000825,
+          "updated_at": "2026-12-26T16:27:36Z"
+        },
+        {
+          "id": 947425958,
+          "name": "levels_0_3_alpha-0.1.0.part2.zip",
+          "sha256": "f160a37ad4663756f9f31d758a9987766815e5701eb3572cf4eab0db41adad92",
+          "size": 938248209,
+          "updated_at": "2026-12-26T16:30:04Z"
+        },
+        {
+          "id": 947437656,
+          "name": "levels_0_3_alpha-0.1.0.part3.zip",
+          "sha256": "aabd89951e0e8ccd777b4db7d2e35598ae5a55f3722ac85b108cf1af032a62d2",
+          "size": 867347113,
+          "updated_at": "2026-12-26T16:32:19Z"
+        },
+        {
+          "id": 947448187,
+          "name": "levels_0_3_alpha-0.1.0.part4.zip",
+          "sha256": "72c451d79ac7215ea05037fb47b4e4e195bb567bc528125ed7dc3d308f955023",
+          "size": 919613881,
+          "updated_at": "2026-12-26T16:35:13Z"
+        },
+        {
+          "id": 947461737,
+          "name": "levels_0_3_alpha-0.1.0.part5.zip",
+          "sha256": "2b41cc5dda00b1e4505116ac3ad30311e88f5ccf9dfbb6914bf747a9bbafbd97",
+          "size": 926483462,
+          "updated_at": "2026-12-26T16:37:19Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-26T17:05:36Z",
+      "date": "2026-12-26",
+      "files": "files/levels_0_3_alpha/0.1.0.json",
+      "game": "",
+      "issue": 33,
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 1,
+        "type": "location"
+      },
+      "merge_files": 0,
+      "notes": "",
+      "pre": false,
+      "release_id": 498614282,
+      "review": [
+        "first publication"
+      ],
+      "scanner": [],
+      "status": "pending",
+      "tag": "v0.1.0",
+      "unpacked_size": 10001819146
+    }
+  }
 }
