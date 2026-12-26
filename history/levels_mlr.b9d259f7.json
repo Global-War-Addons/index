@@ -1,0 +1,37 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "levels_mlr-0.1.0.part1.zip",
+        "sha256": "4c8ad97f523b751ddda900daf040f818bc3df4e5a577ffb8403a147207c77490",
+        "size": 931946567
+      },
+      {
+        "kind": "content",
+        "name": "levels_mlr-0.1.0.part2.zip",
+        "sha256": "a1a84834ba6217ad47a65f61cfde6732f51e74feb6cc62d4a5382d3b7a980ec4",
+        "size": 16100294
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-26",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 1,
+    "size": 2153190259,
+    "tag": "v0.1.0",
+    "v": "0.1.0",
+    "yanked": false
+  }
+]
