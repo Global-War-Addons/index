@@ -1,0 +1,55 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "levels_0_4_alpha-0.1.0.part1.zip",
+        "sha256": "3a934f2192ad269b579ca6369bc9e486a5ab18a0e3af1bc7699b0c1af038b59a",
+        "size": 888613883
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_4_alpha-0.1.0.part2.zip",
+        "sha256": "6ae5274b644e281ba57343ff466cadee898af0a7b9144d3e4219d49523e24afa",
+        "size": 946657614
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_4_alpha-0.1.0.part3.zip",
+        "sha256": "309f66a70c7aabba4c0e94aac3462d4e614b8f5b7c697f923e56d77fe8d73154",
+        "size": 859565148
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_4_alpha-0.1.0.part4.zip",
+        "sha256": "eee009d46784f4079d9c6bb3ec5b8b72333d49366ed1eb4bd09581576c26b069",
+        "size": 888310788
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_4_alpha-0.1.0.part5.zip",
+        "sha256": "fdb8e11ab52487a8fa82ed2f83d5e915d576a90d8cab28a42027b99b51e0a7cd",
+        "size": 438866238
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-26",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 1,
+    "size": 9438850750,
+    "tag": "v0.1.0",
+    "v": "0.1.0",
+    "yanked": false
+  }
+]

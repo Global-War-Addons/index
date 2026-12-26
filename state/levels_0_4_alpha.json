@@ -1,5 +1,6 @@
 {
   "accepted_caps": [],
+  "accepted_type": "location",
   "catalog": {
     "authors": [
       "GlobalWar team"
@@ -33,6 +34,7 @@
     ]
   },
   "catalog_checked": "b1f9274c2e9f4ebdfa1d2e18eea17e491dc5ac94:dde88b34",
+  "history": "history/levels_0_4_alpha.7c37f1dc.json",
   "id": "levels_0_4_alpha",
   "repo": "Global-War-Addons/levels_0_4_alpha",
   "repo_id": 1504903983,
@@ -98,12 +100,13 @@
       "merge_files": 0,
       "notes": "",
       "pre": false,
+      "reason": "approved by a moderator at 2026-12-26T19:58:54Z",
       "release_id": 498668319,
       "review": [
         "first publication"
       ],
       "scanner": [],
-      "status": "pending",
+      "status": "listed",
       "tag": "v0.1.0",
       "unpacked_size": 9438850750
     }
