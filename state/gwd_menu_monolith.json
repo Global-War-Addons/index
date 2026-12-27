@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "4e838c486a717abd3e75bf546bdbb9fc7dd58bb9a3ebf7ad1b3df97a0a1314c5",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "Menu — Voice of the Monolith",
       "ru": "Меню Глас Монолита"
     },
-    "rev": "b71cbe1190e2154ce4d8885e3e641b19c27220ed",
+    "rev": "0710f0e42210d0f1c0cccb2894fbc7e44b42361c",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -36,7 +37,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "b71cbe1190e2154ce4d8885e3e641b19c27220ed:dde88b34",
+  "catalog_checked": "0710f0e42210d0f1c0cccb2894fbc7e44b42361c:dde88b34",
   "history": "history/gwd_menu_monolith.f631c28d.json",
   "id": "gwd_menu_monolith",
   "repo": "Global-War-Addons/gwd_menu_monolith",

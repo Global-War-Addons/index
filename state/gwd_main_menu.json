@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "5f1553b029e34cee0491050c90c87a8b2aaeb191e5665ed1ebce7e596907a560",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "Menu — Call Sign “Spark”",
       "ru": "Меню Позывной «Искра»"
     },
-    "rev": "8a589aaad512563e56eeb3ade6c2eca949bc672d",
+    "rev": "77ac869b5b1bb4eadf26b1287b8dee77decc902b",
     "screenshots": [
       "screenshots/loading.jpg",
       "screenshots/menu.jpg"
@@ -37,7 +38,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "8a589aaad512563e56eeb3ade6c2eca949bc672d:dde88b34",
+  "catalog_checked": "77ac869b5b1bb4eadf26b1287b8dee77decc902b:dde88b34",
   "history": "history/gwd_main_menu.484be2dd.json",
   "id": "gwd_main_menu",
   "old_history": [

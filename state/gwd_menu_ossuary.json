@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "9b5c1710712bbb2c448de5e94fe0f24d282f2628384e247d237498a1336fd6aa",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "Menu — Dead City",
       "ru": "Меню Мёртвый город"
     },
-    "rev": "94b6f2c01db49ba5901b49d2a3e00dc5c4604e73",
+    "rev": "abd47a5d977b33583483ba1f40e79b9ad83ad8a8",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -36,7 +37,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "94b6f2c01db49ba5901b49d2a3e00dc5c4604e73:dde88b34",
+  "catalog_checked": "abd47a5d977b33583483ba1f40e79b9ad83ad8a8:dde88b34",
   "history": "history/gwd_menu_ossuary.2ae66c94.json",
   "id": "gwd_menu_ossuary",
   "repo": "Global-War-Addons/gwd_menu_ossuary",

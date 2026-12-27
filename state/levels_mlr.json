@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "2162382268fb4a58e8ec6ea8be4898eb0542f3b4c7038014ad58cbec24425bc3",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "MLR locations",
       "ru": "Локации MLR"
     },
-    "rev": "912e7436d1c70fca713d9e05772fc80acda4c3c2",
+    "rev": "81933b276e5384db018c5d11fb23fc556deaaf5c",
     "screenshots": [],
     "summary": {
       "": "Replaces the game world with the MLR world: 18 levels, its own all.spawn and simulation",
@@ -33,7 +34,7 @@
       "locations"
     ]
   },
-  "catalog_checked": "912e7436d1c70fca713d9e05772fc80acda4c3c2:dde88b34",
+  "catalog_checked": "81933b276e5384db018c5d11fb23fc556deaaf5c:dde88b34",
   "history": "history/levels_mlr.b9d259f7.json",
   "id": "levels_mlr",
   "repo": "Global-War-Addons/levels_mlr",

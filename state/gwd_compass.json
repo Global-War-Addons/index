@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "91dfb2ad9e46c51684a0162c8fd4069bb13e317628c0191da4616d19b2fd1a16",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "Tactical Compass",
       "ru": "Тактический компас"
     },
-    "rev": "6bfd0d35f96d48e32c47b77e2bfb95dd8f6c237a",
+    "rev": "99cc55fecfaf3452ea6363834df17a9437cdd622",
     "screenshots": [
       "screenshots/2026-12-15_01-25.webp",
       "screenshots/2026-12-15_01-26.webp"
@@ -37,7 +38,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "6bfd0d35f96d48e32c47b77e2bfb95dd8f6c237a:dde88b34",
+  "catalog_checked": "99cc55fecfaf3452ea6363834df17a9437cdd622:dde88b34",
   "history": "history/gwd_compass.82624757.json",
   "id": "gwd_compass",
   "repo": "Global-War-Addons/gwd_compass",

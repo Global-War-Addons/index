@@ -13,7 +13,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "2972f5461571dc9e73a6bae1bbebe7b9a1fbafd1b1211e52ac0330d3f7fefc6d",
     "license": "custom",
     "links": {
       "donate": "",
@@ -27,7 +28,7 @@
       "": "Cursors of the Zone",
       "ru": "Курсоры Зоны"
     },
-    "rev": "2acec82a5021cb5cd18b361728a8b5d0ac10348a",
+    "rev": "6cd36ef92c7488eda396cb9f8c461a2c788d8912",
     "screenshots": [
       "screenshots/01_global_war.jpg",
       "screenshots/02_community.jpg"
@@ -40,7 +41,7 @@
       "ui"
     ]
   },
-  "catalog_checked": "2acec82a5021cb5cd18b361728a8b5d0ac10348a:dde88b34",
+  "catalog_checked": "6cd36ef92c7488eda396cb9f8c461a2c788d8912:dde88b34",
   "history": "history/gwd_cursors.951dd732.json",
   "id": "gwd_cursors",
   "repo": "Global-War-Addons/gwd_cursors",
