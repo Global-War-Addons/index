@@ -1,9 +1,9 @@
-"""catalog/ of an addon repo: catalog.ltx, description*.md, icon.png, screenshots/ (11-catalog-distribution.md 3.1-3.3,
+"""catalog/ of an addon repo: catalog.ltx, description*.md, icon.webp, screenshots/ (11-catalog-distribution.md 3.1-3.3,
 4.7 row 3). Errors here keep the card from being published (the versions already published stay)."""
 
 import re
 
-from . import images, limits, ltx
+from . import images, limits, ltx, strictjson
 
 LANG_RE = re.compile(r"^[a-z]{2,3}$")
 LOGIN_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}\Z")
@@ -12,6 +12,9 @@ DEFAULT_LICENSE = "CC-BY-NC-4.0"
 LINK_KEYS = ("homepage", "source", "donate")
 KNOWN_KEYS = {"name", "summary", "tags", "authors", "maintainers", "license", "permission"} | set(LINK_KEYS)
 DESC_RE = re.compile(r"^description(?:\.([a-z]{2,3}))?\.md$")
+ICON_NAME = "icon.webp"
+ICON_PATH = "catalog/" + ICON_NAME
+LEGACY_ICON_PATH = "catalog/icon.png"
 # A file of catalog/ the index names (icon, screenshots, description): the rule of the launcher, which drops any other
 # name silently (addon_catalog.rs is_catalog_path): ASCII letters, digits, '.', '-', '_', no part ending in '.', the
 # whole path relative to catalog/ at most 200 bytes
@@ -182,21 +185,24 @@ def check_catalog(tree, report, tags_dict=None):
                                                "required", "catalog/")
     card["description"] = desc
 
-    # icon.png
-    icon = tree.get("catalog/icon.png")
+    if LEGACY_ICON_PATH in tree:
+        report.error("catalog_icon_legacy", "convert the icon to WebP and replace it with " + ICON_PATH,
+                     LEGACY_ICON_PATH)
+    icon = tree.get(ICON_PATH)
     card["icon"] = ""
     if icon is not None:
         # the size first: a file over the limit is not downloaded by the CI of the index (providers.plan_tree)
         fmt, w, h = images.image_info(icon) if len(icon) <= limits.ICON_MAX_BYTES else (None, 0, 0)
         if len(icon) > limits.ICON_MAX_BYTES:
-            report.error("catalog_icon_bytes", "icon.png is over %d bytes" % limits.ICON_MAX_BYTES, "catalog/icon.png")
-        elif fmt != "png":
-            report.error("catalog_icon_format", "icon.png is not a PNG", "catalog/icon.png")
+            report.error("catalog_icon_bytes", "%s is over %d bytes" % (ICON_NAME, limits.ICON_MAX_BYTES), ICON_PATH)
+        elif fmt != "webp":
+            report.error("catalog_icon_format", "%s is not a WebP image" % ICON_NAME, ICON_PATH)
         elif (w, h) != (limits.ICON_SIDE, limits.ICON_SIDE):
-            report.error("catalog_icon_size", "icon.png is %dx%d, must be %dx%d" %
-                         (w, h, limits.ICON_SIDE, limits.ICON_SIDE), "catalog/icon.png")
+            report.error("catalog_icon_size", "%s is %dx%d, must be %dx%d" %
+                         (ICON_NAME, w, h, limits.ICON_SIDE, limits.ICON_SIDE), ICON_PATH)
         else:
-            card["icon"] = "icon.png"
+            card["icon"] = ICON_NAME
+            card["icon_sha256"] = strictjson.sha256_bytes(icon)
 
     # screenshots/
     shots = []
@@ -237,7 +243,7 @@ def check_catalog(tree, report, tags_dict=None):
         shots = shots[:limits.SCREENSHOTS_MAX]
     card["screenshots"] = shots
 
-    known = {"catalog/catalog.ltx", "catalog/icon.png"} | {"catalog/" + d for d in desc.values()}
+    known = {"catalog/catalog.ltx", ICON_PATH, LEGACY_ICON_PATH} | {"catalog/" + d for d in desc.values()}
     for p in sorted(tree):
         if p.startswith("catalog/") and p not in known and not p.startswith("catalog/screenshots/") and \
                 not DESC_RE.match(p[len("catalog/"):]):

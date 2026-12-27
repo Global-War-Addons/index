@@ -18,6 +18,7 @@ import subprocess
 
 from . import delta as delta_mod, schema, strictjson
 from .indexcfg import ConfigError, IndexConfig
+from .limits import INDEX_MAX_BYTES
 from .report import Report
 
 VERSION_FILE_RE = re.compile(r"^(\d+\.\d+\.\d+)\.json$")
@@ -168,6 +169,12 @@ def _check_index(root, report):
     if not os.path.isfile(path):
         report.note("index_missing", "no index.json yet")
         return
+    size = os.path.getsize(path)
+    if size > INDEX_MAX_BYTES:
+        report.error("index_too_large", "%d bytes exceeds the launcher limit of %d" % (size, INDEX_MAX_BYTES), "index.json")
+        return
+    if size >= INDEX_MAX_BYTES * 9 // 10:
+        report.warning("index_near_limit", "%d of %d bytes allowed by the launcher" % (size, INDEX_MAX_BYTES), "index.json")
     obj = _load(path, report, "index.json")
     if obj is None:
         return

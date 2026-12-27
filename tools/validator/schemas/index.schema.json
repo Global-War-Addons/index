@@ -193,6 +193,12 @@
           "icon": {
             "type": "string"
           },
+          "icon_sha256": {
+            "$ref": "#/$defs/sha256",
+            "minLength": 64,
+            "maxLength": 64,
+            "description": "SHA-256 of catalog/icon.webp at rev. Absent for older entries and entries without an icon."
+          },
           "screenshots": {
             "type": "array",
             "maxItems": 10,

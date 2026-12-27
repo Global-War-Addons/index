@@ -7,6 +7,7 @@ MIB = 1024 ** 2
 KIB = 1024
 
 PART_MAX_BYTES = 2 * GIB - 1  # a release asset of GitHub is "under 2 GiB"
+INDEX_MAX_BYTES = 20 * MIB            # launcher: addon_catalog::MAX_INDEX_BYTES, after decompression
 ICON_SIDE = 256
 ICON_MAX_BYTES = 256 * KIB
 SCREENSHOTS_MAX = 10

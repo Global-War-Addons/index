@@ -1,5 +1,6 @@
 """Helpers of the tests: temp addons, zips, images, the GW workspace samples."""
 
+import base64
 import os
 import shutil
 import struct
@@ -54,6 +55,21 @@ def jpeg_header(w, h):
     """A minimal JPEG: SOI, SOF0 with the size, EOI (enough for the header parser)"""
     sof = b"\xff\xc0" + struct.pack(">HBHHB", 11, 8, h, w, 1) + b"\x01\x11\x00"
     return b"\xff\xd8" + sof + b"\xff\xd9"
+
+
+# Transparent WebP sample icons encoded at quality 90. The validator and tests need only the stdlib.
+WEBP_256 = base64.b64decode(
+    "UklGRigBAABXRUJQVlA4WAoAAAAQAAAA/wAA/wAAQUxQSBoAAAABDzD/ERGCTNqm/k33nIMuov8TQAZ0PvgqIFZQOCDo"
+    "AAAA8BQAnQEqAAEAAT4xGItEIiGhEhi8ACADBLS3cLsAjQ4D8AABHsDNki5ZBQ2SLlkFDZIuWQUNki5ZBQ2SLlkFDZI"
+    "uVwUrgsbls/ptgMI0wFkCQuMgoRvWFDYpuxMVqbpgLIEhcZBQjesKGxTdiYrU3TAWQJC4yChG9YUNim7ExWpumAsgSF"
+    "xkFCN6wobEktFRKvYDde0OjaiYrYFkFDZIuWQUNki5ZBQ2SLlkFDZIfAAA/v/p1kAAT/++jv//5xLHU7u7P//153Od"
+    "RqHnTnTnTnTnTkvLwws0xZpizTFmmLNMWZgAAAAAAA=="
+)
+WEBP_128 = base64.b64decode(
+    "UklGRrAAAABXRUJQVlA4WAoAAAAQAAAAfwAAfwAAQUxQSBoAAAABDzD/ERGCSNtm/k0P3cBOIvo/ASTQeXgFBFZQOCBw"
+    "AAAAcAgAnQEqgACAAD4xGIpDoiGhFElsACADBLO3cLjsuA/AAAmWZ8SmAArX7e3stL+/TCsBXNNItx9E2iP29N9b7Fb"
+    "CfvIfOrs3PN+IAAD+/7phE3/PEH//5xLHU7u7P//vvQG8I1zObJpCA84YZwAAAA=="
+)
 
 
 class TempDir:
@@ -114,7 +130,7 @@ def card_tree(**over):
                                 "homepage = https://example.com/a//b ; a comment\n").encode("utf-8"),
         "catalog/description.md": b"text",
         "catalog/description.ru.md": "текст".encode("utf-8"),
-        "catalog/icon.png": png(256, 256),
+        "catalog/icon.webp": WEBP_256,
         "catalog/screenshots/01.png": png(640, 360),
         "catalog/screenshots/02.jpg": jpeg_header(1920, 1080),
     }

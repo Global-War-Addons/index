@@ -335,7 +335,20 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(card["links"]["homepage"], "https://example.com/a//b")
         self.assertEqual(card["description"], {"": "description.md", "ru": "description.ru.md"})
         self.assertEqual(card["screenshots"], ["screenshots/01.png", "screenshots/02.jpg"])
-        self.assertEqual(card["icon"], "icon.png")
+        self.assertEqual(card["icon"], "icon.webp")
+        self.assertEqual(card["icon_sha256"], strictjson.sha256_bytes(util.WEBP_256))
+
+    def test_icon_optional(self):
+        r = Report("t")
+        card = catalog_meta.check_catalog(util.card_tree(**{"catalog/icon.webp": None}), r, self.TAGS)
+        self.assertTrue(r.ok, r.to_text())
+        self.assertEqual(card["icon"], "")
+        self.assertNotIn("icon_sha256", card)
+
+    def test_truncated_webp_icon(self):
+        r = Report("t")
+        catalog_meta.check_catalog(util.card_tree(**{"catalog/icon.webp": util.WEBP_256[:30]}), r, self.TAGS)
+        self.assertIn("catalog_icon_format", r.codes("error"))
 
     def test_errors(self):
         cases = {
@@ -346,8 +359,10 @@ class CatalogTest(unittest.TestCase):
             "catalog_bad_maintainer": {"catalog/catalog.ltx": b"[catalog]\nname = n\nsummary = s\nmaintainers = a b\n"},
             "catalog_bad_link": {"catalog/catalog.ltx": b"[catalog]\nname = n\nsummary = s\ndonate = ftp://x\n"},
             "catalog_no_description": {"catalog/description.md": None, "catalog/description.ru.md": None},
-            "catalog_icon_size": {"catalog/icon.png": util.png(128, 128)},
-            "catalog_icon_format": {"catalog/icon.png": util.jpeg_header(256, 256)},
+            "catalog_icon_size": {"catalog/icon.webp": util.WEBP_128},
+            "catalog_icon_format": {"catalog/icon.webp": util.png(256, 256)},
+            "catalog_icon_bytes": {"catalog/icon.webp": util.WEBP_256.ljust(256 * 1024 + 1, b"\0")},
+            "catalog_icon_legacy": {"catalog/icon.webp": None, "catalog/icon.png": util.png(256, 256)},
             "catalog_screenshot_size": {"catalog/screenshots/03.png": util.png(2000, 100)},
             "catalog_screenshot_format": {"catalog/screenshots/03.webp": util.png(10, 10)},
             "catalog_screenshot_type": {"catalog/screenshots/03.gif": b"GIF89a"},
