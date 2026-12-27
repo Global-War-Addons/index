@@ -1,0 +1,89 @@
+name: Register game snapshot
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Game release tag
+        required: true
+      snapshot_sha:
+        description: SHA-256 of base_snapshot.json.gz
+        required: true
+      texts_sha:
+        description: SHA-256 of base_texts.tar.gz
+        required: true
+
+# Serialize with catalog writers. Repeated dispatches of the same tag are safe.
+concurrency:
+  group: build-index
+  queue: max
+
+permissions:
+  contents: read
+
+env:
+  GAME_TAG: ${{ inputs.tag }}
+  SNAPSHOT_SHA: ${{ inputs.snapshot_sha }}
+  TEXTS_SHA: ${{ inputs.texts_sha }}
+
+jobs:
+  verify:
+    if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      date: ${{ steps.check.outputs.date }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.14"
+      - id: check
+        run: python ci/register_snapshot.py verify
+
+  register:
+    needs: verify
+    environment: catalog-publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+        id: app
+        with:
+          app-id: ${{ vars.CATALOG_APP_ID }}
+          private-key: ${{ secrets.CATALOG_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+      # Read the latest branch, including registrations ahead of us in the queue.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.ref_name }}
+          token: ${{ steps.app.outputs.token }}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.14"
+      - name: Append the verified release
+        env:
+          RELEASE_DATE: ${{ needs.verify.outputs.date }}
+          BRANCH: ${{ github.ref_name }}
+          BOT_NAME: ${{ vars.CATALOG_BOT_NAME || 'gw-catalog[bot]' }}
+          BOT_EMAIL: ${{ vars.CATALOG_BOT_EMAIL || 'gw-catalog-bot@users.noreply.github.com' }}
+        run: |
+          python ci/register_snapshot.py register
+          python tools/validator/gw_catalog.py check-index .
+          bash ci/commit.sh "index: register game snapshot $GAME_TAG" game_releases.ltx
+
+  rebuild:
+    needs: register
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Queue a full catalog rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+        run: gh workflow run build-index.yml --repo "$GITHUB_REPOSITORY" --ref "$BRANCH"
