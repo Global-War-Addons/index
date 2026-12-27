@@ -19,6 +19,11 @@ def run_zips(paths, **kw):
 
 
 class ZipTest(unittest.TestCase):
+    def test_png_is_not_allowed_in_packages(self):
+        entries = self.good_entries(**{"gamedata/textures/preview.PnG": util.png(8, 8)})
+        rep, _ = run_zips([self.zip("my_addon-1.2.0.zip", entries)])
+        self.assertIn("package_png", rep.codes("error"))
+
     def setUp(self):
         self.tmp = util.TempDir()
 

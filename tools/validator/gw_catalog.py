@@ -163,7 +163,9 @@ def read_tree(folder):
         for fn in filenames:
             full = os.path.join(dirpath, fn)
             rel = os.path.relpath(full, folder).replace(os.sep, "/")
-            if rel == "addon.ltx" or rel.startswith("catalog/"):
+            if rel.lower().endswith(".png"):
+                tree[rel] = b""  # report the forbidden name without loading the file
+            elif rel == "addon.ltx" or rel.startswith("catalog/"):
                 with open(full, "rb") as f:
                     tree[rel] = f.read()
     return tree
@@ -273,6 +275,10 @@ def cmd_check(args):
 def cmd_pack(args):
     folder = os.path.abspath(args.folder)
     report, result = validate_version({"kind": "folder", "path": folder}, cfg=load_cfg(args), snapshot_check=False)
+    if "package_png" in report.codes("error"):
+        emit(report, args.format)
+        log("not packed: remove PNG files before creating the addon archive")
+        return 1
     if not report.ok and not args.force:
         emit(report, args.format)
         log("not packed: fix the errors (or --force)")
@@ -543,7 +549,7 @@ def main(argv=None, prog="gw_catalog", only=None, description=None, auto_index=F
     p.add_argument("--out", required=True)
     p.add_argument("--part-size", help="bytes per part (default: under 2 GiB)")
     p.add_argument("--index")
-    p.add_argument("--force", action="store_true", help="pack even with errors")
+    p.add_argument("--force", action="store_true", help="pack even with errors except forbidden PNG files")
     p.add_argument("--format", choices=("text", "json", "md"), default="text")
 
     rt = add("remap-textures", help="the textures with base names -> [private] + @<id>\\ names in the models")

@@ -65,4 +65,4 @@ def _webp(data):
     return None, 0, 0
 
 
-EXT_FORMATS = {".png": "png", ".jpg": "jpeg", ".jpeg": "jpeg", ".webp": "webp"}
+EXT_FORMATS = {".jpg": "jpeg", ".jpeg": "jpeg", ".webp": "webp"}

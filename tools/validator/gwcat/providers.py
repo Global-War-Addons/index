@@ -36,12 +36,14 @@ class ProviderError(RuntimeError):
 
 
 def _tree_files(prefixes, paths):
-    return [p for p in paths if p == "addon.ltx" or any(p.startswith(x) for x in prefixes)]
+    return [p for p in paths if p == "addon.ltx" or p.lower().endswith(".png") or any(p.startswith(x) for x in prefixes)]
 
 
 def _catalog_limit(path):
     """The bytes a file of the repo the catalog reads may have (limits.py), None - a name catalog_meta does not read:
     only its name is passed on (catalog_unknown_file), it is never downloaded"""
+    if path.lower().endswith(".png"):
+        return None  # forbidden everywhere in the repo, its name is enough
     if path in ("addon.ltx", "catalog/catalog.ltx"):
         return limits.MANIFEST_MAX_BYTES
     if path == catalog_meta.ICON_PATH:
@@ -49,7 +51,7 @@ def _catalog_limit(path):
     rel = path[len("catalog/"):]
     if catalog_meta.DESC_RE.match(rel):
         return limits.DESCRIPTION_MAX_BYTES
-    if rel.startswith("screenshots/") and re.search(r"\.(png|jpe?g|webp)$", rel, re.I):
+    if rel.startswith("screenshots/") and re.search(r"\.(jpe?g|webp)$", rel, re.I):
         return limits.SCREENSHOT_MAX_BYTES
     return None
 

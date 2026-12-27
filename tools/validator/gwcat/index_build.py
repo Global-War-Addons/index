@@ -268,8 +268,8 @@ def _check_repo_identity(cfg, st, repo, name, summary, log, issues):
 
 
 def _catalog_check_key(cfg, rev, name):
-    """The catalog card is checked again only when this changes: the commit of the repo, tags.ltx, the exceptions"""
-    return "%s:%s" % (rev, _hash8([sorted(cfg.tags), sorted(cfg.moderation.exceptions.get(name, ()))]))
+    """Change the rules version when existing cards must be checked again, even at the same commit."""
+    return "%s:%s" % (rev, _hash8(["no-png-v1", sorted(cfg.tags), sorted(cfg.moderation.exceptions.get(name, ()))]))
 
 
 def _ingest_catalog(idx, provider, cfg, st, name, now, summary, log, issues):

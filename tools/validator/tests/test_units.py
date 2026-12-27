@@ -334,7 +334,7 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(card["license"], "CC-BY-NC-4.0")
         self.assertEqual(card["links"]["homepage"], "https://example.com/a//b")
         self.assertEqual(card["description"], {"": "description.md", "ru": "description.ru.md"})
-        self.assertEqual(card["screenshots"], ["screenshots/01.png", "screenshots/02.jpg"])
+        self.assertEqual(card["screenshots"], ["screenshots/01.webp", "screenshots/02.jpg"])
         self.assertEqual(card["icon"], "icon.webp")
         self.assertEqual(card["icon_sha256"], strictjson.sha256_bytes(util.WEBP_256))
 
@@ -344,6 +344,11 @@ class CatalogTest(unittest.TestCase):
         self.assertTrue(r.ok, r.to_text())
         self.assertEqual(card["icon"], "")
         self.assertNotIn("icon_sha256", card)
+
+    def test_png_in_description_folder(self):
+        r = Report("png")
+        catalog_meta.check_catalog(util.card_tree(**{"catalog/img/map.PNG": util.png(8, 8)}), r, self.TAGS)
+        self.assertIn("catalog_png", r.codes("error"))
 
     def test_truncated_webp_icon(self):
         r = Report("t")
@@ -363,10 +368,11 @@ class CatalogTest(unittest.TestCase):
             "catalog_icon_format": {"catalog/icon.webp": util.png(256, 256)},
             "catalog_icon_bytes": {"catalog/icon.webp": util.WEBP_256.ljust(256 * 1024 + 1, b"\0")},
             "catalog_icon_legacy": {"catalog/icon.webp": None, "catalog/icon.png": util.png(256, 256)},
-            "catalog_screenshot_size": {"catalog/screenshots/03.png": util.png(2000, 100)},
+            "catalog_png": {"catalog/screenshots/03.PnG": util.png(10, 10)},
+            "catalog_screenshot_size": {"catalog/screenshots/03.jpg": util.jpeg_header(2000, 100)},
             "catalog_screenshot_format": {"catalog/screenshots/03.webp": util.png(10, 10)},
             "catalog_screenshot_type": {"catalog/screenshots/03.gif": b"GIF89a"},
-            "catalog_too_many_screenshots": {"catalog/screenshots/%02d.png" % i: util.png(8, 8)
+            "catalog_too_many_screenshots": {"catalog/screenshots/%02d.webp" % i: util.WEBP_128
                                              for i in range(3, 13)},
         }
         for code, over in cases.items():
