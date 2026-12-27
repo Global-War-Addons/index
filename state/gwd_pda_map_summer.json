@@ -24,7 +24,7 @@
       "": "PDA Map — Late Summer",
       "ru": "Карта ПДА «Конец лета»"
     },
-    "rev": "8b3356c3afe2ca4a4ed9ab34865910ea013fa50c",
+    "rev": "94ad7489ba99158d9c48da7f73ddcfe5a17bc72d",
     "screenshots": [
       "screenshots/01_chornobyl.jpg",
       "screenshots/02_bar_rostok.jpg",
@@ -38,7 +38,7 @@
       "ui"
     ]
   },
-  "catalog_checked": "8b3356c3afe2ca4a4ed9ab34865910ea013fa50c:dde88b34",
+  "catalog_checked": "94ad7489ba99158d9c48da7f73ddcfe5a17bc72d:dde88b34",
   "history": "history/gwd_pda_map_summer.fe6ef0af.json",
   "id": "gwd_pda_map_summer",
   "repo": "Global-War-Addons/gwd_pda_map_summer",

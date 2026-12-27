@@ -1,0 +1,43 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_dialogue_expanded"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Expanded Dialogues",
+      "ru": "Расширенные диалоги"
+    },
+    "rev": "90c3413e277fd0e74499573cf8406740da0b34ce",
+    "screenshots": [],
+    "summary": {
+      "": "More NPC lines and dynamic PDA rumors that know the factions of GlobalWar and their war",
+      "ru": "Больше реплик NPC и динамических слухов в ПДА с учётом группировок GlobalWar и их войны"
+    },
+    "tags": [
+      "quests",
+      "npc",
+      "ui"
+    ]
+  },
+  "catalog_checked": "90c3413e277fd0e74499573cf8406740da0b34ce:dde88b34",
+  "id": "gwd_dialogue_expanded",
+  "repo": "Global-War-Addons/gwd_dialogue_expanded",
+  "repo_id": 1513616999,
+  "schema": 1,
+  "versions": {}
+}

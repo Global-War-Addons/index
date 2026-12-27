@@ -1,0 +1,42 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_toxic_air"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Toxic Air",
+      "ru": "Токсичный воздух"
+    },
+    "rev": "b291a0ae2a8e1ad0c7c6e7625e2fafd5ee84b90e",
+    "screenshots": [],
+    "summary": {
+      "": "Poisonous air around some smarts: you need a respirator with a replaceable filter or you cough and lose health",
+      "ru": "Ядовитый воздух вокруг части смартов: нужен респиратор со сменным фильтром, иначе кашель и потеря здоровья"
+    },
+    "tags": [
+      "gameplay",
+      "weather"
+    ]
+  },
+  "catalog_checked": "b291a0ae2a8e1ad0c7c6e7625e2fafd5ee84b90e:dde88b34",
+  "id": "gwd_toxic_air",
+  "repo": "Global-War-Addons/gwd_toxic_air",
+  "repo_id": 1513618828,
+  "schema": 1,
+  "versions": {}
+}

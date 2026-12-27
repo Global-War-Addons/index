@@ -1,0 +1,42 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_radiation_zones"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Radiation Zones",
+      "ru": "Радиоактивные зоны"
+    },
+    "rev": "e6bd8b7f8c64e776dedbd7c798b6dff976685af9",
+    "screenshots": [],
+    "summary": {
+      "": "Radioactive spots stay around smarts after a surge on open levels and fade after a day or the next surge",
+      "ru": "После выброса на открытых уровнях у смартов остаются радиоактивные пятна: они держатся сутки или до следующего выброса"
+    },
+    "tags": [
+      "weather",
+      "gameplay"
+    ]
+  },
+  "catalog_checked": "e6bd8b7f8c64e776dedbd7c798b6dff976685af9:dde88b34",
+  "id": "gwd_radiation_zones",
+  "repo": "Global-War-Addons/gwd_radiation_zones",
+  "repo_id": 1513618435,
+  "schema": 1,
+  "versions": {}
+}

@@ -1,0 +1,42 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_campfire_cooking"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Campfire Cooking",
+      "ru": "Костры и жарка мяса"
+    },
+    "rev": "7e1697435dacfb33c32a54fc7d71344741aed9fe",
+    "screenshots": [],
+    "summary": {
+      "": "A portable campfire kit and roasting mutant meat by the fire: roasted meat feeds better and irradiates much less",
+      "ru": "Переносной костёр и жарка мяса мутантов у огня: жареное мясо сытнее и почти не облучает"
+    },
+    "tags": [
+      "gameplay",
+      "mutants"
+    ]
+  },
+  "catalog_checked": "7e1697435dacfb33c32a54fc7d71344741aed9fe:dde88b34",
+  "id": "gwd_campfire_cooking",
+  "repo": "Global-War-Addons/gwd_campfire_cooking",
+  "repo_id": 1513616845,
+  "schema": 1,
+  "versions": {}
+}

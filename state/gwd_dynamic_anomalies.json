@@ -1,0 +1,42 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_dynamic_anomalies"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Dynamic Anomalies",
+      "ru": "Динамические аномалии"
+    },
+    "rev": "1958dfdf904fca6b95dfbc2695363b8332f0c1a8",
+    "screenshots": [],
+    "summary": {
+      "": "After a surge some anomalies vanish and new ones appear near smarts without people, so familiar paths stop being safe",
+      "ru": "После выброса часть аномалий пропадает, а возле смартов без людей появляются новые: знакомые тропы перестают быть безопасными"
+    },
+    "tags": [
+      "weather",
+      "gameplay"
+    ]
+  },
+  "catalog_checked": "1958dfdf904fca6b95dfbc2695363b8332f0c1a8:dde88b34",
+  "id": "gwd_dynamic_anomalies",
+  "repo": "Global-War-Addons/gwd_dynamic_anomalies",
+  "repo_id": 1513617180,
+  "schema": 1,
+  "versions": {}
+}

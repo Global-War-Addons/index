@@ -24,7 +24,7 @@
       "": "Menu — Fox in the Zone",
       "ru": "Меню «Лисичка в Зоне»"
     },
-    "rev": "7354f5ea683a2cea65092bf2d4b59a1f85dfb61f",
+    "rev": "d1d45e7bcb2681866bf5bab2adf07f2a1de195cf",
     "screenshots": [
       "screenshots/01-amber.jpg",
       "screenshots/02-patrol.jpg",
@@ -43,7 +43,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "7354f5ea683a2cea65092bf2d4b59a1f85dfb61f:dde88b34",
+  "catalog_checked": "d1d45e7bcb2681866bf5bab2adf07f2a1de195cf:dde88b34",
   "history": "history/gwd_menu_fox.4d6b8efd.json",
   "id": "gwd_menu_fox",
   "old_history": [

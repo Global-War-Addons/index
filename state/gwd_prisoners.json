@@ -1,0 +1,42 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_prisoners"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Prisoners",
+      "ru": "Пленные и допрос"
+    },
+    "rev": "5adbe6c439c0429d0b71b76bc0931ae88767ece7",
+    "screenshots": [],
+    "summary": {
+      "": "Interrogation, ransom, recruiting and false surrenders: surrendered enemies become a real choice",
+      "ru": "Допрос, откуп, вербовка и ложная сдача: сдавшийся враг — это выбор, а не просто мишень"
+    },
+    "tags": [
+      "npc",
+      "gameplay"
+    ]
+  },
+  "catalog_checked": "5adbe6c439c0429d0b71b76bc0931ae88767ece7:dde88b34",
+  "id": "gwd_prisoners",
+  "repo": "Global-War-Addons/gwd_prisoners",
+  "repo_id": 1513618058,
+  "schema": 1,
+  "versions": {}
+}

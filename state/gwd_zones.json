@@ -1,0 +1,42 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_zones"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Zones library",
+      "ru": "Библиотека зон"
+    },
+    "rev": "faacba8dd529e46aa9e53a39a560623406bd4326",
+    "screenshots": [],
+    "summary": {
+      "": "A library for other addons: zones with an effect (radioactive spots, anomalies) with a registry, life time and clean-up",
+      "ru": "Библиотека для других аддонов: зоны с эффектом (радиоактивные пятна, аномалии) с учётом, сроком жизни и очисткой"
+    },
+    "tags": [
+      "library",
+      "gameplay"
+    ]
+  },
+  "catalog_checked": "faacba8dd529e46aa9e53a39a560623406bd4326:dde88b34",
+  "id": "gwd_zones",
+  "repo": "Global-War-Addons/gwd_zones",
+  "repo_id": 1513619028,
+  "schema": 1,
+  "versions": {}
+}

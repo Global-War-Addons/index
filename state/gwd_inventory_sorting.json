@@ -24,7 +24,7 @@
       "": "Inventory Sorting",
       "ru": "Сортировка инвентаря"
     },
-    "rev": "50159eb8569ff5852e0558cf4560b7bb8b165dfe",
+    "rev": "a44f4c3b32691a4740d9a87c2fd9bd3441f69eba",
     "screenshots": [],
     "summary": {
       "": "Filter your backpack, trade and loot lists by category. Sort by type, weight, price or name and mark items as favourites or junk.",
@@ -35,7 +35,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "50159eb8569ff5852e0558cf4560b7bb8b165dfe:dde88b34",
+  "catalog_checked": "a44f4c3b32691a4740d9a87c2fd9bd3441f69eba:dde88b34",
   "history": "history/gwd_inventory_sorting.af59b38e.json",
   "id": "gwd_inventory_sorting",
   "repo": "Global-War-Addons/gwd_inventory_sorting",

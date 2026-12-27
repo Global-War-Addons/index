@@ -1,0 +1,42 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_loot_claim"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Loot Claim",
+      "ru": "Заявка на труп"
+    },
+    "rev": "9e777a4a9c3b77c14969218b0b6b49cdbcbf869c",
+    "screenshots": [],
+    "summary": {
+      "": "NPCs claim the corpses they made: loot them in front of the owners and they warn you, then turn against you",
+      "ru": "НПС «застолбили» убитых ими врагов: обирать такой труп на их глазах - получить предупреждение, потом вражду"
+    },
+    "tags": [
+      "npc",
+      "gameplay"
+    ]
+  },
+  "catalog_checked": "9e777a4a9c3b77c14969218b0b6b49cdbcbf869c:dde88b34",
+  "id": "gwd_loot_claim",
+  "repo": "Global-War-Addons/gwd_loot_claim",
+  "repo_id": 1513617438,
+  "schema": 1,
+  "versions": {}
+}

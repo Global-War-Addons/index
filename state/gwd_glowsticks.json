@@ -29,7 +29,7 @@
       "": "Glowsticks",
       "ru": "Химсветы"
     },
-    "rev": "b761bd4726e921e41d07d1ecb2af6d2cf41ecbb8",
+    "rev": "feca613c9a26ed0e342bcca84a63afbacbe2e239",
     "screenshots": [
       "screenshots/01_cyan_dark_room.webp",
       "screenshots/02_cyan_yard.webp",
@@ -50,7 +50,7 @@
       "traders"
     ]
   },
-  "catalog_checked": "b761bd4726e921e41d07d1ecb2af6d2cf41ecbb8:dde88b34",
+  "catalog_checked": "feca613c9a26ed0e342bcca84a63afbacbe2e239:dde88b34",
   "history": "history/gwd_glowsticks.1bd61566.json",
   "id": "gwd_glowsticks",
   "repo": "Global-War-Addons/gwd_glowsticks",

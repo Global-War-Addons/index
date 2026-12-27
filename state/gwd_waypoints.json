@@ -24,7 +24,7 @@
       "": "Personal Waypoints",
       "ru": "Свои метки на карте"
     },
-    "rev": "98e50e7c2f30da9084b0af3af6c18f5149eda495",
+    "rev": "d7a122dfc5b7d474fec9e9a568e742aac45ff32a",
     "screenshots": [],
     "summary": {
       "": "Place named, colour-coded waypoints on the PDA map, add notes to existing markers and track up to three destinations at once.",
@@ -35,7 +35,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "98e50e7c2f30da9084b0af3af6c18f5149eda495:dde88b34",
+  "catalog_checked": "d7a122dfc5b7d474fec9e9a568e742aac45ff32a:dde88b34",
   "history": "history/gwd_waypoints.3395ae41.json",
   "id": "gwd_waypoints",
   "repo": "Global-War-Addons/gwd_waypoints",

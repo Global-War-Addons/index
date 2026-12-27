@@ -24,7 +24,7 @@
       "": "Menu — Campfire",
       "ru": "Меню Привал"
     },
-    "rev": "d89800ba2eb69fa5bbcf776d18001318207c4c04",
+    "rev": "16389e01a54945398f10c091a08008ef205bc5f0",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -37,7 +37,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "d89800ba2eb69fa5bbcf776d18001318207c4c04:dde88b34",
+  "catalog_checked": "16389e01a54945398f10c091a08008ef205bc5f0:dde88b34",
   "history": "history/gwd_menu_camp.de7adf15.json",
   "id": "gwd_menu_camp",
   "repo": "Global-War-Addons/gwd_menu_camp",

@@ -24,7 +24,7 @@
       "": "Menu — Shadow Of Chernobyl",
       "ru": "Меню Shadow Of Chernobyl"
     },
-    "rev": "c34ddfed9c7416a31eececd06d035354fa8c41bd",
+    "rev": "f16c28e1e7cda2a729f9c5496b4ea3f8f0228adf",
     "screenshots": [
       "screenshots/loading.jpg",
       "screenshots/menu.jpg"
@@ -38,7 +38,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "c34ddfed9c7416a31eececd06d035354fa8c41bd:dde88b34",
+  "catalog_checked": "f16c28e1e7cda2a729f9c5496b4ea3f8f0228adf:dde88b34",
   "history": "history/gwd_menu_wall.18de2b36.json",
   "id": "gwd_menu_wall",
   "old_history": [

@@ -1,0 +1,42 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_anomaly_map"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Anomaly Map",
+      "ru": "Аномалии на карте"
+    },
+    "rev": "4412ac0370de0ff78160d8979e2433c638489804",
+    "screenshots": [],
+    "summary": {
+      "": "Test addon: the console command gwd_anomaly_map shows or hides all the anomalies of all levels on the PDA map",
+      "ru": "Тестовый аддон: консольная команда gwd_anomaly_map показывает или скрывает все аномалии всех локаций на карте ПДА"
+    },
+    "tags": [
+      "ui",
+      "cheats"
+    ]
+  },
+  "catalog_checked": "4412ac0370de0ff78160d8979e2433c638489804:dde88b34",
+  "id": "gwd_anomaly_map",
+  "repo": "Global-War-Addons/gwd_anomaly_map",
+  "repo_id": 1513616578,
+  "schema": 1,
+  "versions": {}
+}

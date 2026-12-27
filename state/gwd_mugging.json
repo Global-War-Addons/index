@@ -1,0 +1,42 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_mugging"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Mugging",
+      "ru": "Грабёж"
+    },
+    "rev": "eaf61665aa7a4c59cb18db49be93aa4071392f5c",
+    "screenshots": [],
+    "summary": {
+      "": "A squad of robbers walks up to you and demands money and things: give, refuse or haggle",
+      "ru": "Отряд грабителей подходит и требует деньги и вещи: отдать, отказать или поторговаться"
+    },
+    "tags": [
+      "gameplay",
+      "economy"
+    ]
+  },
+  "catalog_checked": "eaf61665aa7a4c59cb18db49be93aa4071392f5c:dde88b34",
+  "id": "gwd_mugging",
+  "repo": "Global-War-Addons/gwd_mugging",
+  "repo_id": 1513617661,
+  "schema": 1,
+  "versions": {}
+}

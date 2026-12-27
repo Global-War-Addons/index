@@ -1,0 +1,42 @@
+{
+  "accepted_caps": [],
+  "catalog": {
+    "authors": [
+      "GlobalWar team"
+    ],
+    "description": {
+      "": "description.md",
+      "en": "description.en.md"
+    },
+    "icon": "",
+    "license": "CC-BY-NC-4.0",
+    "links": {
+      "donate": "",
+      "homepage": "",
+      "source": "https://github.com/Global-War-Addons/gwd_body_health"
+    },
+    "maintainers": [
+      "gwd-publisher"
+    ],
+    "name": {
+      "": "Body Health",
+      "ru": "Здоровье тела"
+    },
+    "rev": "09552796847bc9eab9d3724ba5eb4d1e4aa5b8ce",
+    "screenshots": [],
+    "summary": {
+      "": "Health by body parts: hurt legs make you limp, hurt arms shake, a hurt head blurs the screen",
+      "ru": "Здоровье по частям тела: раненые ноги - хромота, руки - тряска, голова - размытие"
+    },
+    "tags": [
+      "gameplay",
+      "ui"
+    ]
+  },
+  "catalog_checked": "09552796847bc9eab9d3724ba5eb4d1e4aa5b8ce:dde88b34",
+  "id": "gwd_body_health",
+  "repo": "Global-War-Addons/gwd_body_health",
+  "repo_id": 1513616709,
+  "schema": 1,
+  "versions": {}
+}

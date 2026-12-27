@@ -24,7 +24,7 @@
       "": "Menu — Silent Marsh",
       "ru": "Меню Тихая топь"
     },
-    "rev": "a8827ae73c61ba117281e74dc20d57d3206bae22",
+    "rev": "9572526983c5199ae3bb50a1f6e09511000c8a99",
     "screenshots": [
       "screenshots/loading.jpg",
       "screenshots/menu.jpg"
@@ -38,7 +38,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "a8827ae73c61ba117281e74dc20d57d3206bae22:dde88b34",
+  "catalog_checked": "9572526983c5199ae3bb50a1f6e09511000c8a99:dde88b34",
   "history": "history/gwd_menu_marsh.28bd932f.json",
   "id": "gwd_menu_marsh",
   "old_history": [

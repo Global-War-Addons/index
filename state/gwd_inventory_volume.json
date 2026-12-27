@@ -24,7 +24,7 @@
       "": "Backpack Capacity",
       "ru": "Вместимость рюкзака"
     },
-    "rev": "d51cb8a3e4d5cd18293f057c9c9e75779b3f97e7",
+    "rev": "45ec45806eb795cf0d538cff06bf31f0774729b1",
     "screenshots": [],
     "summary": {
       "": "Backpack space is measured in litres. Larger backpacks and outfit pockets let you carry more, while overfilling slows you down.",
@@ -34,7 +34,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "d51cb8a3e4d5cd18293f057c9c9e75779b3f97e7:dde88b34",
+  "catalog_checked": "45ec45806eb795cf0d538cff06bf31f0774729b1:dde88b34",
   "history": "history/gwd_inventory_volume.9ac6dbfe.json",
   "id": "gwd_inventory_volume",
   "repo": "Global-War-Addons/gwd_inventory_volume",
