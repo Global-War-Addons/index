@@ -1,8 +1,8 @@
 {
  "about": [
   "The paths inside an addon package and the root of a working folder (11-catalog-distribution.md 3.4).",
-  "excluded: the things of a repo checkout, of the launcher and the release helper bump.sh at the ROOT of a working folder (.git is both: the folder of a clone, the file of a git worktree or submodule) that are never a part of the package, compared in lower case (only at the root, a folder by the dir list, a file by the file list). Launcher addon_author.rs EXCLUDED_DIRS / EXCLUDED_FILES (author mode: check, pack), validator gwcat/package.py EXCLUDED_DIRS / EXCLUDED_FILES (gw_catalog.py / gw_addon_tool.py validate and pack of a folder). A zip of a release is the package itself: nothing is left out of it.",
-  "root: one entry at its place in an empty working folder (dir - a folder with a file in it); excluded - left out of the files of the package.",
+  "excluded.dir/ files: the things of a repo checkout, of the launcher and the release helper bump.sh at the ROOT of a working folder (.git is both: the folder of a clone, the file of a git worktree or submodule), compared in lower case (only at the root, a folder by the dir list, a file by the file list). excluded.masks: the masks of every packing of the launcher (a release of the game, a patch, an addon package), compared in lower case with the posix path from the root at ANY depth, `*` crosses `/` - the .git of a submodule inside gamedata/levels/... is such a thing and never ships. Launcher addon_author.rs EXCLUDED_DIRS / EXCLUDED_FILES and utils/exclude.rs DEFAULT_EXCLUDE_PATTERNS, validator gwcat/package.py EXCLUDED_DIRS / EXCLUDED_FILES / DEFAULT_EXCLUDE_PATTERNS (gw_catalog.py / gw_addon_tool.py validate and pack of a folder), frontend src/consts.ts DEFAULT_EXCLUDE_PATTERNS. A zip of a release is the package itself: nothing is left out of it.",
+  "root: one entry at its place in an empty working folder (dir - a folder with a file x.bin in it); excluded - left out of the files of the package.",
   "names: a posix path of a file of the package (a zip entry, or a file of a folder). expect: ok or the code of the error - package_backslash, package_absolute_path, package_bad_path (an empty, '.' or '..' component), package_windows_name (< > : \" | ? *, a control character - Unicode Cc: U+0000-U+001F, U+007F-U+009F -, a trailing dot or space, a device name: CON PRN AUX NUL CONIN$ CONOUT$ COM0-9 LPT0-9 and COM/LPT with the superscript 1 2 3, compared without case with the part before the first dot, trailing spaces cut). warning: package_long_path over 200 characters. Validator gwcat/package.py _check_name, launcher addon_author.rs check_name; the windows-name rule is the installer's unpack.rs is_portable_path (a package it refuses must not pass the catalog)."
  ],
  "excluded": {
@@ -23,6 +23,79 @@
    "desktop.ini",
    "thumbs.db",
    "bump.sh"
+  ],
+  "masks": [
+   "*.git",
+   "*.git/**",
+   ".gitlab-ci.yml",
+   "*/.gitlab-ci.yml",
+   ".editorconfig",
+   "*/.editorconfig",
+   ".gitignore",
+   "*/.gitignore",
+   ".gitmodules",
+   "*/.gitmodules",
+   ".gitconfig",
+   "*/.gitconfig",
+   ".gitattributes",
+   "*/.gitattributes",
+   "*.pl",
+   "*.sh",
+   "utils/**",
+   "utils",
+   "*.rar",
+   "*.zig",
+   "addons/build",
+   "addons/.zig*",
+   ".vscode",
+   ".vscode/**",
+   "*/.vscode/**",
+   "xrLost.exe",
+   "xrPlay.ini",
+   "packer.exe",
+   "gamedata/helpers",
+   "gamedata/helpers/**",
+   "appdata/*.ltx",
+   "appdata/logs",
+   "appdata/logs/**",
+   "appdata/cache",
+   "appdata/cache/**",
+   "appdata/captures",
+   "appdata/captures/**",
+   "appdata/savedgames",
+   "appdata/savedgames/**",
+   "appdata/screenshots",
+   "appdata/screenshots/**",
+   "appdata/shaders_cache",
+   "appdata/shaders_cache/**",
+   "appdata/shaders_cache_oxr",
+   "appdata/shaders_cache_oxr/**",
+   "appdata/launcherdata",
+   "appdata/launcherdata/**",
+   "appdata/cdb_cache",
+   "appdata/cdb_cache/**",
+   "appdata/reports",
+   "appdata/reports/**",
+   "appdata/crashreports",
+   "appdata/crashreports/**",
+   "appdata/cached_dyn_textures",
+   "appdata/cached_dyn_textures/**",
+   "gamedata/configs/misc/armament/custom",
+   "gamedata/configs/misc/armament/custom/**",
+   "gamedata/configs/faction_editor_config.ltx",
+   "gamedata/configs/faction_editor_config.write.ltx",
+   "gamedata/configs/creatures/game_relations_custom.ltx",
+   "gamedata/configs/misc/simulations/default_custom.ltx",
+   "gamedata/configs/misc/simulation_objects_props_custom.ltx",
+   "gamedata/configs/misc/squad_descr/custom",
+   "gamedata/configs/misc/squad_descr/custom/**",
+   "*.pdb",
+   "**/*.pdb",
+   "*JSGME*",
+   "*.lnk",
+   "*.txt",
+   "installer",
+   "Compressor"
   ]
  },
  "root": [
@@ -109,7 +182,7 @@
   {
    "path": ".gitignore",
    "dir": true,
-   "excluded": false
+   "excluded": true
   },
   {
    "path": "gamedata",
@@ -139,12 +212,12 @@
   {
    "path": "sub/.gitignore",
    "dir": false,
-   "excluded": false
+   "excluded": true
   },
   {
    "path": "sub/.git",
    "dir": true,
-   "excluded": false
+   "excluded": true
   },
   {
    "path": "sub/catalog",
@@ -184,7 +257,7 @@
   {
    "path": ".vscode",
    "dir": false,
-   "excluded": false
+   "excluded": true
   },
   {
    "path": "desktop.ini",
@@ -204,6 +277,56 @@
   {
    "path": "bump.sh",
    "dir": true,
+   "excluded": true
+  },
+  {
+   "path": "gamedata/levels/aver/.git",
+   "dir": true,
+   "excluded": true
+  },
+  {
+   "path": "gamedata/levels/aver/.git/config",
+   "dir": false,
+   "excluded": true
+  },
+  {
+   "path": "gamedata/levels/aver/.gitattributes",
+   "dir": false,
+   "excluded": true
+  },
+  {
+   "path": "gamedata/textures/.vscode",
+   "dir": true,
+   "excluded": true
+  },
+  {
+   "path": "bin/xrCore.pdb",
+   "dir": false,
+   "excluded": true
+  },
+  {
+   "path": "gamedata/scripts/notes.txt",
+   "dir": false,
+   "excluded": true
+  },
+  {
+   "path": "utils/build.py",
+   "dir": false,
+   "excluded": true
+  },
+  {
+   "path": "gamedata/scripts/axr_main.script",
+   "dir": false,
+   "excluded": false
+  },
+  {
+   "path": "gamedata/levels/aver/level.ltx",
+   "dir": false,
+   "excluded": false
+  },
+  {
+   "path": "gamedata/textures/my_addon/a.dds",
+   "dir": false,
    "excluded": false
   }
  ],

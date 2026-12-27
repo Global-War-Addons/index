@@ -72,6 +72,7 @@ HINTS = {
     "package_unknown_folder": "everything of the game goes into gamedata/; remove other folders from the addon folder",
     "package_unknown_file": "only addon.ltx, README*, LICENSE*, CHANGELOG* lie next to gamedata/",
     "package_catalog": "pack the working folder of the addon, not the repo (catalog/ stays in the repo)",
+    "package_png": "remove PNG files from the package or convert them to the target format and update references",
     "package_executable": "remove .exe, .dll, .bat, .sh ... from the addon: the catalog does not take them",
     "package_bin": "remove bin/: plugins are not taken by the catalog in v1",
     "package_db_v1": "unpack the .db into gamedata/ (v1 takes folders only)",
@@ -132,6 +133,7 @@ HINTS = {
     "catalog_icon_size": "save the icon as 256x256 WebP at quality 90",
     "catalog_icon_bytes": "save the icon as 256x256 WebP at quality 90, up to 256 KiB",
     "catalog_icon_format": "save the icon as a WebP file named catalog/icon.webp",
+    "catalog_png": "export catalog images as WebP and update the links in the descriptions",
     "catalog_icon_legacy": "convert the icon to WebP at quality 90 and replace it with catalog/icon.webp",
     "catalog_screenshot_name": "rename the screenshot: ASCII letters, digits, '.', '-', '_' only",
     "catalog_screenshot_size": "scale the screenshot to at most 1920 px on the long side",
@@ -150,7 +152,7 @@ HINTS = {
 # a family of codes -> the hint of the family (the first prefix that matches)
 PREFIX_HINTS = (
     ("lua_", "the scanner flags a trick that hides calls: a moderator reviews the version; use plain calls if you can"),
-    ("catalog_screenshot_", "screenshots: .png/.jpg/.webp, at most 1920 px and 1 MB, ASCII names, no subfolders"),
+    ("catalog_screenshot_", "screenshots: .jpg/.jpeg/.webp, at most 1920 px and 1 MB, ASCII names, no subfolders"),
     ("manifest_bad_", "fix the value in addon.ltx (wiki doc/plugins/manifest.md)"),
     ("manifest_self_", "an addon cannot name itself here: remove its own id"),
 )

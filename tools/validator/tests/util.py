@@ -131,7 +131,7 @@ def card_tree(**over):
         "catalog/description.md": b"text",
         "catalog/description.ru.md": "текст".encode("utf-8"),
         "catalog/icon.webp": WEBP_256,
-        "catalog/screenshots/01.png": png(640, 360),
+        "catalog/screenshots/01.webp": WEBP_128,
         "catalog/screenshots/02.jpg": jpeg_header(1920, 1080),
     }
     tree.update(over)

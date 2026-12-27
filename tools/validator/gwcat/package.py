@@ -9,6 +9,7 @@ Assets of a release (11 section 3.4):
 Anything else attached to the release is ignored (a warning).
 """
 
+import fnmatch
 import os
 import re
 import shutil
@@ -44,6 +45,53 @@ EXCLUDED_DIRS = (".git", ".github", "catalog", ".gw_merge", ".vscode", ".idea")
 # bump.sh: the release helper of the author (catalog/template/bump.sh) - an OS script, never a part of the package
 EXCLUDED_FILES = (".gitignore", ".gitattributes", ".gitmodules", LAUNCHER_MARKER, ".git", "desktop.ini", "thumbs.db",
                   "bump.sh")
+# The masks of every packing of the launcher: a release of the game, a patch and an addon package leave these out at ANY
+# depth (launcher-new/src-tauri/src/utils/exclude.rs DEFAULT_EXCLUDE_PATTERNS, src/consts.ts DEFAULT_EXCLUDE_PATTERNS,
+# testvectors/package_paths.json excluded.masks). The `.git` of a submodule inside `gamedata/levels/...` is such a thing:
+# it never ships. Globs of the posix path relative to the folder, case-insensitive, `*` crosses `/` (fnmatch, as the
+# globset of the launcher).
+DEFAULT_EXCLUDE_PATTERNS = (
+    # Git files
+    "*.git", "*.git/**",
+    ".gitlab-ci.yml", "*/.gitlab-ci.yml",
+    ".editorconfig", "*/.editorconfig",
+    ".gitignore", "*/.gitignore",
+    ".gitmodules", "*/.gitmodules",
+    ".gitconfig", "*/.gitconfig",
+    ".gitattributes", "*/.gitattributes",
+    # Build/CI scripts
+    "*.pl", "*.sh",
+    # Game dev artifacts
+    "utils/**", "utils", "*.rar", "*.zig", "addons/build", "addons/.zig*",
+    ".vscode", ".vscode/**", "*/.vscode/**",
+    # Game executables/config
+    "xrLost.exe", "xrPlay.ini", "packer.exe", "gamedata/helpers", "gamedata/helpers/**",
+    # Appdata caches/logs
+    "appdata/*.ltx", "appdata/logs", "appdata/logs/**", "appdata/cache", "appdata/cache/**",
+    "appdata/captures", "appdata/captures/**", "appdata/savedgames", "appdata/savedgames/**",
+    "appdata/screenshots", "appdata/screenshots/**", "appdata/shaders_cache", "appdata/shaders_cache/**",
+    "appdata/shaders_cache_oxr", "appdata/shaders_cache_oxr/**", "appdata/launcherdata", "appdata/launcherdata/**",
+    "appdata/cdb_cache", "appdata/cdb_cache/**", "appdata/reports", "appdata/reports/**",
+    "appdata/crashreports", "appdata/crashreports/**", "appdata/cached_dyn_textures", "appdata/cached_dyn_textures/**",
+    # Custom configs
+    "gamedata/configs/misc/armament/custom", "gamedata/configs/misc/armament/custom/**",
+    # Faction editor settings (owned by the player)
+    "gamedata/configs/faction_editor_config.ltx", "gamedata/configs/faction_editor_config.write.ltx",
+    "gamedata/configs/creatures/game_relations_custom.ltx",
+    "gamedata/configs/misc/simulations/default_custom.ltx",
+    "gamedata/configs/misc/simulation_objects_props_custom.ltx",
+    "gamedata/configs/misc/squad_descr/custom", "gamedata/configs/misc/squad_descr/custom/**",
+    # Debug symbols
+    "*.pdb", "**/*.pdb",
+    # Misc
+    "*JSGME*", "*.lnk", "*.txt", "installer", "Compressor",
+)
+
+
+def is_masked(rel):
+    """A path a packing of the launcher leaves out at any depth (DEFAULT_EXCLUDE_PATTERNS over a posix relative path)"""
+    low = rel.lower()
+    return any(fnmatch.fnmatchcase(low, pat.lower()) for pat in DEFAULT_EXCLUDE_PATTERNS)
 
 
 def is_launcher_file(name):
@@ -183,6 +231,8 @@ def check_layout(files, manifest, report, label="package"):
         top, _, rest = name.partition("/")
         low = top.lower()
         lname = name.lower()
+        if lname.endswith(".png"):
+            report.error("package_png", "PNG files are not allowed in addon packages", name)
         if lname.endswith(EXEC_EXT):
             report.error("package_executable", "executables, libraries and OS scripts are not allowed (11 section 3.4)",
                          name)
@@ -271,26 +321,27 @@ def extract(parts, dest, names=None):
 
 def folder_files(root, report):
     """A local addon folder (author's checkout, GlobalWar/addons/tests/...) -> {posix path: size}.
-    The things of a repo checkout and of the launcher at the root (EXCLUDED_DIRS, EXCLUDED_FILES, the rules of the author
-    mode of the launcher) are not a part of the package: left out with a note, as the launcher does"""
+    The things of a repo checkout and of the launcher at the root (EXCLUDED_DIRS, EXCLUDED_FILES) and the masks of every
+    packing of the launcher (DEFAULT_EXCLUDE_PATTERNS, at any depth - the `.git` of a submodule of a level pack is such a
+    thing) are not a part of the package: left out with a note, as the launcher does"""
     files = {}
     excluded = []
     for dirpath, dirnames, filenames in os.walk(root):
         at_root = os.path.normcase(os.path.abspath(dirpath)) == os.path.normcase(os.path.abspath(root))
         for d in list(dirnames):
-            if at_root and d.lower() in EXCLUDED_DIRS:
-                dirnames.remove(d)  # a checkout of the author: not a part of the package
-                excluded.append(d + "/")
+            rel = os.path.relpath(os.path.join(dirpath, d), root).replace(os.sep, "/")
+            if (at_root and d.lower() in EXCLUDED_DIRS) or is_masked(rel):
+                dirnames.remove(d)  # a checkout of the author, a cache or a dev artifact: not a part of the package
+                excluded.append(rel + "/")
                 continue
             if os.path.islink(os.path.join(dirpath, d)):
-                report.error("package_symlink", "a symbolic link",
-                             os.path.relpath(os.path.join(dirpath, d), root).replace(os.sep, "/"))
+                report.error("package_symlink", "a symbolic link", rel)
                 dirnames.remove(d)
         dirnames.sort()
         for fn in sorted(filenames):
             full = os.path.join(dirpath, fn)
             rel = os.path.relpath(full, root).replace(os.sep, "/")
-            if at_root and fn.lower() in EXCLUDED_FILES:
+            if (at_root and fn.lower() in EXCLUDED_FILES) or is_masked(rel):
                 excluded.append(rel)
                 continue
             if os.path.islink(full):

@@ -77,6 +77,9 @@ def placeholder_keys(data):
 
 def check_catalog(tree, report, tags_dict=None):
     """tree: {posix path relative to the repo root: bytes}. Returns the card data (a dict) or None."""
+    for path in sorted(tree):
+        if not path.startswith("catalog/") and path.lower().endswith(".png"):
+            report.error("package_png", "PNG files are not allowed in addon repositories", path)
     path = "catalog/catalog.ltx"
     data = tree.get(path)
     if data is None:
@@ -185,6 +188,10 @@ def check_catalog(tree, report, tags_dict=None):
                                                "required", "catalog/")
     card["description"] = desc
 
+    # PNG files (including images linked only from Markdown) have no place in a published card.
+    for p in sorted(tree):
+        if p.startswith("catalog/") and p.lower().endswith(".png") and p != LEGACY_ICON_PATH:
+            report.error("catalog_png", "convert the image to WebP and update its references", p)
     if LEGACY_ICON_PATH in tree:
         report.error("catalog_icon_legacy", "convert the icon to WebP and replace it with " + ICON_PATH,
                      LEGACY_ICON_PATH)
@@ -209,6 +216,8 @@ def check_catalog(tree, report, tags_dict=None):
     for p in sorted(tree):
         if not p.startswith("catalog/screenshots/"):
             continue
+        if p.lower().endswith(".png"):
+            continue
         name = p[len("catalog/screenshots/"):]
         if "/" in name:
             report.error("catalog_screenshot_folder", "screenshots/ has no subfolders", p)
@@ -222,7 +231,7 @@ def check_catalog(tree, report, tags_dict=None):
         ext = name[name.rfind("."):].lower() if "." in name else ""
         want = images.EXT_FORMATS.get(ext)
         if not want:
-            report.error("catalog_screenshot_type", "only .png, .jpg, .jpeg, .webp", p)
+            report.error("catalog_screenshot_type", "only .jpg, .jpeg, .webp", p)
             continue
         if len(tree[p]) > limits.SCREENSHOT_MAX_BYTES:  # first: not downloaded by the CI (providers.plan_tree)
             report.error("catalog_screenshot_bytes", "over %d bytes" % limits.SCREENSHOT_MAX_BYTES, p)
@@ -245,7 +254,7 @@ def check_catalog(tree, report, tags_dict=None):
 
     known = {"catalog/catalog.ltx", ICON_PATH, LEGACY_ICON_PATH} | {"catalog/" + d for d in desc.values()}
     for p in sorted(tree):
-        if p.startswith("catalog/") and p not in known and not p.startswith("catalog/screenshots/") and \
+        if p.startswith("catalog/") and not p.lower().endswith(".png") and p not in known and not p.startswith("catalog/screenshots/") and \
                 not DESC_RE.match(p[len("catalog/"):]):
             report.warning("catalog_unknown_file", "not read by the catalog", p)
     return card

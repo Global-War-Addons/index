@@ -160,6 +160,7 @@ class PackagePathVectors(unittest.TestCase):
         ex = load("package_paths.json")["excluded"]
         self.assertEqual(list(package.EXCLUDED_DIRS), ex["dirs"])
         self.assertEqual(list(package.EXCLUDED_FILES), ex["files"])
+        self.assertEqual(list(package.DEFAULT_EXCLUDE_PATTERNS), ex["masks"])
 
     def test_names(self):
         for c in load("package_paths.json")["names"]:
@@ -179,7 +180,7 @@ class PackagePathVectors(unittest.TestCase):
                     f.write("[addon]\n")
                 full = os.path.join(root, *c["path"].split("/"))
                 os.makedirs(full if c["dir"] else os.path.dirname(full), exist_ok=True)
-                inner = c["path"] + "/x.txt" if c["dir"] else c["path"]
+                inner = c["path"] + "/x.bin" if c["dir"] else c["path"]
                 with open(os.path.join(root, *inner.split("/")), "w") as f:
                     f.write("x")
                 r = Report()

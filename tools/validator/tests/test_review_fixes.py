@@ -178,12 +178,12 @@ class CatalogMetaTest(unittest.TestCase):
         return rep, card
 
     def test_screenshot_names_of_the_launcher(self):
-        for bad in ("my shot.png", "\u0441\u043d\u0438\u043c\u043e\u043a.png", "a(1).png", "a+b.png", "a#1.png"):
-            rep, _ = self.check(**{"catalog/screenshots/" + bad: util.png(10, 10)})
+        for bad in ("my shot.webp", "\u0441\u043d\u0438\u043c\u043e\u043a.webp", "a(1).webp", "a+b.webp", "a#1.webp"):
+            rep, _ = self.check(**{"catalog/screenshots/" + bad: util.WEBP_128})
             self.assertIn("catalog_screenshot_name", rep.codes("error"), bad)
-        rep, card = self.check(**{"catalog/screenshots/ok_name-1.png": util.png(10, 10)})
+        rep, card = self.check(**{"catalog/screenshots/ok_name-1.webp": util.WEBP_128})
         self.assertTrue(rep.ok, rep.to_text())
-        self.assertIn("screenshots/ok_name-1.png", card["screenshots"])
+        self.assertIn("screenshots/ok_name-1.webp", card["screenshots"])
 
     def test_template_leftovers(self):
         rep, _ = self.check(**{"catalog/description.md": b"Describe the addon here: what it adds or changes."})
@@ -529,7 +529,7 @@ class IndexFixesTest(IndexCase):
         self.provider.read_tree = lambda *a, **kw: calls.append(a) or orig(*a, **kw)
         self.ingest()
         self.assertEqual(calls, [])
-        big = os.path.join(self.org.root, "my_addon", "head", "catalog", "screenshots", "03.png")
+        big = os.path.join(self.org.root, "my_addon", "head", "catalog", "screenshots", "03.webp")
         with open(big, "wb") as f:
             f.write(b"\0" * (2 * 1024 * 1024))
         s = self.ingest()
@@ -538,6 +538,15 @@ class IndexFixesTest(IndexCase):
         self.assertTrue(any(e.startswith("catalog_screenshot_bytes") for e in self.state()["catalog_errors"]))
         plan = providers.plan_tree([("catalog/notes/big.bin", 10 ** 9), ("catalog/catalog.ltx", 10)], ("catalog/",))
         self.assertEqual([w for _, w, _ in plan], ["read", "name"])
+
+    def test_png_names_rejected_without_fetching_image_bytes(self):
+        names = ["catalog/screenshots/old.PNG", "docs/banner.PnG"]
+        plan = providers.plan_tree([(name, 2000000) for name in names], ("catalog/",))
+        self.assertEqual(plan, [(name, "name", 0) for name in names])
+        with open(os.path.join(self.org.root, "my_addon", "head", "preview.png"), "wb") as file:
+            file.write(b"unused")
+        self.assertEqual(self.ingest()["catalog_errors"], ["my_addon"])
+        self.assertTrue(any(e.startswith("package_png") for e in self.state()["catalog_errors"]))
 
     def test_disk_space_is_a_ci_problem(self):
         """F7: a package larger than the disk: retried (not invalid), nothing downloaded, an issue after a while"""
