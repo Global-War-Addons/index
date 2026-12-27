@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "a6641d3d45c6db0d73bf9a8fabc4bb5c3f1b6a94f146a664fe51968ea606c6fd",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "Base building",
       "ru": "Обустройство баз"
     },
-    "rev": "c15a23f23720f633eb155c059d7f960f8a04cb6f",
+    "rev": "fd3c6b3c092ee926479e79bd7c2a3bd653cd29c5",
     "screenshots": [],
     "summary": {
       "": "Furnish your base with storage crates, lamps and furniture. Move and rotate objects or experiment in creative mode.",
@@ -34,7 +35,7 @@
       "library"
     ]
   },
-  "catalog_checked": "c15a23f23720f633eb155c059d7f960f8a04cb6f:dde88b34",
+  "catalog_checked": "fd3c6b3c092ee926479e79bd7c2a3bd653cd29c5:dde88b34",
   "history": "history/gwd_base_building.13a4fc01.json",
   "id": "gwd_base_building",
   "repo": "Global-War-Addons/gwd_base_building",

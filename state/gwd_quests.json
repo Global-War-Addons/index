@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "260ba40dda068f42c694e3d5482dcdfecfbbd191db4e4f542ed4b32c0c7671c1",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "Quests",
       "ru": "Квесты"
     },
-    "rev": "29965a0b68f6ebf1eb0d2f03e4504f7daf2020ae",
+    "rev": "1ceec4267992cdc34724136cf9837a3b7cf3e8f2",
     "screenshots": [],
     "summary": {
       "": "18 quests with map objectives and rewards. Defend bases, hunt with squads, deliver supplies and rescue wounded fighters.",
@@ -34,7 +35,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "29965a0b68f6ebf1eb0d2f03e4504f7daf2020ae:dde88b34",
+  "catalog_checked": "1ceec4267992cdc34724136cf9837a3b7cf3e8f2:dde88b34",
   "history": "history/gwd_quests.4287c903.json",
   "id": "gwd_quests",
   "repo": "Global-War-Addons/gwd_quests",

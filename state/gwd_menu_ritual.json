@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "102e745fd1d8b5a9e387e246e45b555f4655f215f1c69b7ad4f6183691a6f4bd",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "Menu — Black Mass",
       "ru": "Меню Чёрная месса"
     },
-    "rev": "38abcdc9056d952b08ac4f43b20e96c89b44cba9",
+    "rev": "ff2b147aba2c3ce1f84b4d83ca105c87a4880654",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -36,7 +37,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "38abcdc9056d952b08ac4f43b20e96c89b44cba9:dde88b34",
+  "catalog_checked": "ff2b147aba2c3ce1f84b4d83ca105c87a4880654:dde88b34",
   "history": "history/gwd_menu_ritual.8359deeb.json",
   "id": "gwd_menu_ritual",
   "repo": "Global-War-Addons/gwd_menu_ritual",

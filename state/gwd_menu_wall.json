@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "22a345b12777544581013636e3e430add4e6fd7603f75f0aa511e51f8afa1748",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "Menu — Shadow Of Chernobyl",
       "ru": "Меню Shadow Of Chernobyl"
     },
-    "rev": "1e8e95794a355ee788ea90d564c5d8b113e576fd",
+    "rev": "c34ddfed9c7416a31eececd06d035354fa8c41bd",
     "screenshots": [
       "screenshots/loading.jpg",
       "screenshots/menu.jpg"
@@ -37,7 +38,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "1e8e95794a355ee788ea90d564c5d8b113e576fd:dde88b34",
+  "catalog_checked": "c34ddfed9c7416a31eececd06d035354fa8c41bd:dde88b34",
   "history": "history/gwd_menu_wall.18de2b36.json",
   "id": "gwd_menu_wall",
   "old_history": [

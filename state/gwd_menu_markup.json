@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "342aacda925aa6e559a44c1d6de81123c4df665d493520f2c616d69a31bec025",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "Menu — Mad Markup",
       "ru": "Меню Бешеная наценка"
     },
-    "rev": "cfff635539467f2f522304461d9734a5b59ef5f8",
+    "rev": "d24054a2d0332f1676bec3b9981125cfab402191",
     "screenshots": [
       "screenshots/menu.jpg",
       "screenshots/wide.jpg"
@@ -37,7 +38,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "cfff635539467f2f522304461d9734a5b59ef5f8:dde88b34",
+  "catalog_checked": "d24054a2d0332f1676bec3b9981125cfab402191:dde88b34",
   "history": "history/gwd_menu_markup.98d5ab98.json",
   "id": "gwd_menu_markup",
   "repo": "Global-War-Addons/gwd_menu_markup",

@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "4d4137f6600a88b8e79a19d1a45fb95f450fbb7f9070cbd4695283db78a8b2e4",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "Extended companions",
       "ru": "Расширенные компаньоны"
     },
-    "rev": "675beb3ada4b941051437d80c1aa009aac977e8a",
+    "rev": "24201ba78690d0b7efee778d3c0c70e191dd360c",
     "screenshots": [
       "screenshots/01_command_tiles.webp",
       "screenshots/02_dialog.webp",
@@ -40,7 +41,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "675beb3ada4b941051437d80c1aa009aac977e8a:dde88b34",
+  "catalog_checked": "24201ba78690d0b7efee778d3c0c70e191dd360c:dde88b34",
   "history": "history/gwd_companion_extended.8e118e53.json",
   "id": "gwd_companion_extended",
   "repo": "Global-War-Addons/gwd_companion_extended",

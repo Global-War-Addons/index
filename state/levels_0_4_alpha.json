@@ -9,7 +9,8 @@
       "": "description.md",
       "en": "description.en.md"
     },
-    "icon": "icon.png",
+    "icon": "icon.webp",
+    "icon_sha256": "ea65d93cac39d8e15dabd815d797eb92dbbc6d2c54f821159e4846cc9ea5a292",
     "license": "CC-BY-NC-4.0",
     "links": {
       "donate": "",
@@ -23,7 +24,7 @@
       "": "Locations 0.4-Alpha",
       "ru": "Локации 0.4-Alpha"
     },
-    "rev": "b1f9274c2e9f4ebdfa1d2e18eea17e491dc5ac94",
+    "rev": "e579d4673590ecbfbcaaea3d0010cfd1f2f5716a",
     "screenshots": [],
     "summary": {
       "": "Replaces the game world with the world of 0.4-Alpha: 43 levels, its own all.spawn and simulation",
@@ -33,7 +34,7 @@
       "locations"
     ]
   },
-  "catalog_checked": "b1f9274c2e9f4ebdfa1d2e18eea17e491dc5ac94:dde88b34",
+  "catalog_checked": "e579d4673590ecbfbcaaea3d0010cfd1f2f5716a:dde88b34",
   "history": "history/levels_0_4_alpha.7c37f1dc.json",
   "id": "levels_0_4_alpha",
   "repo": "Global-War-Addons/levels_0_4_alpha",
