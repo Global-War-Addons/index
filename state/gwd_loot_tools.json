@@ -22,7 +22,7 @@
       "": "Loot Tools",
       "ru": "Инструменты лута"
     },
-    "rev": "b178782298ab268100692f15b784f2e5671d6aed",
+    "rev": "7705e34a069c8386c13100aa9277d03886759f8c",
     "screenshots": [],
     "summary": {
       "": "Take all such / take all by a filter from corpses and boxes, combine multi-use items, disassemble weapons and armour into parts with tools, assemble repair kits",
@@ -33,7 +33,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "b178782298ab268100692f15b784f2e5671d6aed:58137500",
+  "catalog_checked": "7705e34a069c8386c13100aa9277d03886759f8c:58137500",
   "id": "gwd_loot_tools",
   "repo": "Global-War-Addons/gwd_loot_tools",
   "repo_id": 1513617555,
