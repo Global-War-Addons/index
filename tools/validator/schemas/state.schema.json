@@ -31,7 +31,14 @@
       "type": "string"
     },
     "catalog": {
-      "type": "object"
+      "type": "object",
+      "properties": {
+        "icon_sha256": {
+          "$ref": "#/$defs/sha256",
+          "minLength": 64,
+          "maxLength": 64
+        }
+      }
     },
     "catalog_errors": {
       "type": "array",

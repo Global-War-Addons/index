@@ -44,7 +44,7 @@ def _catalog_limit(path):
     only its name is passed on (catalog_unknown_file), it is never downloaded"""
     if path in ("addon.ltx", "catalog/catalog.ltx"):
         return limits.MANIFEST_MAX_BYTES
-    if path == "catalog/icon.png":
+    if path == catalog_meta.ICON_PATH:
         return limits.ICON_MAX_BYTES
     rel = path[len("catalog/"):]
     if catalog_meta.DESC_RE.match(rel):

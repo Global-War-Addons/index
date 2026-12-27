@@ -766,6 +766,8 @@ def render(idx, cfg, log, now=None):
                 "latest": latest}
         if card.get("permission"):
             item["permission"] = card["permission"]
+        if "icon_sha256" in card:
+            item["icon_sha256"] = card["icon_sha256"]
         addons.append(item)
     addons.sort(key=lambda a: a["id"])
     index = {"schema": 1, "generated_at": now, "source": cfg.source, "templates": cfg.templates,

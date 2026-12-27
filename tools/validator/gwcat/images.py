@@ -43,16 +43,22 @@ def _jpeg(data):
 
 
 def _webp(data):
+    if len(data) < 20:
+        return None, 0, 0
+    riff_end = struct.unpack_from("<I", data, 4)[0] + 8
+    size = struct.unpack_from("<I", data, 16)[0]
+    if not 20 + size + size % 2 <= riff_end <= len(data):
+        return None, 0, 0
     chunk = data[12:16]
-    if chunk == b"VP8 " and len(data) >= 30:
+    if chunk == b"VP8 " and size >= 10 and data[23:26] == b"\x9d\x01\x2a":
         w, h = struct.unpack("<HH", data[26:30])
         return "webp", w & 0x3FFF, h & 0x3FFF
-    if chunk == b"VP8L" and len(data) >= 25 and data[20] == 0x2F:
+    if chunk == b"VP8L" and size >= 5 and data[20] == 0x2F:
         b = data[21:25]
         w = 1 + (((b[1] & 0x3F) << 8) | b[0])
         h = 1 + (((b[3] & 0x0F) << 10) | (b[2] << 2) | ((b[1] & 0xC0) >> 6))
         return "webp", w, h
-    if chunk == b"VP8X" and len(data) >= 30:
+    if chunk == b"VP8X" and size == 10:
         w = 1 + int.from_bytes(data[24:27], "little")
         h = 1 + int.from_bytes(data[27:30], "little")
         return "webp", w, h

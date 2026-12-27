@@ -6,6 +6,7 @@ import os
 import shutil
 import subprocess
 import unittest
+from unittest.mock import patch
 
 import util
 from gwcat import index_build, indexcheck, newaddon, package, providers, strictjson
@@ -133,6 +134,16 @@ class IndexFlowTest(unittest.TestCase):
         rep = indexcheck.check(self.index)
         self.assertTrue(rep.ok, rep.to_text())
 
+    def test_index_size_budget(self):
+        self.render()
+        size = os.path.getsize(os.path.join(self.index, "index.json"))
+        with patch.object(indexcheck, "INDEX_MAX_BYTES", size):
+            report = indexcheck.check(self.index)
+            self.assertTrue(report.ok, report.to_text())
+            self.assertIn("index_near_limit", report.codes("warning"))
+        with patch.object(indexcheck, "INDEX_MAX_BYTES", size - 1):
+            self.assertIn("index_too_large", indexcheck.check(self.index).codes("error"))
+
     def test_flow(self):
         # 1. the first version waits for a moderator
         self.org.release("my_addon", "v1.0.0", self.addon("1.0.0"), body="first")
@@ -152,6 +163,8 @@ class IndexFlowTest(unittest.TestCase):
         self.assertEqual([a["id"] for a in ix["addons"]], ["my_addon"])
         a = ix["addons"][0]
         self.assertEqual(a["name"], {"": "My addon", "ru": "Мой аддон"})
+        self.assertEqual(a["icon"], "icon.webp")
+        self.assertEqual(a["icon_sha256"], strictjson.sha256_bytes(util.WEBP_256))
         self.assertEqual([e["v"] for e in a["latest"]], ["1.0.0"])
         self.assertEqual(a["latest"][0]["depends"], "")
         self.assertEqual(a["latest"][0]["assets"][0]["name"], "my_addon-1.0.0.zip")
@@ -306,6 +319,39 @@ class IndexFlowTest(unittest.TestCase):
         s = self.ingest()
         self.assertEqual(s["backfilled"], [])
         self.assertNotIn("games", self.state()["versions"]["1.0.0"]["manifest"])
+
+    def test_legacy_icon_until_the_author_updates_the_catalog(self):
+        self.org.release("my_addon", "v1.0.0", self.addon("1.0.0"))
+        self.ingest()
+        index_build.review(self.idx, "my_addon", "1.0.0", "approve", now=T0)
+
+        # A card published by the old validator at the same commit is still valid.
+        old = self.state()
+        old["catalog"]["icon"] = "icon.png"
+        del old["catalog"]["icon_sha256"]
+        self.idx.save_state(old)
+        self.ingest()
+        self.assertTrue(self.render())
+        card = self.index_json()["addons"][0]
+        self.assertEqual(card["icon"], "icon.png")
+        self.assertNotIn("icon_sha256", card)
+        self.assert_consistent()
+
+        self.tmp.write("org/my_addon/head/catalog/description.md", "updated")
+        self.ingest()
+        self.assertTrue(self.render())
+        new = self.index_json()["addons"][0]
+        self.assertNotEqual(card["rev"], new["rev"])
+        self.assertEqual(new["icon"], "icon.webp")
+        self.assertEqual(new["icon_sha256"], strictjson.sha256_bytes(util.WEBP_256))
+        self.assert_consistent()
+
+        self.tmp.write("org/my_addon/head/catalog/description.md", "updated again")
+        self.ingest()
+        self.assertTrue(self.render())
+        again = self.index_json()["addons"][0]
+        self.assertNotEqual(new["rev"], again["rev"])
+        self.assertEqual(new["icon_sha256"], again["icon_sha256"])
 
     def test_bad_catalog_keeps_the_old_card(self):
         self.org.release("my_addon", "v1.0.0", self.addon("1.0.0"))
