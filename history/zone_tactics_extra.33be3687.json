@@ -1,0 +1,31 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "zone_tactics_extra-0.1.0.zip",
+        "sha256": "08c182d43fcccda26a06920ec9c77d77996869c0a3b6962f38b8ae4015bad789",
+        "size": 72206
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-29",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Первый выпуск Zone Tactics Extra для Global-War-Dev\n\nАдаптация [Zone Tactics от Shakle](https://github.com/Shakle/zonetactics) для встроенной тактики отрядов GlobalWar.\n\n- Гарнизоны восполняют потери, отряды преследуют противников и присылают донесения в ПДА.\n- Гибель лидера может изменить принадлежность территорий.\n- Добавлены механики ранений, помощи бойцам и зомбирования.\n\nПеред включением сохраните игру в отдельный слот. Изменения в мире сохраняются после отключения аддона. Не включайте одновременно оригинальный Zone Tactics.\n\nНастройки модулей находятся в `gamedata/configs/ai_tweaks/ztx_gw_squad_combat.ltx`. После изменений перезапустите игру.\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 245931,
+    "tag": "v0.1.0",
+    "v": "0.1.0",
+    "yanked": false
+  }
+]
