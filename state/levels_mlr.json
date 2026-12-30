@@ -24,7 +24,7 @@
       "": "MLR locations",
       "ru": "Локации MLR"
     },
-    "rev": "81933b276e5384db018c5d11fb23fc556deaaf5c",
+    "rev": "ded200346bb60b853420951197e8acd2ad1cf960",
     "screenshots": [],
     "summary": {
       "": "Replaces the game world with the MLR world: 18 levels, its own all.spawn and simulation",
@@ -34,9 +34,15 @@
       "locations"
     ]
   },
-  "catalog_checked": "81933b276e5384db018c5d11fb23fc556deaaf5c:58137500",
-  "history": "history/levels_mlr.b9d259f7.json",
+  "catalog_checked": "ded200346bb60b853420951197e8acd2ad1cf960:58137500",
+  "history": "history/levels_mlr.a0592712.json",
   "id": "levels_mlr",
+  "old_history": [
+    {
+      "file": "history/levels_mlr.b9d259f7.json",
+      "replaced_at": "2026-12-30T21:13:32Z"
+    }
+  ],
   "repo": "Global-War-Addons/levels_mlr",
   "repo_id": 1504904031,
   "schema": 1,
@@ -89,6 +95,57 @@
       "status": "listed",
       "tag": "v0.1.0",
       "unpacked_size": 2153190259
+    },
+    "0.1.1": {
+      "assets": [
+        {
+          "id": 974094179,
+          "name": "levels_mlr-0.1.1.part1.zip",
+          "sha256": "cba39d6679ce441204f3ff5949abed880658d18b778b88c747c0d408510f4fdd",
+          "size": 431193226,
+          "updated_at": "2026-12-30T21:12:17Z"
+        },
+        {
+          "id": 974094184,
+          "name": "levels_mlr-0.1.1.part2.zip",
+          "sha256": "4e94dd4944256a5cf821dfd576a30d0f11e5b57cd5ccf361850c35e717ff536e",
+          "size": 396340419,
+          "updated_at": "2026-12-30T21:11:48Z"
+        },
+        {
+          "id": 974094170,
+          "name": "levels_mlr-0.1.1.part3.zip",
+          "sha256": "8a073707742013c1abca647a5717395b95441a238665e216b91f524bbefe721e",
+          "size": 97982767,
+          "updated_at": "2026-12-30T21:10:09Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-30T21:13:00Z",
+      "date": "2026-12-30",
+      "files": "files/levels_mlr/0.1.1.json",
+      "game": "",
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 1,
+        "type": "location"
+      },
+      "merge_files": 0,
+      "notes": "Исправлены отсутствующие карты рельефа текстур локаций. Обновлены русские и английские строки.",
+      "pre": false,
+      "release_id": 504521053,
+      "scanner": [],
+      "status": "listed",
+      "tag": "v0.1.1",
+      "unpacked_size": 2154934096
     }
   }
 }
