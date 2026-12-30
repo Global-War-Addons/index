@@ -24,7 +24,7 @@
       "": "Locations 0.3-Alpha",
       "ru": "Локации 0.3-Alpha"
     },
-    "rev": "62326b945d1a171b31c09f3104dfeac406fa77e6",
+    "rev": "65308e1033c4abf86f2dfab75284cd9bcde50521",
     "screenshots": [],
     "summary": {
       "": "Replaces the game world with the world of 0.3-Alpha: 42 levels, its own all.spawn and simulation",
@@ -34,9 +34,15 @@
       "locations"
     ]
   },
-  "catalog_checked": "62326b945d1a171b31c09f3104dfeac406fa77e6:58137500",
-  "history": "history/levels_0_3_alpha.e895e11c.json",
+  "catalog_checked": "65308e1033c4abf86f2dfab75284cd9bcde50521:58137500",
+  "history": "history/levels_0_3_alpha.a169899a.json",
   "id": "levels_0_3_alpha",
+  "old_history": [
+    {
+      "file": "history/levels_0_3_alpha.e895e11c.json",
+      "replaced_at": "2026-12-30T21:31:41Z"
+    }
+  ],
   "repo": "Global-War-Addons/levels_0_3_alpha",
   "repo_id": 1504903945,
   "schema": 1,
@@ -110,6 +116,113 @@
       "status": "listed",
       "tag": "v0.1.0",
       "unpacked_size": 10001819146
+    },
+    "0.1.1": {
+      "assets": [
+        {
+          "id": 974102598,
+          "name": "levels_0_3_alpha-0.1.1.part1.zip",
+          "sha256": "bd2fb2336ff777a13d3521aa4306ee9a15a64481cbcf75c325ec3cd47daff54c",
+          "size": 417745812,
+          "updated_at": "2026-12-30T21:15:38Z"
+        },
+        {
+          "id": 974102595,
+          "name": "levels_0_3_alpha-0.1.1.part2.zip",
+          "sha256": "e8c0ee0f60b71d5320c21068c100325239e51e5da8834f9401768170ab21f537",
+          "size": 425926650,
+          "updated_at": "2026-12-30T21:15:52Z"
+        },
+        {
+          "id": 974102593,
+          "name": "levels_0_3_alpha-0.1.1.part3.zip",
+          "sha256": "d5239ed2d9193d710104145b9d40c4a2dcca255d0024f013a4aa6eb0de2d2b20",
+          "size": 447036792,
+          "updated_at": "2026-12-30T21:15:50Z"
+        },
+        {
+          "id": 974120978,
+          "name": "levels_0_3_alpha-0.1.1.part4.zip",
+          "sha256": "691dc173e3a080bd94426e987ca753f03143f985cb36e1795a136c23d909266c",
+          "size": 398244339,
+          "updated_at": "2026-12-30T21:19:25Z"
+        },
+        {
+          "id": 974121682,
+          "name": "levels_0_3_alpha-0.1.1.part5.zip",
+          "sha256": "0f98d2a3eaee032620c33fe2160925f15afbd035d06428f593ea4c57cce1f4ac",
+          "size": 407667259,
+          "updated_at": "2026-12-30T21:19:41Z"
+        },
+        {
+          "id": 974121790,
+          "name": "levels_0_3_alpha-0.1.1.part6.zip",
+          "sha256": "25e00f5ff05f30020e14afbb9d67545e3b0ad3378abcc9d955b4166f8ba4fdbb",
+          "size": 351956877,
+          "updated_at": "2026-12-30T21:19:35Z"
+        },
+        {
+          "id": 974136791,
+          "name": "levels_0_3_alpha-0.1.1.part7.zip",
+          "sha256": "55295790d393179ebe5e92e6be8a25d519ba258a54515a936f12987dde568f7d",
+          "size": 410184592,
+          "updated_at": "2026-12-30T21:23:22Z"
+        },
+        {
+          "id": 974137513,
+          "name": "levels_0_3_alpha-0.1.1.part8.zip",
+          "sha256": "a60220b360cbe77600ca7617c839b5b5a7d45e651c49931272672d7bbc2ae28b",
+          "size": 406617904,
+          "updated_at": "2026-12-30T21:23:42Z"
+        },
+        {
+          "id": 974137876,
+          "name": "levels_0_3_alpha-0.1.1.part9.zip",
+          "sha256": "2d509206619ff57cb84e55f807e611cb06e8c4c7168ef17ac76998eac7f92882",
+          "size": 513259335,
+          "updated_at": "2026-12-30T21:24:43Z"
+        },
+        {
+          "id": 974156067,
+          "name": "levels_0_3_alpha-0.1.1.part10.zip",
+          "sha256": "0bf832c78e168b907be680939dbe3cb55119763e6a6fc7e1bbc49641848a96d1",
+          "size": 505829101,
+          "updated_at": "2026-12-30T21:25:41Z"
+        },
+        {
+          "id": 974157526,
+          "name": "levels_0_3_alpha-0.1.1.part11.zip",
+          "sha256": "94b2f826e8d455e73ee816247f91dfd5474cdfd4a13613350832047390b725e1",
+          "size": 180578057,
+          "updated_at": "2026-12-30T21:24:57Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2026-12-30T21:28:52Z",
+      "date": "2026-12-30",
+      "files": "files/levels_0_3_alpha/0.1.1.json",
+      "game": "",
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 1,
+        "type": "location"
+      },
+      "merge_files": 0,
+      "notes": "Исправлены отсутствующие карты рельефа текстур локаций.",
+      "pre": false,
+      "release_id": 504523901,
+      "scanner": [],
+      "status": "listed",
+      "tag": "v0.1.1",
+      "unpacked_size": 10007544770
     }
   }
 }

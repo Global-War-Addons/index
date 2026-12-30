@@ -1,0 +1,144 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.1.part1.zip",
+        "sha256": "bd2fb2336ff777a13d3521aa4306ee9a15a64481cbcf75c325ec3cd47daff54c",
+        "size": 417745812
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.1.part2.zip",
+        "sha256": "e8c0ee0f60b71d5320c21068c100325239e51e5da8834f9401768170ab21f537",
+        "size": 425926650
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.1.part3.zip",
+        "sha256": "d5239ed2d9193d710104145b9d40c4a2dcca255d0024f013a4aa6eb0de2d2b20",
+        "size": 447036792
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.1.part4.zip",
+        "sha256": "691dc173e3a080bd94426e987ca753f03143f985cb36e1795a136c23d909266c",
+        "size": 398244339
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.1.part5.zip",
+        "sha256": "0f98d2a3eaee032620c33fe2160925f15afbd035d06428f593ea4c57cce1f4ac",
+        "size": 407667259
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.1.part6.zip",
+        "sha256": "25e00f5ff05f30020e14afbb9d67545e3b0ad3378abcc9d955b4166f8ba4fdbb",
+        "size": 351956877
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.1.part7.zip",
+        "sha256": "55295790d393179ebe5e92e6be8a25d519ba258a54515a936f12987dde568f7d",
+        "size": 410184592
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.1.part8.zip",
+        "sha256": "a60220b360cbe77600ca7617c839b5b5a7d45e651c49931272672d7bbc2ae28b",
+        "size": 406617904
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.1.part9.zip",
+        "sha256": "2d509206619ff57cb84e55f807e611cb06e8c4c7168ef17ac76998eac7f92882",
+        "size": 513259335
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.1.part10.zip",
+        "sha256": "0bf832c78e168b907be680939dbe3cb55119763e6a6fc7e1bbc49641848a96d1",
+        "size": 505829101
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.1.part11.zip",
+        "sha256": "94b2f826e8d455e73ee816247f91dfd5474cdfd4a13613350832047390b725e1",
+        "size": 180578057
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-30",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Исправлены отсутствующие карты рельефа текстур локаций.",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 1,
+    "size": 10007544770,
+    "tag": "v0.1.1",
+    "v": "0.1.1",
+    "yanked": false
+  },
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.0.part1.zip",
+        "sha256": "64b2cb11358b6d16250169490160738a302e68796b34547951782d2e2566164b",
+        "size": 921000825
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.0.part2.zip",
+        "sha256": "f160a37ad4663756f9f31d758a9987766815e5701eb3572cf4eab0db41adad92",
+        "size": 938248209
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.0.part3.zip",
+        "sha256": "aabd89951e0e8ccd777b4db7d2e35598ae5a55f3722ac85b108cf1af032a62d2",
+        "size": 867347113
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.0.part4.zip",
+        "sha256": "72c451d79ac7215ea05037fb47b4e4e195bb567bc528125ed7dc3d308f955023",
+        "size": 919613881
+      },
+      {
+        "kind": "content",
+        "name": "levels_0_3_alpha-0.1.0.part5.zip",
+        "sha256": "2b41cc5dda00b1e4505116ac3ad30311e88f5ccf9dfbb6914bf747a9bbafbd97",
+        "size": 926483462
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-26",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 1,
+    "size": 10001819146,
+    "tag": "v0.1.0",
+    "v": "0.1.0",
+    "yanked": false
+  }
+]
