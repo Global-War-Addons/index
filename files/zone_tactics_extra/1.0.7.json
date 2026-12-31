@@ -1,0 +1,494 @@
+{
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 10159
+    },
+    {
+      "path": "README.EN.md",
+      "size": 2194
+    },
+    {
+      "path": "README.md",
+      "size": 11467
+    },
+    {
+      "path": "addon.ltx",
+      "size": 173
+    },
+    {
+      "path": "gamedata/configs/ai_tweaks/gw_smart_cover_models.ltx",
+      "size": 223278
+    },
+    {
+      "path": "gamedata/configs/ai_tweaks/gw_squad_combat.ltx",
+      "size": 35524
+    },
+    {
+      "path": "gamedata/configs/ai_tweaks/mod_xr_danger_ztx.ltx",
+      "size": 411
+    },
+    {
+      "path": "gamedata/configs/ai_tweaks/mod_xr_eat_medkit_ztx.ltx",
+      "size": 240
+    },
+    {
+      "path": "gamedata/configs/ai_tweaks/mod_xr_gather_items_ztx.ltx",
+      "size": 78
+    },
+    {
+      "path": "gamedata/configs/ai_tweaks/mod_xrs_facer_ztx.ltx",
+      "size": 1014
+    },
+    {
+      "path": "gamedata/configs/ai_tweaks/ztx_gw_hit_fx.ltx",
+      "size": 1998
+    },
+    {
+      "path": "gamedata/configs/misc/armament/mod_alfa_ztx.ltx",
+      "size": 471
+    },
+    {
+      "path": "gamedata/configs/misc/armament/mod_killer_ztx.ltx",
+      "size": 411
+    },
+    {
+      "path": "gamedata/configs/misc/armament/mod_monolith_ztx.ltx",
+      "size": 199
+    },
+    {
+      "path": "gamedata/configs/misc/armament/mod_velhan_ztx.ltx",
+      "size": 714
+    },
+    {
+      "path": "gamedata/configs/misc/armament/mod_vgr_ztx.ltx",
+      "size": 1136
+    },
+    {
+      "path": "gamedata/configs/misc/mod_secret_jupiter_ztx.ltx",
+      "size": 266
+    },
+    {
+      "path": "gamedata/configs/misc/mod_secret_zaton_ztx.ltx",
+      "size": 142
+    },
+    {
+      "path": "gamedata/configs/misc/mod_simulation_objects_props_ztx.ltx",
+      "size": 336
+    },
+    {
+      "path": "gamedata/configs/misc/sound/mod_script_sound_ztx.ltx",
+      "size": 2796
+    },
+    {
+      "path": "gamedata/configs/misc/trade/mod_trade_alfa_wpn_ztx.ltx",
+      "size": 542
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/mod_base_ztx.ltx",
+      "size": 160
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/mod_outfits_ztx.ltx",
+      "size": 125
+    },
+    {
+      "path": "gamedata/configs/mod_system_ztx.ltx",
+      "size": 2601
+    },
+    {
+      "path": "gamedata/configs/mod_system_ztx_combat.ltx",
+      "size": 2436
+    },
+    {
+      "path": "gamedata/configs/mod_system_ztx_fire.ltx",
+      "size": 4453
+    },
+    {
+      "path": "gamedata/configs/mod_system_ztx_items.ltx",
+      "size": 860
+    },
+    {
+      "path": "gamedata/configs/scripts/jupiter/smart/mod_jup_factory_enter_ztx.ltx",
+      "size": 92
+    },
+    {
+      "path": "gamedata/configs/scripts/limansk/smart/mod_lim_yard_ztx.ltx",
+      "size": 431
+    },
+    {
+      "path": "gamedata/configs/scripts/red_forest/smart/mod_red_bridge_right_ztx.ltx",
+      "size": 539
+    },
+    {
+      "path": "gamedata/configs/scripts/red_forest/smart/mod_red_camp_north_forester_ztx.ltx",
+      "size": 623
+    },
+    {
+      "path": "gamedata/configs/scripts/red_forest/smart/mod_red_camp_south_forester_ztx.ltx",
+      "size": 623
+    },
+    {
+      "path": "gamedata/configs/scripts/red_forest/smart/mod_red_firezone_ztx.ltx",
+      "size": 491
+    },
+    {
+      "path": "gamedata/configs/scripts/red_forest/smart/mod_red_forestcamp_ztx.ltx",
+      "size": 515
+    },
+    {
+      "path": "gamedata/configs/scripts/yantar/smart/mod_yan_ecolog_bunker_ztx.ltx",
+      "size": 137
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_ztx.xml",
+      "size": 2784
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_ztx.xml",
+      "size": 3480
+    },
+    {
+      "path": "gamedata/configs/ui/zone_tactics_extra_menu.xml",
+      "size": 153
+    },
+    {
+      "path": "gamedata/scripts/ai_stalker.script",
+      "size": 9446
+    },
+    {
+      "path": "gamedata/scripts/axr_fight_from_cover.script",
+      "size": 15256
+    },
+    {
+      "path": "gamedata/scripts/axr_npc_vs_box.script",
+      "size": 15005
+    },
+    {
+      "path": "gamedata/scripts/axr_stalker_panic.script",
+      "size": 18569
+    },
+    {
+      "path": "gamedata/scripts/axr_turn_on_campfire.script",
+      "size": 16793
+    },
+    {
+      "path": "gamedata/scripts/gulag_general.script",
+      "size": 69828
+    },
+    {
+      "path": "gamedata/scripts/gw_combat_log.script",
+      "size": 13668
+    },
+    {
+      "path": "gamedata/scripts/gw_companion_alert.script",
+      "size": 6173
+    },
+    {
+      "path": "gamedata/scripts/gw_smart_cover.script",
+      "size": 92199
+    },
+    {
+      "path": "gamedata/scripts/gw_smart_cover_profiles.script",
+      "size": 6184
+    },
+    {
+      "path": "gamedata/scripts/gw_squad_combat.script",
+      "size": 1189132
+    },
+    {
+      "path": "gamedata/scripts/gw_squad_tactics.script",
+      "size": 109578
+    },
+    {
+      "path": "gamedata/scripts/move_mgr.script",
+      "size": 32392
+    },
+    {
+      "path": "gamedata/scripts/ph_door.script",
+      "size": 36989
+    },
+    {
+      "path": "gamedata/scripts/post_combat_idle.script",
+      "size": 15084
+    },
+    {
+      "path": "gamedata/scripts/rx_ff.script",
+      "size": 28786
+    },
+    {
+      "path": "gamedata/scripts/smart_covers.script",
+      "size": 1722
+    },
+    {
+      "path": "gamedata/scripts/smart_covers_loophole_crouch_front_left.script",
+      "size": 2528
+    },
+    {
+      "path": "gamedata/scripts/smart_covers_loophole_crouch_front_right.script",
+      "size": 2540
+    },
+    {
+      "path": "gamedata/scripts/smart_covers_loophole_stand_front_left.script",
+      "size": 2515
+    },
+    {
+      "path": "gamedata/scripts/smart_covers_loophole_stand_front_right.script",
+      "size": 2527
+    },
+    {
+      "path": "gamedata/scripts/state_lib.script",
+      "size": 26310
+    },
+    {
+      "path": "gamedata/scripts/state_mgr.script",
+      "size": 63181
+    },
+    {
+      "path": "gamedata/scripts/state_mgr_animation.script",
+      "size": 23632
+    },
+    {
+      "path": "gamedata/scripts/state_mgr_animation_list.script",
+      "size": 31844
+    },
+    {
+      "path": "gamedata/scripts/state_mgr_animstate.script",
+      "size": 4631
+    },
+    {
+      "path": "gamedata/scripts/state_mgr_direction.script",
+      "size": 8853
+    },
+    {
+      "path": "gamedata/scripts/state_mgr_goap.script",
+      "size": 36971
+    },
+    {
+      "path": "gamedata/scripts/state_mgr_movement.script",
+      "size": 11592
+    },
+    {
+      "path": "gamedata/scripts/state_mgr_weapon.script",
+      "size": 21533
+    },
+    {
+      "path": "gamedata/scripts/xr_animpoint.script",
+      "size": 37044
+    },
+    {
+      "path": "gamedata/scripts/xr_animpoint_predicates.script",
+      "size": 12415
+    },
+    {
+      "path": "gamedata/scripts/xr_camper.script",
+      "size": 31789
+    },
+    {
+      "path": "gamedata/scripts/xr_campfire_point.script",
+      "size": 17289
+    },
+    {
+      "path": "gamedata/scripts/xr_combat.script",
+      "size": 5157
+    },
+    {
+      "path": "gamedata/scripts/xr_combat_camper.script",
+      "size": 6032
+    },
+    {
+      "path": "gamedata/scripts/xr_combat_ignore.script",
+      "size": 24203
+    },
+    {
+      "path": "gamedata/scripts/xr_combat_zombied.script",
+      "size": 19455
+    },
+    {
+      "path": "gamedata/scripts/xr_corpse_detection.script",
+      "size": 32550
+    },
+    {
+      "path": "gamedata/scripts/xr_cover.script",
+      "size": 21151
+    },
+    {
+      "path": "gamedata/scripts/xr_danger.script",
+      "size": 73210
+    },
+    {
+      "path": "gamedata/scripts/xr_eat_medkit.script",
+      "size": 5464
+    },
+    {
+      "path": "gamedata/scripts/xr_gather_items.script",
+      "size": 27576
+    },
+    {
+      "path": "gamedata/scripts/xr_help_wounded.script",
+      "size": 45979
+    },
+    {
+      "path": "gamedata/scripts/xr_meet.script",
+      "size": 43071
+    },
+    {
+      "path": "gamedata/scripts/xr_motivator.script",
+      "size": 44914
+    },
+    {
+      "path": "gamedata/scripts/xr_patrol.script",
+      "size": 35518
+    },
+    {
+      "path": "gamedata/scripts/xr_reach_task.script",
+      "size": 94875
+    },
+    {
+      "path": "gamedata/scripts/xr_smartcover.script",
+      "size": 13662
+    },
+    {
+      "path": "gamedata/scripts/xr_sound.script",
+      "size": 21283
+    },
+    {
+      "path": "gamedata/scripts/xr_walker.script",
+      "size": 13574
+    },
+    {
+      "path": "gamedata/scripts/xr_wounded.script",
+      "size": 43704
+    },
+    {
+      "path": "gamedata/scripts/xrs_facer.script",
+      "size": 25223
+    },
+    {
+      "path": "gamedata/scripts/xrs_kill_wounded.script",
+      "size": 27763
+    },
+    {
+      "path": "gamedata/scripts/zone_tactics_extra_main.script",
+      "size": 15363
+    },
+    {
+      "path": "gamedata/scripts/ztx/base_rules.script",
+      "size": 3324
+    },
+    {
+      "path": "gamedata/scripts/ztx/campaign.script",
+      "size": 7391
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_ai_medkits.script",
+      "size": 9143
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_combat_wounds.script",
+      "size": 10168
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_garrison_balance.script",
+      "size": 12921
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_hit_fx.script",
+      "size": 41058
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_squad_hunt.script",
+      "size": 19070
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_squad_refill.script",
+      "size": 12532
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_squad_reports.script",
+      "size": 16209
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_squad_roster.script",
+      "size": 1522
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_zombied.script",
+      "size": 61826
+    },
+    {
+      "path": "gamedata/scripts/ztx/menu.script",
+      "size": 1865
+    },
+    {
+      "path": "gamedata/scripts/ztx/relation_guard.script",
+      "size": 5580
+    }
+  ],
+  "id": "zone_tactics_extra",
+  "merge": {
+    "algo": "gw-merge/2",
+    "file": "1.0.7.merge.json",
+    "sha256": "3bd0617c63db7fb9da4f74abd2e0e9adebed90b15b05b2415efdd42b688650a9",
+    "size": 1876275
+  },
+  "replaces": {
+    "count": 48,
+    "files": [
+      "gamedata/scripts/ai_stalker.script",
+      "gamedata/scripts/axr_fight_from_cover.script",
+      "gamedata/scripts/axr_npc_vs_box.script",
+      "gamedata/scripts/axr_stalker_panic.script",
+      "gamedata/scripts/axr_turn_on_campfire.script",
+      "gamedata/scripts/gulag_general.script",
+      "gamedata/scripts/move_mgr.script",
+      "gamedata/scripts/ph_door.script",
+      "gamedata/scripts/post_combat_idle.script",
+      "gamedata/scripts/rx_ff.script",
+      "gamedata/scripts/smart_covers.script",
+      "gamedata/scripts/smart_covers_loophole_crouch_front_left.script",
+      "gamedata/scripts/smart_covers_loophole_crouch_front_right.script",
+      "gamedata/scripts/smart_covers_loophole_stand_front_left.script",
+      "gamedata/scripts/smart_covers_loophole_stand_front_right.script",
+      "gamedata/scripts/state_lib.script",
+      "gamedata/scripts/state_mgr.script",
+      "gamedata/scripts/state_mgr_animation.script",
+      "gamedata/scripts/state_mgr_animation_list.script",
+      "gamedata/scripts/state_mgr_animstate.script",
+      "gamedata/scripts/state_mgr_direction.script",
+      "gamedata/scripts/state_mgr_goap.script",
+      "gamedata/scripts/state_mgr_movement.script",
+      "gamedata/scripts/state_mgr_weapon.script",
+      "gamedata/scripts/xr_animpoint.script",
+      "gamedata/scripts/xr_animpoint_predicates.script",
+      "gamedata/scripts/xr_camper.script",
+      "gamedata/scripts/xr_campfire_point.script",
+      "gamedata/scripts/xr_combat.script",
+      "gamedata/scripts/xr_combat_camper.script",
+      "gamedata/scripts/xr_combat_ignore.script",
+      "gamedata/scripts/xr_combat_zombied.script",
+      "gamedata/scripts/xr_corpse_detection.script",
+      "gamedata/scripts/xr_cover.script",
+      "gamedata/scripts/xr_danger.script",
+      "gamedata/scripts/xr_eat_medkit.script",
+      "gamedata/scripts/xr_gather_items.script",
+      "gamedata/scripts/xr_help_wounded.script",
+      "gamedata/scripts/xr_meet.script",
+      "gamedata/scripts/xr_motivator.script",
+      "gamedata/scripts/xr_patrol.script",
+      "gamedata/scripts/xr_reach_task.script",
+      "gamedata/scripts/xr_smartcover.script",
+      "gamedata/scripts/xr_sound.script",
+      "gamedata/scripts/xr_walker.script",
+      "gamedata/scripts/xr_wounded.script",
+      "gamedata/scripts/xrs_facer.script",
+      "gamedata/scripts/xrs_kill_wounded.script"
+    ],
+    "game": "2026.12.31-Dev.111241519",
+    "texts": 48,
+    "truncated": false
+  },
+  "schema": 1,
+  "tag": "v1.0.7",
+  "version": "1.0.7"
+}

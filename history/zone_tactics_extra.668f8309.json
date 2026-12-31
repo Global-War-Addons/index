@@ -1,0 +1,89 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "zone_tactics_extra-1.0.7.zip",
+        "sha256": "23ed1c6b450d3facd20b41ad06fdd61102771bd5fb9b7cc7fa0aca49887af273",
+        "size": 720127
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "gw_npc",
+    "date": "2026-12-31",
+    "depends": "",
+    "game": "2026.12.31-Dev.111241519",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 48,
+    "notes": "**Тактика Зоны — Extra 1.0.7: полный бой отрядов**\n\n**Сначала выключите в лаунчере аддон `gw_npc` (страница «Аддоны»), потом обновляйтесь.** Вместе они не работают: `gw_npc` сам управляет движением бойцов, и лаунчер не даст поставить 1.0.7, пока он включён.\n\nНужна Global War Dev 2026.12.31 или новее. Перед обновлением сохраните игру в отдельный слот.\n\n- Отряды воюют по правилам Zone Tactics: делят роли, штурмуют и обороняют точки, держат укрытия, зачищают здания, добивают врагов и помогают своим раненым. Встроенная тактика Global War при этом выключена.\n- Вернуть встроенную тактику можно в настройках игры: вкладка «Тактика Зоны — Extra», «Полный бой отрядов». Выбор действует после загрузки сохранения или новой игры.\n- В режиме командования боец с вашим личным приказом выполняет его и не слушает тактику отряда, пока приказ действует.\n- Случайные попадания по своим и нейтралам в бою меньше портят отношения.\n- Внизу главного меню видны название и версия аддона.\n- Музыка в меню слышна и на малой громкости: теперь она зависит только от ползунка «Громкость музыки».\n- Новые иконка и обложка.\n\nНастройки модулей теперь лежат в `gamedata/configs/ai_tweaks/gw_squad_combat.ltx`. Если вы меняли `ztx_gw_squad_combat.ltx` из 1.0.6, перенесите свои значения.\n\n---\n\n**Zone Tactics Extra 1.0.7: full squad combat**\n\n**Turn off the addon `gw_npc` in the launcher first (the addons page), then update.** They do not work together: `gw_npc` moves the fighters itself, and the launcher refuses 1.0.7 while it is on.\n\nRequires Global War Dev 2026.12.31 or newer. Save the game in a separate slot before the update.\n\n- Squads fight by the rules of Zone Tactics: they share roles, assault and defend points, hold cover, clear buildings, finish enemies and help their wounded. The built-in tactics of Global War are off meanwhile.\n- To bring the built-in tactics back, open the game options, the \"Zone Tactics Extra\" tab, \"Full squad combat\". The choice takes effect after loading a save or starting a new game.\n- In the command mode a fighter with your direct order follows it and leaves squad tactics while the order lasts.\n- Accidental hits on friends and neutrals in a fight hurt relations less.\n- The main menu shows the name and version of the addon.\n- The menu music can be heard at low volume: it now follows only the music volume slider.\n- New icon and cover.\n\nThe settings of the modules are now in `gamedata/configs/ai_tweaks/gw_squad_combat.ltx`. If you changed `ztx_gw_squad_combat.ltx` of 1.0.6, carry your values over.\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 3170386,
+    "tag": "v1.0.7",
+    "v": "1.0.7",
+    "yanked": false
+  },
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "zone_tactics_extra-1.0.6.zip",
+        "sha256": "1c6b25bcf148d04a5be97bb7cf95655e47cf73a43a7ee6505edb23c5d23ef2b7",
+        "size": 82004
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-31",
+    "depends": "",
+    "game": "2026.12.31-Dev.111241519",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "**Тактика Зоны — Extra 1.0.6, Патч 1 включён**\n\nАддон догнал Zone Tactics 1.0.6 - Патч 1. Формат сохранений не менялся, но перед обновлением сохраните игру в отдельный слот.\n\n- Баланс стрельбы NPC из Zone Tactics: очереди длиннее, паузы короче, разброс больше. Прицел и опыт бойца влияют на точность сильнее. Чтобы оставить стрельбу Global War, переименуйте `gamedata/configs/mod_system_ztx_fire.ltx` в `.disabled`.\n- Торговцы, механики, бармены, медики и проводники не ввязываются в дальний бой. Они отвечают врагу вблизи и тому, кто в них попал.\n- На шести точках Лиманска и Рыжего леса бойцы снова занимают места у костра.\n- В «Своей войне» сразу выбрана ваша сложность, выход из окна новой игры её не сбрасывает.\n- Опция «Меткие НПС» действует и после загрузки игры, с более мягкими значениями.\n- На телах видны следы пуль.\n- Исправлены торговля экзоскелетом военных, прицелы у торговца «Альфы», четыре тайника и восемь иконок прицелов и глушителя.\n\nНовые переключатели `ztx_service`, `ztx_aim` и `ztx_difficulty` находятся в `gamedata/configs/ai_tweaks/ztx_gw_squad_combat.ltx`. После изменений перезапустите игру.\n\n---\n\n**Zone Tactics Extra 1.0.6, Patch 1 included**\n\nThe addon catches up with Zone Tactics 1.0.6 - Patch 1. The save format has not changed, still save the game in a separate slot before the update.\n\n- The NPC shooting balance of Zone Tactics: longer bursts, shorter pauses, wider spread. A scope and experience matter more for accuracy. To keep the shooting of Global War, rename `gamedata/configs/mod_system_ztx_fire.ltx` to `.disabled`.\n- Traders, mechanics, barmen, medics and explorers stay out of distant fights. They answer an enemy close by and the one who has hit them.\n- Fighters take their places at the campfires of six points in Limansk and the Red Forest again.\n- \"Custom War\" starts with your difficulty selected, and closing the new game window no longer resets it.\n- The \"Accurate NPCs\" option also works after a game is loaded, with milder values.\n- Bullet marks are visible on bodies.\n- Fixed: trade of the military exoskeleton, scopes of the Alpha trader, four stashes and eight icons of scopes and a silencer.\n\nNew switches `ztx_service`, `ztx_aim` and `ztx_difficulty` are in `gamedata/configs/ai_tweaks/ztx_gw_squad_combat.ltx`. Restart the game after a change.\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 266379,
+    "tag": "v1.0.6",
+    "v": "1.0.6",
+    "yanked": false
+  },
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "zone_tactics_extra-0.1.0.zip",
+        "sha256": "08c182d43fcccda26a06920ec9c77d77996869c0a3b6962f38b8ae4015bad789",
+        "size": 72206
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-29",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Первый выпуск Zone Tactics Extra для Global-War-Dev\n\nАдаптация [Zone Tactics от Shakle](https://github.com/Shakle/zonetactics) для встроенной тактики отрядов GlobalWar.\n\n- Гарнизоны восполняют потери, отряды преследуют противников и присылают донесения в ПДА.\n- Гибель лидера может изменить принадлежность территорий.\n- Добавлены механики ранений, помощи бойцам и зомбирования.\n\nПеред включением сохраните игру в отдельный слот. Изменения в мире сохраняются после отключения аддона. Не включайте одновременно оригинальный Zone Tactics.\n\nНастройки модулей находятся в `gamedata/configs/ai_tweaks/ztx_gw_squad_combat.ltx`. После изменений перезапустите игру.\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 245931,
+    "tag": "v0.1.0",
+    "v": "0.1.0",
+    "yanked": false
+  }
+]
