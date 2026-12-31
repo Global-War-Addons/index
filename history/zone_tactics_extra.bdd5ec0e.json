@@ -1,0 +1,60 @@
+[
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "zone_tactics_extra-1.0.6.zip",
+        "sha256": "1c6b25bcf148d04a5be97bb7cf95655e47cf73a43a7ee6505edb23c5d23ef2b7",
+        "size": 82004
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-31",
+    "depends": "",
+    "game": "2026.12.31-Dev.111241519",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "**Тактика Зоны — Extra 1.0.6, Патч 1 включён**\n\nАддон догнал Zone Tactics 1.0.6 - Патч 1. Формат сохранений не менялся, но перед обновлением сохраните игру в отдельный слот.\n\n- Баланс стрельбы NPC из Zone Tactics: очереди длиннее, паузы короче, разброс больше. Прицел и опыт бойца влияют на точность сильнее. Чтобы оставить стрельбу Global War, переименуйте `gamedata/configs/mod_system_ztx_fire.ltx` в `.disabled`.\n- Торговцы, механики, бармены, медики и проводники не ввязываются в дальний бой. Они отвечают врагу вблизи и тому, кто в них попал.\n- На шести точках Лиманска и Рыжего леса бойцы снова занимают места у костра.\n- В «Своей войне» сразу выбрана ваша сложность, выход из окна новой игры её не сбрасывает.\n- Опция «Меткие НПС» действует и после загрузки игры, с более мягкими значениями.\n- На телах видны следы пуль.\n- Исправлены торговля экзоскелетом военных, прицелы у торговца «Альфы», четыре тайника и восемь иконок прицелов и глушителя.\n\nНовые переключатели `ztx_service`, `ztx_aim` и `ztx_difficulty` находятся в `gamedata/configs/ai_tweaks/ztx_gw_squad_combat.ltx`. После изменений перезапустите игру.\n\n---\n\n**Zone Tactics Extra 1.0.6, Patch 1 included**\n\nThe addon catches up with Zone Tactics 1.0.6 - Patch 1. The save format has not changed, still save the game in a separate slot before the update.\n\n- The NPC shooting balance of Zone Tactics: longer bursts, shorter pauses, wider spread. A scope and experience matter more for accuracy. To keep the shooting of Global War, rename `gamedata/configs/mod_system_ztx_fire.ltx` to `.disabled`.\n- Traders, mechanics, barmen, medics and explorers stay out of distant fights. They answer an enemy close by and the one who has hit them.\n- Fighters take their places at the campfires of six points in Limansk and the Red Forest again.\n- \"Custom War\" starts with your difficulty selected, and closing the new game window no longer resets it.\n- The \"Accurate NPCs\" option also works after a game is loaded, with milder values.\n- Bullet marks are visible on bodies.\n- Fixed: trade of the military exoskeleton, scopes of the Alpha trader, four stashes and eight icons of scopes and a silencer.\n\nNew switches `ztx_service`, `ztx_aim` and `ztx_difficulty` are in `gamedata/configs/ai_tweaks/ztx_gw_squad_combat.ltx`. Restart the game after a change.\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 266379,
+    "tag": "v1.0.6",
+    "v": "1.0.6",
+    "yanked": false
+  },
+  {
+    "api": "0.1.0",
+    "assets": [
+      {
+        "kind": "content",
+        "name": "zone_tactics_extra-0.1.0.zip",
+        "sha256": "08c182d43fcccda26a06920ec9c77d77996869c0a3b6962f38b8ae4015bad789",
+        "size": 72206
+      }
+    ],
+    "breaks_saves": false,
+    "caps": [],
+    "conflicts": "",
+    "date": "2026-12-29",
+    "depends": "",
+    "game": "",
+    "games": "Global-War-Dev",
+    "load_after": "",
+    "merge_files": 0,
+    "notes": "Первый выпуск Zone Tactics Extra для Global-War-Dev\n\nАдаптация [Zone Tactics от Shakle](https://github.com/Shakle/zonetactics) для встроенной тактики отрядов GlobalWar.\n\n- Гарнизоны восполняют потери, отряды преследуют противников и присылают донесения в ПДА.\n- Гибель лидера может изменить принадлежность территорий.\n- Добавлены механики ранений, помощи бойцам и зомбирования.\n\nПеред включением сохраните игру в отдельный слот. Изменения в мире сохраняются после отключения аддона. Не включайте одновременно оригинальный Zone Tactics.\n\nНастройки модулей находятся в `gamedata/configs/ai_tweaks/ztx_gw_squad_combat.ltx`. После изменений перезапустите игру.\n\n",
+    "patches": "",
+    "plugin_api": "",
+    "pre": false,
+    "save_compat": 0,
+    "size": 245931,
+    "tag": "v0.1.0",
+    "v": "0.1.0",
+    "yanked": false
+  }
+]

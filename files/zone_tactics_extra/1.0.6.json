@@ -1,0 +1,183 @@
+{
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 10159
+    },
+    {
+      "path": "README.EN.md",
+      "size": 1061
+    },
+    {
+      "path": "README.md",
+      "size": 9113
+    },
+    {
+      "path": "addon.ltx",
+      "size": 154
+    },
+    {
+      "path": "gamedata/configs/ai_tweaks/ztx_gw_hit_fx.ltx",
+      "size": 1998
+    },
+    {
+      "path": "gamedata/configs/ai_tweaks/ztx_gw_squad_combat.ltx",
+      "size": 2760
+    },
+    {
+      "path": "gamedata/configs/misc/armament/mod_alfa_ztx.ltx",
+      "size": 471
+    },
+    {
+      "path": "gamedata/configs/misc/armament/mod_killer_ztx.ltx",
+      "size": 411
+    },
+    {
+      "path": "gamedata/configs/misc/armament/mod_monolith_ztx.ltx",
+      "size": 199
+    },
+    {
+      "path": "gamedata/configs/misc/armament/mod_velhan_ztx.ltx",
+      "size": 714
+    },
+    {
+      "path": "gamedata/configs/misc/armament/mod_vgr_ztx.ltx",
+      "size": 1136
+    },
+    {
+      "path": "gamedata/configs/misc/mod_secret_jupiter_ztx.ltx",
+      "size": 266
+    },
+    {
+      "path": "gamedata/configs/misc/mod_secret_zaton_ztx.ltx",
+      "size": 142
+    },
+    {
+      "path": "gamedata/configs/misc/sound/mod_script_sound_ztx.ltx",
+      "size": 2796
+    },
+    {
+      "path": "gamedata/configs/misc/trade/mod_trade_alfa_wpn_ztx.ltx",
+      "size": 542
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/mod_base_ztx.ltx",
+      "size": 160
+    },
+    {
+      "path": "gamedata/configs/misc/trade/profiles/mod_outfits_ztx.ltx",
+      "size": 125
+    },
+    {
+      "path": "gamedata/configs/mod_system_ztx.ltx",
+      "size": 2601
+    },
+    {
+      "path": "gamedata/configs/mod_system_ztx_fire.ltx",
+      "size": 4453
+    },
+    {
+      "path": "gamedata/configs/mod_system_ztx_items.ltx",
+      "size": 860
+    },
+    {
+      "path": "gamedata/configs/scripts/jupiter/smart/mod_jup_factory_enter_ztx.ltx",
+      "size": 92
+    },
+    {
+      "path": "gamedata/configs/scripts/limansk/smart/mod_lim_yard_ztx.ltx",
+      "size": 431
+    },
+    {
+      "path": "gamedata/configs/scripts/red_forest/smart/mod_red_bridge_right_ztx.ltx",
+      "size": 539
+    },
+    {
+      "path": "gamedata/configs/scripts/red_forest/smart/mod_red_camp_north_forester_ztx.ltx",
+      "size": 623
+    },
+    {
+      "path": "gamedata/configs/scripts/red_forest/smart/mod_red_camp_south_forester_ztx.ltx",
+      "size": 623
+    },
+    {
+      "path": "gamedata/configs/scripts/red_forest/smart/mod_red_firezone_ztx.ltx",
+      "size": 491
+    },
+    {
+      "path": "gamedata/configs/scripts/red_forest/smart/mod_red_forestcamp_ztx.ltx",
+      "size": 515
+    },
+    {
+      "path": "gamedata/configs/scripts/yantar/smart/mod_yan_ecolog_bunker_ztx.ltx",
+      "size": 137
+    },
+    {
+      "path": "gamedata/configs/text/eng/st_ztx.xml",
+      "size": 1968
+    },
+    {
+      "path": "gamedata/configs/text/rus/st_ztx.xml",
+      "size": 2373
+    },
+    {
+      "path": "gamedata/scripts/zone_tactics_extra_main.script",
+      "size": 15696
+    },
+    {
+      "path": "gamedata/scripts/ztx/campaign.script",
+      "size": 7321
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_ai_medkits.script",
+      "size": 9147
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_combat_wounds.script",
+      "size": 10886
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_garrison_balance.script",
+      "size": 14722
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_hit_fx.script",
+      "size": 41231
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_squad_hunt.script",
+      "size": 20662
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_squad_refill.script",
+      "size": 13732
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_squad_reports.script",
+      "size": 16756
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_squad_roster.script",
+      "size": 1739
+    },
+    {
+      "path": "gamedata/scripts/ztx/gw_zombied.script",
+      "size": 61826
+    },
+    {
+      "path": "gamedata/scripts/ztx/service_calm.script",
+      "size": 4748
+    }
+  ],
+  "id": "zone_tactics_extra",
+  "replaces": {
+    "count": 0,
+    "files": [],
+    "game": "2026.12.31-Dev.111241519",
+    "texts": 0,
+    "truncated": false
+  },
+  "schema": 1,
+  "tag": "v1.0.6",
+  "version": "1.0.6"
+}
