@@ -22,7 +22,7 @@
       "": "Body Health",
       "ru": "Здоровье тела"
     },
-    "rev": "09552796847bc9eab9d3724ba5eb4d1e4aa5b8ce",
+    "rev": "cf39537939160e297e9cc89c8747e5099e7407f0",
     "screenshots": [],
     "summary": {
       "": "Health by body parts: hurt legs make you limp, hurt arms shake, a hurt head blurs the screen",
@@ -33,7 +33,7 @@
       "ui"
     ]
   },
-  "catalog_checked": "09552796847bc9eab9d3724ba5eb4d1e4aa5b8ce:58137500",
+  "catalog_checked": "cf39537939160e297e9cc89c8747e5099e7407f0:58137500",
   "id": "gwd_body_health",
   "repo": "Global-War-Addons/gwd_body_health",
   "repo_id": 1513616709,

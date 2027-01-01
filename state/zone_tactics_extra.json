@@ -26,7 +26,7 @@
       "ru": "Тактика Зоны — Extra"
     },
     "permission": "https://github.com/Shakle/zonetactics/blob/main/LICENSE",
-    "rev": "b0d9d7b9b0cfe67381b20a2db471b670ed353e4e",
+    "rev": "6b7f0f16c11393a0d486a80e20e6fcae805f40ae",
     "screenshots": [
       "screenshots/01-cover.webp"
     ],
@@ -40,8 +40,8 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "b0d9d7b9b0cfe67381b20a2db471b670ed353e4e:58137500",
-  "history": "history/zone_tactics_extra.668f8309.json",
+  "catalog_checked": "6b7f0f16c11393a0d486a80e20e6fcae805f40ae:58137500",
+  "history": "history/zone_tactics_extra.e1687927.json",
   "id": "zone_tactics_extra",
   "old_history": [
     {
@@ -51,6 +51,10 @@
     {
       "file": "history/zone_tactics_extra.bdd5ec0e.json",
       "replaced_at": "2026-12-31T19:18:54Z"
+    },
+    {
+      "file": "history/zone_tactics_extra.668f8309.json",
+      "replaced_at": "2027-01-01T20:28:33Z"
     }
   ],
   "repo": "Global-War-Addons/zone_tactics_extra",
@@ -172,6 +176,43 @@
       "status": "listed",
       "tag": "v1.0.7",
       "unpacked_size": 3170386
+    },
+    "1.0.8": {
+      "assets": [
+        {
+          "id": 985502101,
+          "name": "zone_tactics_extra-1.0.8.zip",
+          "sha256": "d0f49529ababd5cb9fc8b3ea73ad7bbee0eda708ddcfbef4a97607a86de99581",
+          "size": 728035,
+          "updated_at": "2027-01-01T19:32:54Z"
+        }
+      ],
+      "caps_found": [],
+      "checked_at": "2027-01-01T20:26:54Z",
+      "date": "2027-01-01",
+      "files": "files/zone_tactics_extra/1.0.8.json",
+      "game": "2026.12.31-Dev.111241519",
+      "manifest": {
+        "api": "0.1.0",
+        "caps": [],
+        "conflicts": "",
+        "depends": "",
+        "game_version": "2026.12.31-Dev.111241519",
+        "games": "Global-War-Dev",
+        "load_after": [],
+        "patches": [],
+        "plugin_api": "",
+        "save_compat": 0,
+        "type": "script"
+      },
+      "merge_files": 48,
+      "notes": "**Тактика Зоны — Extra 1.0.8: работает вместе с `gw_npc`**\n\nНужна Global War Dev 2026.12.31 или новее. Сохранения от 1.0.7 подходят.\n\n- Исправлен вылет при разговоре с раненым. Раненому снова можно отдать аптечку в разговоре.\n- Аддон `gw_npc` больше не нужно выключать. Бойцами по-прежнему управляет наш бой отрядов, остальную работу делает `gw_npc`. Если вы выключали его ради 1.0.7, включите снова.\n- На карту КПК вернулись подробные подсказки. У точки видно, сколько отрядов и бойцов на месте и в пути, сколько мест свободно и когда ждать новых отрядов. У отряда видно раненых, бойцов рядом с командиром, доклад и срок пополнения.\n- Раненый больше не ждёт того, кто не может к нему подойти: через несколько секунд поможет другой. Часовой на своём посту помощь больше не обещает.\n- Если боец погиб по дороге к трупу, этот труп теперь могут обыскать другие.\n\nПроверено в игре на macOS. На Windows пока не проверялось.\n\n---\n\n**Zone Tactics Extra 1.0.8: works together with `gw_npc`**\n\nRequires Global War Dev 2026.12.31 or newer. Saves from 1.0.7 work.\n\n- Talking to a wounded NPC no longer crashes the game. You can give him a medkit in the talk again.\n- You no longer need to turn off the addon `gw_npc`. Our squad combat still leads the fighters, `gw_npc` does the rest of its work. If you turned it off for 1.0.7, turn it back on.\n- The detailed hints on the PDA map are back. A point shows the squads and fighters there and on the way, the free places and when to expect new squads. A squad shows its wounded, the fighters near the commander, its report and the time of its refill.\n- A wounded man no longer waits for a helper who cannot come: after a few seconds another one helps. A guard on his post no longer takes the job.\n- If a fighter dies on the way to a corpse, others can search that corpse now.\n\nChecked in the game on macOS, not on Windows yet.\n\n",
+      "pre": false,
+      "release_id": 506826619,
+      "scanner": [],
+      "status": "listed",
+      "tag": "v1.0.8",
+      "unpacked_size": 3190787
     }
   }
 }

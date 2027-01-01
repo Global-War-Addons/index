@@ -22,7 +22,7 @@
       "": "Quick Action Wheel",
       "ru": "Колесо быстрых действий"
     },
-    "rev": "df4914efb13a0596857041a258dda2666144bf72",
+    "rev": "0c85643b3abafc5aaf7b1ac10babc982dd516522",
     "screenshots": [],
     "summary": {
       "": "Hold a key, point the mouse at a sector and release: use a medkit, a bandage, food, switch a weapon slot, toggle the flashlight",
@@ -33,7 +33,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "df4914efb13a0596857041a258dda2666144bf72:58137500",
+  "catalog_checked": "0c85643b3abafc5aaf7b1ac10babc982dd516522:58137500",
   "id": "gwd_quick_wheel",
   "repo": "Global-War-Addons/gwd_quick_wheel",
   "repo_id": 1513618220,

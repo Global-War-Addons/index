@@ -22,7 +22,7 @@
       "": "Zones library",
       "ru": "Библиотека зон"
     },
-    "rev": "faacba8dd529e46aa9e53a39a560623406bd4326",
+    "rev": "9d41fa39130876829dc1c33e97b82a10d29cf7fe",
     "screenshots": [],
     "summary": {
       "": "A library for other addons: zones with an effect (radioactive spots, anomalies) with a registry, life time and clean-up",
@@ -33,7 +33,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "faacba8dd529e46aa9e53a39a560623406bd4326:58137500",
+  "catalog_checked": "9d41fa39130876829dc1c33e97b82a10d29cf7fe:58137500",
   "id": "gwd_zones",
   "repo": "Global-War-Addons/gwd_zones",
   "repo_id": 1513619028,

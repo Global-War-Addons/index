@@ -24,7 +24,7 @@
       "": "Menu — Breach",
       "ru": "Меню Прорыв"
     },
-    "rev": "d0d5571dd87ffb81c4eef219acb152abb77635d6",
+    "rev": "04fb91a1a9d933176cb9fef2b14832a25c761cca",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -37,7 +37,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "d0d5571dd87ffb81c4eef219acb152abb77635d6:58137500",
+  "catalog_checked": "04fb91a1a9d933176cb9fef2b14832a25c761cca:58137500",
   "history": "history/gwd_menu_breach.c9ab9b5c.json",
   "id": "gwd_menu_breach",
   "repo": "Global-War-Addons/gwd_menu_breach",

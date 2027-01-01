@@ -22,7 +22,7 @@
       "": "Anomaly Map",
       "ru": "Аномалии на карте"
     },
-    "rev": "4412ac0370de0ff78160d8979e2433c638489804",
+    "rev": "c26de1b4d32b49159c66cb63cf3445482a15c980",
     "screenshots": [],
     "summary": {
       "": "Test addon: the console command gwd_anomaly_map shows or hides all the anomalies of all levels on the PDA map",
@@ -33,7 +33,7 @@
       "cheats"
     ]
   },
-  "catalog_checked": "4412ac0370de0ff78160d8979e2433c638489804:58137500",
+  "catalog_checked": "c26de1b4d32b49159c66cb63cf3445482a15c980:58137500",
   "id": "gwd_anomaly_map",
   "repo": "Global-War-Addons/gwd_anomaly_map",
   "repo_id": 1513616578,

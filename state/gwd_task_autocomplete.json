@@ -22,7 +22,7 @@
       "": "Autocomplete Tasks",
       "ru": "Автозавершение заданий"
     },
-    "rev": "6963df9ba62ad3cd9c0e3a6c35d5eb41b22c8807",
+    "rev": "0a361e70ebae07c8b105431be8cba9d589e58efb",
     "screenshots": [],
     "summary": {
       "": "Completed tasks close themselves and the reward comes at once, without going back to the quest giver (off by default)",
@@ -33,7 +33,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "6963df9ba62ad3cd9c0e3a6c35d5eb41b22c8807:58137500",
+  "catalog_checked": "0a361e70ebae07c8b105431be8cba9d589e58efb:58137500",
   "id": "gwd_task_autocomplete",
   "repo": "Global-War-Addons/gwd_task_autocomplete",
   "repo_id": 1513618707,

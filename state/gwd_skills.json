@@ -24,7 +24,7 @@
       "": "Level and Skills",
       "ru": "Уровень и навыки"
     },
-    "rev": "8dfb3264859c2b1f350765dc8e7452ca111550d7",
+    "rev": "c8cc6b5a1c9a0b73b07f322c558499088b1344f4",
     "screenshots": [
       "screenshots/Screenshot_1819.webp",
       "screenshots/Screenshot_1820.webp",
@@ -38,7 +38,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "8dfb3264859c2b1f350765dc8e7452ca111550d7:58137500",
+  "catalog_checked": "c8cc6b5a1c9a0b73b07f322c558499088b1344f4:58137500",
   "history": "history/gwd_skills.baa57e78.json",
   "id": "gwd_skills",
   "repo": "Global-War-Addons/gwd_skills",

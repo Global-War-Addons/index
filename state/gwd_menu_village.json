@@ -24,7 +24,7 @@
       "": "Menu — Rookie Village",
       "ru": "Меню Деревня новичков"
     },
-    "rev": "e098a8f99dab14c73153ff5497b62e5d657de6ae",
+    "rev": "ce44d275f22fed9b585c944ab8b0d55556f9ab2a",
     "screenshots": [
       "screenshots/menu.jpg",
       "screenshots/wide.jpg"
@@ -38,7 +38,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "e098a8f99dab14c73153ff5497b62e5d657de6ae:58137500",
+  "catalog_checked": "ce44d275f22fed9b585c944ab8b0d55556f9ab2a:58137500",
   "history": "history/gwd_menu_village.ae3fe465.json",
   "id": "gwd_menu_village",
   "repo": "Global-War-Addons/gwd_menu_village",

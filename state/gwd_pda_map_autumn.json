@@ -24,7 +24,7 @@
       "": "PDA Map — Late Autumn",
       "ru": "Карта ПДА «Поздняя осень»"
     },
-    "rev": "cf95b95fb92497aba9479d1cbf02bac336844133",
+    "rev": "00bb5d31e002eee85b27878a02ce44df628be30f",
     "screenshots": [
       "screenshots/01_chornobyl.jpg",
       "screenshots/02_bar_rostok.jpg",
@@ -38,7 +38,7 @@
       "ui"
     ]
   },
-  "catalog_checked": "cf95b95fb92497aba9479d1cbf02bac336844133:58137500",
+  "catalog_checked": "00bb5d31e002eee85b27878a02ce44df628be30f:58137500",
   "history": "history/gwd_pda_map_autumn.8666af48.json",
   "id": "gwd_pda_map_autumn",
   "repo": "Global-War-Addons/gwd_pda_map_autumn",

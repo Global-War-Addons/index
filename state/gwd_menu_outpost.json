@@ -24,7 +24,7 @@
       "": "Menu — Far Outpost",
       "ru": "Меню Дальний кордон"
     },
-    "rev": "7e872562570e00f5477d3bd5bb0f3e23f0e4f96c",
+    "rev": "af19057fe05a9cf9debb62b9a6882cabe3e43ee3",
     "screenshots": [
       "screenshots/menu.jpg"
     ],
@@ -37,7 +37,7 @@
       "menu"
     ]
   },
-  "catalog_checked": "7e872562570e00f5477d3bd5bb0f3e23f0e4f96c:58137500",
+  "catalog_checked": "af19057fe05a9cf9debb62b9a6882cabe3e43ee3:58137500",
   "history": "history/gwd_menu_outpost.2fd7ced1.json",
   "id": "gwd_menu_outpost",
   "repo": "Global-War-Addons/gwd_menu_outpost",

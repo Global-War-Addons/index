@@ -22,7 +22,7 @@
       "": "Toxic Air",
       "ru": "Токсичный воздух"
     },
-    "rev": "dd7f60e6647a78d78947ed24b9b7a0f0042c858c",
+    "rev": "f9cfae450d0ba6280f5b4d64b84298033c2da2f3",
     "screenshots": [],
     "summary": {
       "": "Poisonous air around some smarts: you need a respirator with a replaceable filter or you cough and lose health",
@@ -33,7 +33,7 @@
       "weather"
     ]
   },
-  "catalog_checked": "dd7f60e6647a78d78947ed24b9b7a0f0042c858c:58137500",
+  "catalog_checked": "f9cfae450d0ba6280f5b4d64b84298033c2da2f3:58137500",
   "id": "gwd_toxic_air",
   "repo": "Global-War-Addons/gwd_toxic_air",
   "repo_id": 1513618828,

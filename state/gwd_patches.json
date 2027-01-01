@@ -24,7 +24,7 @@
       "": "Patch rewards",
       "ru": "Награды за нашивки"
     },
-    "rev": "384486f048261292ece70b8b1e8ee0e0382b3a69",
+    "rev": "e59f3091e607d00adeaa4af9121359264e9813aa",
     "screenshots": [],
     "summary": {
       "": "Turn in other factions’ patches in batches of ten. Choose cash, medicine, food or ammo and earn reputation with the receiving faction.",
@@ -35,7 +35,7 @@
       "economy"
     ]
   },
-  "catalog_checked": "384486f048261292ece70b8b1e8ee0e0382b3a69:58137500",
+  "catalog_checked": "e59f3091e607d00adeaa4af9121359264e9813aa:58137500",
   "history": "history/gwd_patches.aeb6f6ec.json",
   "id": "gwd_patches",
   "repo": "Global-War-Addons/gwd_patches",

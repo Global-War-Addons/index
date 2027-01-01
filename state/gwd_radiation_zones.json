@@ -22,7 +22,7 @@
       "": "Radiation Zones",
       "ru": "Радиоактивные зоны"
     },
-    "rev": "e6bd8b7f8c64e776dedbd7c798b6dff976685af9",
+    "rev": "83c9f2c3b437c832065a0da860bf1fa864a0bfb1",
     "screenshots": [],
     "summary": {
       "": "Radioactive spots stay around smarts after a surge on open levels and fade after a day or the next surge",
@@ -33,7 +33,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "e6bd8b7f8c64e776dedbd7c798b6dff976685af9:58137500",
+  "catalog_checked": "83c9f2c3b437c832065a0da860bf1fa864a0bfb1:58137500",
   "id": "gwd_radiation_zones",
   "repo": "Global-War-Addons/gwd_radiation_zones",
   "repo_id": 1513618435,

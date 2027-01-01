@@ -24,7 +24,7 @@
       "": "Interaction Marks",
       "ru": "Точки взаимодействия"
     },
-    "rev": "2d3ff03561cad68487b6adc2302cb6c52966831d",
+    "rev": "963fb3648bdd7adc148a134bd47a19832161ee93",
     "screenshots": [],
     "summary": {
       "": "Coloured dots highlight nearby items, bodies with loot and containers. The closest dot is larger. By default, walls block the marks.",
@@ -35,7 +35,7 @@
       "gameplay"
     ]
   },
-  "catalog_checked": "2d3ff03561cad68487b6adc2302cb6c52966831d:58137500",
+  "catalog_checked": "963fb3648bdd7adc148a134bd47a19832161ee93:58137500",
   "history": "history/gwd_interaction_marks.d27ba2e0.json",
   "id": "gwd_interaction_marks",
   "repo": "Global-War-Addons/gwd_interaction_marks",

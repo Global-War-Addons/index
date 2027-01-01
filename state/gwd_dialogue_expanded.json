@@ -22,7 +22,7 @@
       "": "Expanded Dialogues",
       "ru": "Расширенные диалоги"
     },
-    "rev": "90c3413e277fd0e74499573cf8406740da0b34ce",
+    "rev": "4fb98bb4fd246c310a54a38f337970ae997eaf34",
     "screenshots": [],
     "summary": {
       "": "More NPC lines and dynamic PDA rumors that know the factions of GlobalWar and their war",
@@ -34,7 +34,7 @@
       "ui"
     ]
   },
-  "catalog_checked": "90c3413e277fd0e74499573cf8406740da0b34ce:58137500",
+  "catalog_checked": "4fb98bb4fd246c310a54a38f337970ae997eaf34:58137500",
   "id": "gwd_dialogue_expanded",
   "repo": "Global-War-Addons/gwd_dialogue_expanded",
   "repo_id": 1513616999,

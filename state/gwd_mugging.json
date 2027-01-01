@@ -22,7 +22,7 @@
       "": "Mugging",
       "ru": "Грабёж"
     },
-    "rev": "eaf61665aa7a4c59cb18db49be93aa4071392f5c",
+    "rev": "e4763623636f5dd3ff041f28f564f869e94d960e",
     "screenshots": [],
     "summary": {
       "": "A squad of robbers walks up to you and demands money and things: give, refuse or haggle",
@@ -33,7 +33,7 @@
       "economy"
     ]
   },
-  "catalog_checked": "eaf61665aa7a4c59cb18db49be93aa4071392f5c:58137500",
+  "catalog_checked": "e4763623636f5dd3ff041f28f564f869e94d960e:58137500",
   "id": "gwd_mugging",
   "repo": "Global-War-Addons/gwd_mugging",
   "repo_id": 1513617661,

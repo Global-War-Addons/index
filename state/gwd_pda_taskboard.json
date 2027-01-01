@@ -22,7 +22,7 @@
       "": "PDA Task Board",
       "ru": "Доска заданий в ПДА"
     },
-    "rev": "83d7055bb2235a2edb96ce40934ba8c15923eaf4",
+    "rev": "8fa2bffd5e2029ee799e5aa6bb7e47344cccb136",
     "screenshots": [],
     "summary": {
       "": "A PDA tab with the jobs of the quest givers you know: take them remotely, turn in as usual at the giver",
@@ -33,7 +33,7 @@
       "ui"
     ]
   },
-  "catalog_checked": "83d7055bb2235a2edb96ce40934ba8c15923eaf4:58137500",
+  "catalog_checked": "8fa2bffd5e2029ee799e5aa6bb7e47344cccb136:58137500",
   "id": "gwd_pda_taskboard",
   "repo": "Global-War-Addons/gwd_pda_taskboard",
   "repo_id": 1513617909,

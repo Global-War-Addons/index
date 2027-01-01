@@ -22,7 +22,7 @@
       "": "Campfire Cooking",
       "ru": "Костры и жарка мяса"
     },
-    "rev": "586feaed4737e6774e02f3cc397e97b70ab56a33",
+    "rev": "608e51b7044ad13ae590b0c69265db277d054e07",
     "screenshots": [],
     "summary": {
       "": "A portable campfire kit and roasting mutant meat by the fire: roasted meat feeds better and irradiates much less",
@@ -33,7 +33,7 @@
       "mutants"
     ]
   },
-  "catalog_checked": "586feaed4737e6774e02f3cc397e97b70ab56a33:58137500",
+  "catalog_checked": "608e51b7044ad13ae590b0c69265db277d054e07:58137500",
   "id": "gwd_campfire_cooking",
   "repo": "Global-War-Addons/gwd_campfire_cooking",
   "repo_id": 1513616845,
