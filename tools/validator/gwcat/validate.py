@@ -10,6 +10,7 @@ import zipfile
 import zlib
 
 from . import content, delta, limits, ltx, manifest as manifest_mod, package, resources, strictjson
+from .indexcfg import ConfigError
 from .report import Report
 
 # CI retries these at the next run (index_build: counted, an issue for the moderators, paused after RETRY_MAX runs):
@@ -166,6 +167,12 @@ def validate_version(source, expect_id=None, expect_version=None, cfg=None, snap
                                     cfg.reserved if cfg else None)
     if m is None:
         return report, None
+    prefixes = cfg.resource_prefixes if cfg else None
+    if prefixes:
+        try:
+            prefixes.check_id(m["id"])
+        except ConfigError as e:
+            report.error("namespace_conflict", str(e), "addon.ltx")
     package.check_layout(files, m, report)
     manifest_mod.api_min_needed_for_scripts(m, files, report)
     if not report.ok:
@@ -205,11 +212,14 @@ def validate_version(source, expect_id=None, expect_version=None, cfg=None, snap
         snap_author = snapshots.get(game_tag) if snapshots and game_tag else None
         snap_latest = snapshots.get(snapshots.latest) if snapshots and snapshots.latest else None
         base_files = None
+        base_strings = set()
         record_files, record_tag = None, ""
         texts = []
-        for snap, tag in ((snap_author, game_tag), (snap_latest, snapshots.latest if snapshots else None)):
+        # Author and latest often point to the same snapshot. Parse such a file just once.
+        latest = snap_latest if snap_latest != snap_author else None
+        for snap, tag in ((snap_author, game_tag), (latest, snapshots.latest if snapshots else None)):
             if snap:
-                files_of = content.load_snapshot_files(snap)
+                files_of = content.load_snapshot_files(snap, base_strings)
                 base_files = files_of if base_files is None else {**base_files, **files_of}
                 if record_files is None:
                     # "replaces": against the base of the author's version (game_version), else the latest one
@@ -236,7 +246,7 @@ def validate_version(source, expect_id=None, expect_version=None, cfg=None, snap
         else:
             report.note("no_snapshot", "no snapshot of the base: replacements and the delta are not checked")
         replaces = resources.check_resources(root, files, m, report, base_files, record_tag, record_files, plan)
-        content.check_namespaces(root, files, m, report, base_files)
+        content.check_namespaces(root, files, m, report, base_files, prefixes, base_strings)
         if snap_latest and snapshot_check:
             content.check_snapshot_refs(snap_latest, root, report, snap_author if snap_author != snap_latest else None)
 

@@ -45,7 +45,12 @@ def _schema(obj, name, report, rel):
 def check(root, base=None):
     report = Report("index repo " + root)
     try:
-        IndexConfig(root)
+        cfg = IndexConfig(root)
+        state = os.path.join(root, "state")
+        if os.path.isdir(state):
+            for name in sorted(os.listdir(state)):
+                if name.endswith(".json"):
+                    cfg.resource_prefixes.check_id(name[:-5])
     except ConfigError as e:
         report.error("config", str(e))
     _check_files(root, report)

@@ -43,8 +43,10 @@ LAUNCHER_MARKER = ".gw_addon.json"
 EXCLUDED_DIRS = (".git", ".github", "catalog", ".gw_merge", ".vscode", ".idea")
 # ".git" as a FILE: the gitdir pointer of a git worktree or a submodule checkout
 # bump.sh: the release helper of the author (catalog/template/bump.sh) - an OS script, never a part of the package
+# agents.md: the development guide of an addon (agents and people) next to addon.ltx - a document of the repo, not a
+# file of the addon
 EXCLUDED_FILES = (".gitignore", ".gitattributes", ".gitmodules", LAUNCHER_MARKER, ".git", "desktop.ini", "thumbs.db",
-                  "bump.sh")
+                  "bump.sh", "agents.md")
 # The masks of every packing of the launcher: a release of the game, a patch and an addon package leave these out at ANY
 # depth (launcher-new/src-tauri/src/utils/exclude.rs DEFAULT_EXCLUDE_PATTERNS, src/consts.ts DEFAULT_EXCLUDE_PATTERNS,
 # testvectors/package_paths.json excluded.masks). The `.git` of a submodule inside `gamedata/levels/...` is such a thing:

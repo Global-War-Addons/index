@@ -63,5 +63,7 @@ jobs:
       - name: Tests of the validator
         if: ${{ hashFiles('tools/validator/tests/*.py') != '' }}
         run: python -m unittest discover -s tools/validator/tests -v
+      - name: Lua references in game snapshots
+        run: python -m unittest discover -s tools/addons_snapshot/tests -p test_lua_references.py -v
       - name: Tests of the CI scripts
         run: python -m unittest discover -s ci -v

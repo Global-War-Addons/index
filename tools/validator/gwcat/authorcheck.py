@@ -100,6 +100,7 @@ HINTS = {
     "ref_without_depends": "add the other addon to [addon] depends, or stop referring to its @<id>\\ files",
     "package_foreign_namespace": "do not write into the folders of another addon",
     "namespace_section": "name new sections <id>_...: names are global for all addons",
+    "namespace_conflict": "use a unique name under your own addon id or its registered prefix in reserved_ids.ltx",
     "namespace_script": "name new scripts <id>_...: names are global for all addons",
     "namespace_string": "name new string ids <id>_...: ids are global for all addons",
     "replaces_base": "the addon replaces files of the base for everyone: fine if meant; otherwise [private] or "

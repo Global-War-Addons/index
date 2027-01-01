@@ -45,6 +45,51 @@ class Reserved:
         return "reserved prefix (reserved_ids.ltx [prefixes]: %s)" % ", ".join(self.prefixes)
 
 
+def matches_stem(name, stem):
+    """Names are case insensitive. Do not mistake e.g. st_mod_bbx for st_mod_bb."""
+    return name == stem or name.startswith(stem + "_")
+
+
+class ResourcePrefixes:
+    """Extra names allocated by reserved_ids.ltx. A package cannot claim an alias for itself."""
+
+    def __init__(self, ini, reserved):
+        self.strings = self._read(ini, reserved, "string_prefixes")
+        self.scripts = self._read(ini, reserved, "script_prefixes")
+        for addon_id in set(self.strings.values()) | set(self.scripts.values()) | reserved.ids:
+            self.check_id(addon_id)
+
+    @staticmethod
+    def _read(ini, reserved, section):
+        entries = {}
+        for addon_id, value in ini.items(section):
+            where = "reserved_ids.ltx [%s] %s" % (section, addon_id)
+            if not ltx.is_valid_id(addon_id) or reserved.is_reserved(addon_id):
+                raise ConfigError("%s: invalid or reserved owner" % where)
+            for raw in value.split(","):
+                stem = raw.strip()
+                if not ltx.is_valid_id(stem) or stem.startswith("_") or stem.endswith("_"):
+                    raise ConfigError("%s: invalid prefix %r" % (where, stem))
+                for other, owner in entries.items():
+                    if matches_stem(stem, other) or matches_stem(other, stem):
+                        raise ConfigError("%s: prefix %s overlaps %s owned by %s" % (where, stem, other, owner))
+                entries[stem] = addon_id
+        return entries
+
+    @staticmethod
+    def owner(entries, name):
+        return next((owner for stem, owner in entries.items() if matches_stem(name, stem)), None)
+
+    def check_id(self, addon_id):
+        """Check both directions: an alias must not take another addon's normal namespace."""
+        for entries, roots in ((self.strings, (addon_id, "st_" + addon_id, "ui_mm_" + addon_id)),
+                               (self.scripts, (addon_id,))):
+            for stem, owner in entries.items():
+                if owner != addon_id and any(matches_stem(stem, r) or matches_stem(r, stem) for r in roots):
+                    raise ConfigError("reserved_ids.ltx: prefix %s of %s overlaps the namespace of %s" %
+                                      (stem, owner, addon_id))
+
+
 class Moderation:
     def __init__(self):
         self.blocked = {}      # id -> reason
@@ -93,6 +138,7 @@ class IndexConfig:
 
         rid = _read(os.path.join(root, "reserved_ids.ltx"))
         self.reserved = Reserved(rid.keys("reserved"), rid.keys("prefixes"))
+        self.resource_prefixes = ResourcePrefixes(rid, self.reserved)
 
         tags = _read(os.path.join(root, "tags.ltx"))
         self.tags = {k.lower() for k in tags.keys("tags")}

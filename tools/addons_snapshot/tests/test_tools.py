@@ -22,6 +22,8 @@ sys.path.insert(0, TOOLS)
 import gametag  # noqa: E402
 
 GW = os.path.normpath(os.path.join(TOOLS, "..", "..", ".."))
+if os.path.isfile(os.path.join(GW, "assemble.py")):  # catalog/index/tools/addons_snapshot mirror
+    GW = os.path.dirname(GW)
 WRITE_RELEASE = os.path.join(GW, "GlobalWar", "utils", "release", "write_gw_release.py")
 PUT_GW_MERGE = os.path.join(GW, "GlobalWar", "utils", "release", "put_gw_merge.py")
 TEST_ADDONS = os.path.join(GW, "GlobalWar", "addons", "tests")

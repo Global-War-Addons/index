@@ -6,7 +6,7 @@ Checked now (the simplest cases):
     lua    'module.name' where module is a base script module (or one the snapshot of the author's version had):
            name must be a function / table / variable / class of the module, a function another base script injects
            into it, or something the addon defines itself (its own copy of the module or 'function module.name()')
-    events RegisterScriptCallback("name") / UnregisterScriptCallback - name must be a declared event
+    events RegisterScriptCallback("name") / UnregisterScriptCallback - name must be declared by the game or the addon
     info   files of the addon that replace base files (A7), with "same as base" / "differs"
 
 TODO (not checked yet): string ids and textures_descr ids used by the addon, XMLOverride paths, ltx values that
@@ -16,6 +16,7 @@ get_console_cmd / execute cvars, shader includes, engine exports (needs a -dump_
 
 import json
 import os
+import tarfile
 
 import ltxparse
 import luascan
@@ -65,6 +66,39 @@ def replaced_atoms(args, snap, files, replaced):
             base_file = os.path.join(base.path, *it["file"].split("\\"))
             if os.path.isfile(base_file):
                 it["atoms"] = gwmerge.atoms(exe, gwmerge.kind_of(it["file"]), base_file, files[it["file"]], it["file"])
+
+
+def _extra_module_names(snapshot, snap, modules, missing):
+    """Older Pack snapshots omit multiple assignments. Re-scan only modules with unresolved references,
+    using the normalized source with the digest recorded in this snapshot. No game installation needed."""
+    if not missing:
+        return {}
+    texts = snap.get("texts") or {}
+    storage = texts.get("storage") or {}
+    files = texts.get("files", {})
+    wanted = {modules[a]["file"]: a for a, _b, _vp, _line in missing if modules[a].get("file") in files}
+    extra = {}
+
+    def inspect(vp, text):
+        if text_sha256(text) == files[vp].get("sha256"):
+            extra[wanted[vp]] = module_names(luascan.scan(text))
+
+    if storage.get("mode") == "inline":
+        for vp in wanted:
+            inspect(vp, files[vp].get("text", ""))
+    elif wanted and storage.get("mode") == "tar":
+        path = os.path.join(os.path.dirname(snapshot), "base_texts.tar.gz")
+        if os.path.isfile(path):
+            with tarfile.open(path, "r|gz") as tar:
+                for member in tar:
+                    vp = vnorm(member.name)
+                    if vp in wanted and member.isfile() and member.size == files[vp].get("size"):
+                        with tar.extractfile(member) as src:
+                            inspect(vp, src.read().decode("utf-8"))
+                        del wanted[vp]
+                        if not wanted:
+                            break
+    return extra
 
 
 def run(args):
@@ -147,6 +181,7 @@ def run(args):
             parts = fname.replace(":", ".").split(".")
             if len(parts) > 1:
                 addon_injected.setdefault(parts[0], set()).add(parts[1])
+    missing = []
     for vp, sc in scans.items():
         own_mod = vp[len("scripts\\"):-len(".script")] if vp.startswith("scripts\\") else ""
         own = set(sc["tables"]) | set(sc["vars"]) | set(sc["classes"]) | \
@@ -169,8 +204,7 @@ def run(args):
             if a in base_mods:
                 if b in module_names(base_mods[a]) or b in injected.get(a, ()) or b in addon_injected.get(a, ()):
                     continue
-                problems.append({"kind": "lua_name", "file": vp, "line": line, "ref": "%s.%s" % (a, b),
-                                 "why": "в модуле базы `%s` нет `%s`" % (a, b)})
+                missing.append((a, b, vp, line))
                 continue
             if a in old_mods:
                 problems.append({"kind": "lua_module", "file": vp, "line": line, "ref": "%s.%s" % (a, b),
@@ -179,11 +213,19 @@ def run(args):
             if a not in external:
                 info["unknown_globals"].append({"file": vp, "line": line, "ref": "%s.%s" % (a, b)})
 
+    extra = _extra_module_names(args.snapshot, snap, base_mods, missing)
+    for a, b, vp, line in missing:
+        if b not in extra.get(a, ()):
+            problems.append({"kind": "lua_name", "file": vp, "line": line, "ref": "%s.%s" % (a, b),
+                             "why": "в модуле базы `%s` нет `%s`" % (a, b)})
+
     # -- events -------------------------------------------------------------------------------------------
     ev = snap.get("events") or {}
     declared = set((ev.get("meta") or {}).get("events") or {}) | set(ev.get("script") or {}) | \
         set(ev.get("builtin") or {}) | set(ev.get("used_by_base") or ())
     if declared:
+        for sc in scans.values():
+            declared.update(sc["declared_events"])
         for vp in sorted(texts):
             if vp.endswith(".script"):
                 for name, line in luascan.callbacks(texts[vp]):

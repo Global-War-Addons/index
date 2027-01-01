@@ -1,5 +1,5 @@
 """Checks of the unpacked package content: Lua capabilities (11 section 4.7 row 6), references @<id>\\ (14 section 8.3,
-00 section 5a decision 7), namespaces (09 section 10.2, decision 3: warnings only), replacements of the base and the
+00 section 5a decision 7), namespaces (09 section 10.2, plus registered resource prefixes), replacements of the base and the
 references a snapshot lacks (12 V3, decisions 19-20: warnings only; through gw_snapshot.py check)."""
 
 import gzip
@@ -18,7 +18,6 @@ REF_RE = re.compile(rb"@([a-z0-9_]{1,64})[\\/]")
 REF_BIN_RE = re.compile(rb"(?:^|[\x00-\x1f])@([a-z0-9_]{1,64})[\\/][\x20-\x7e]*\x00")
 OGF_REF_RE = re.compile(r"^@([a-z0-9_]{1,64})[\\/]")
 LTX_SECTION_RE = re.compile(r"^\s*\[([^\]!][^\]]*)\]", re.M)
-STRING_ID_RE = re.compile(r"<string\s+id\s*=\s*\"([^\"]+)\"")
 SCAN_LIMIT = 64 * 1024 * 1024  # a file above this is not scanned for references (a level geometry ...)
 
 
@@ -118,8 +117,8 @@ def check_refs(root, files, manifest, report):
                      (ref, ref, ", ".join(sorted(set(where))[:5])))
 
 
-def check_namespaces(root, files, manifest, report, base_files=None):
-    """09 section 10.2 (decision 3): recommendations, warnings only. base_files - vpaths of the snapshot (or None)"""
+def check_namespaces(root, files, manifest, report, base_files=None, prefixes=None, base_strings=()):
+    """Naming recommendations are warnings. A collision with an explicitly allocated name is an error."""
     own = manifest.get("id", "")
     prefix = own + "_"
     new_sections = []
@@ -134,17 +133,32 @@ def check_namespaces(root, files, manifest, report, base_files=None):
                 sec = m.group(1).strip()
                 if sec and not sec.lower().startswith(prefix) and not sec.startswith("!"):
                     new_sections.append("%s [%s]" % (name, sec))
-        if base_files is None or vpath in base_files:
-            continue
+        # A registered prefix belongs to one addon, even if a different id also occurs in the name.
+        check_new = base_files is not None and vpath not in base_files
         if low.endswith(".script") and low.startswith("gamedata/scripts/"):
             rel = low[len("gamedata/scripts/"):]
-            if not (rel.startswith(prefix) or rel.startswith(own + "/") or rel == own + ".script"):
+            module = rel[:-len(".script")].split("/", 1)[0]
+            owner = prefixes.owner(prefixes.scripts, module) if prefixes else None
+            if owner and (owner != own or (base_files is not None and vpath in base_files)):
+                report.error("namespace_conflict", "script %s is owned by %s" %
+                             (rel, owner if owner != own else "the base game"), name)
+            elif check_new and not owner and not (rel.startswith(prefix) or rel.startswith(own + "/")
+                                                   or rel == own + ".script"):
                 report.warning("namespace_script", "a new script outside the namespace: name it %s<name>.script or put "
                                                    "it into scripts/%s/" % (prefix, own), name)
-        if low.endswith(".xml") and low.startswith("gamedata/configs/text/") and not base_name.startswith("mod_"):
-            # st_<id>_... (the convention of the game) passes too: the id of the addon is in the string id
-            ids = [i for i in STRING_ID_RE.findall(_read_text(os.path.join(root, *name.split("/"))))
-                   if own not in i.lower()]
+        if low.endswith(".xml") and low.startswith("gamedata/configs/text/") and (check_new or prefixes):
+            ids, conflicts = [], []
+            xmlscan = snapshot_tools.import_module("xmlscan")
+            for key, _ in xmlscan.string_ids(_read_text(os.path.join(root, *name.split("/")))):
+                ident = key.lower()
+                owner = prefixes.owner(prefixes.strings, ident) if prefixes else None
+                if owner and (owner != own or ident in base_strings):
+                    conflicts.append("%s (%s)" % (key, owner if owner != own else "the base game"))
+                elif check_new and not owner and not base_name.startswith("mod_") and own not in ident:
+                    ids.append(key)
+            if conflicts:
+                report.error("namespace_conflict", "string ids owned by another source: %s" %
+                             ", ".join(conflicts[:5]), name)
             if ids:
                 report.warning("namespace_string", "%d new string id(s) without the id of the addon (%s...): %s" %
                                (len(ids), prefix, ", ".join(ids[:5])), name)
@@ -154,10 +168,14 @@ def check_namespaces(root, files, manifest, report, base_files=None):
                        (prefix, "; ".join(new_sections[:5]), more))
 
 
-def load_snapshot_files(snapshot_path):
+def load_snapshot_files(snapshot_path, strings=None):
     """vpath -> [size, sha256] of a base_snapshot.json.gz"""
     with gzip.open(snapshot_path, "rt", encoding="utf-8") as f:
-        return json.load(f)["files"]
+        snap = json.load(f)
+    if strings is not None:
+        for translations in snap.get("strings", {}).values():
+            strings.update(key.lower() for key in translations)
+    return snap["files"]
 
 
 def check_replacements(manifest, report, base_files, plan):

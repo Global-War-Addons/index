@@ -6,7 +6,8 @@ Gives, per file:
                -> name ("a", "a.b", "a:b"), number of declared parameters, vararg flag, line; a name defined
                twice keeps the LAST definition (the one in effect after the file has run)
     tables     top-level  a = { ... }
-    vars       other top-level  a = <expr>  (not local)
+    vars       other top-level assignments (including the names of a, b = ...; not local)
+    declared_events  literal names passed to event_bus.declare
     classes    luabind  class "name" (base)
     locals     every name declared local, as a parameter or a for variable anywhere in the file
     refs       a.b  pairs (a is not preceded by '.' or ':'), with line - used by 'check'
@@ -17,7 +18,7 @@ Gives, per file:
 "Top level" = outside any function/do/if/repeat block and outside (), {}, []. Block depth is counted by keywords:
 function, do, if, repeat open; end, until close (while/for open through their 'do').
 
-Limits (documented in README): no scopes; 'a, b = 1, 2' is not recorded; an assignment inside a function that sits
+Limits (documented in README): no scopes; an assignment inside a function that sits
 in a table constructor ({ f = function() x = 1 end }) is not seen; setfenv/rawset/_G[...] and names built at
 runtime are not seen; locals are per file, not per scope, so 'check' may miss a reference that a local of the same
 name shadows elsewhere in the file.
@@ -127,6 +128,22 @@ def _dotted(toks, i):
     return "".join(parts), j
 
 
+def _multiple_targets(toks, i):
+    """The name / field list of a multiple assignment. Never guess types from its RHS."""
+    targets = []
+    while i < len(toks) and toks[i][0] == "name":
+        name, j = _dotted(toks, i)
+        if ":" in name or j >= len(toks):
+            break
+        targets.append((name, toks[i][2]))
+        if toks[j][:2] == ("op", "=") and len(targets) > 1:
+            return targets
+        if toks[j][:2] != ("op", ","):
+            break
+        i = j + 1
+    return ()
+
+
 def scan(text):
     toks = tokenize(text)
     functions = {}
@@ -134,9 +151,11 @@ def scan(text):
     vars_ = {}
     classes = {}
     locals_ = set()
+    module_locals = set()
     refs = []
     requires = []
     dyn = []
+    declared_events = set()
     depth = 0
     br = 0
     n = len(toks)
@@ -146,18 +165,23 @@ def scan(text):
         prev = toks[i - 1][1] if i > 0 else None
         if kind == "kw":
             if val == "local":
-                # local a, b ... / local function f
+                # local a, b ... / local function f. A parameter or a local of a nested
+                # function cannot hide a later module-level multiple assignment.
                 j = i + 1
+                local_names = set()
                 if j < n and toks[j][1] == "function":
                     if j + 1 < n and toks[j + 1][0] == "name":
-                        locals_.add(toks[j + 1][1])
+                        local_names.add(toks[j + 1][1])
                 else:
                     while j < n and toks[j][0] == "name":
-                        locals_.add(toks[j][1])
+                        local_names.add(toks[j][1])
                         if j + 1 < n and toks[j + 1][1] == ",":
                             j += 2
                         else:
                             break
+                locals_.update(local_names)
+                if depth == 0 and br == 0:
+                    module_locals.update(local_names)
             elif val == "for":
                 j = i + 1
                 while j < n and toks[j][0] == "name":
@@ -193,12 +217,24 @@ def scan(text):
             i += 1
             continue
         if kind == "name":
+            if br == 0 and prev not in (".", ":", "local", ",", "function", "for") and \
+                    i + 1 < n and toks[i + 1][1] in (",", "."):
+                for target, at in _multiple_targets(toks, i):
+                    if depth or "." in target:
+                        dyn.append(target)
+                    elif target not in module_locals:
+                        vars_.setdefault(target, at)
             if depth > 0 and br == 0 and prev not in (".", ":", "local", ",", "function"):
                 # assignment inside a function: a global (or a field of another module) set at runtime
                 name, j = _dotted(toks, i)
                 if j < n and toks[j][1] == "=" and ":" not in name:
                     dyn.append(name)
             if prev not in (".", ":"):
+                # Only a literal first argument, never a comment, a nested table or a computed name.
+                if (val == "event_bus" and i + 5 < n and toks[i + 1][:2] == ("op", ".")
+                        and toks[i + 2][:2] == ("name", "declare") and toks[i + 3][:2] == ("op", "(")
+                        and toks[i + 4][0] == "str" and toks[i + 5][:2] in (("op", ","), ("op", ")"))):
+                    declared_events.add(toks[i + 4][1])
                 # a.b reference
                 if i + 2 < n and toks[i + 1][1] == "." and toks[i + 2][0] == "name":
                     refs.append((val, toks[i + 2][1], line))
@@ -240,6 +276,7 @@ def scan(text):
         "locals": locals_,
         "refs": refs,
         "requires": requires,
+        "declared_events": declared_events,
     }
 
 

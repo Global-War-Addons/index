@@ -13,3 +13,35 @@ globalwar
 ; Any id that starts with one of these.
 [prefixes]
 gw_
+
+; Additional global names owned by a single addon. Use the complete stem without a trailing underscore.
+; Each stem covers itself and names starting with stem_ (bb and bbx are distinct).
+; These entries do not grant rights to DLTX sections or to the other kind of resource.
+[string_prefixes]
+gwd_base_building      = st_gwd_bb, st_gwd_bbx, ui_mm_gwd_bb
+gwd_body_health        = st_gwd_bh
+gwd_campfire_cooking   = st_gwd_cc
+gwd_companion_extended = st_gwd_ce, ui_mm_gwd_ce
+gwd_cursors            = st_gwd_cursor
+gwd_dynamic_anomalies  = st_gwd_da
+gwd_glowsticks         = st_device_glowstick, st_gwd_gs
+gwd_inventory_sorting  = st_gwd_isort
+gwd_inventory_volume   = st_gwd_ivol
+gwd_level_editor       = st_gwd_le
+gwd_loot_tools         = st_gwd_lt, st_gwd_armor_materials, st_gwd_weapon_parts, st_gwd_tool_basic, st_gwd_tool_fitter, st_gwd_tool_gunsmith
+gwd_main_menu          = st_gwd_loading_iskra
+gwd_menu_fox           = st_gwd_loading_fox
+gwd_menu_marsh         = st_gwd_loading_marsh
+gwd_menu_wall          = st_gwd_loading_soc
+gwd_mugging            = st_gwd_mug
+gwd_pda_hacking        = st_gwd_hack
+gwd_pda_taskboard      = st_gwd_taskboard, ui_mm_gwd_taskboard
+gwd_prisoners          = gwd_pr
+gwd_quick_wheel        = st_gwd_qw
+gwd_radiation_zones    = st_gwd_rz
+gwd_task_autocomplete  = st_gwd_autocomplete, ui_mm_gwd_autocomplete
+gwd_toxic_air          = st_gwd_ta
+
+[script_prefixes]
+gwd_pda_hacking   = ui_gwd_pda_hacking
+gwd_pda_taskboard = ui_gwd_pda_taskboard
